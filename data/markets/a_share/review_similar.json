@@ -1,253 +1,160 @@
 {
-  "computedAt": "2026-11-27T17:54:37Z",
-  "baseDate": "2026-11-26",
-  "threshold": 0.767,
-  "similarityMode": "relative",
-  "candidateCount": 115,
-  "effectiveMatches": 8,
+  "computedAt": "2026-11-30T20:54:41Z",
+  "baseDate": "2026-11-30",
+  "threshold": 0.7,
+  "similarityMode": "absolute",
+  "candidateCount": 116,
+  "effectiveMatches": 5,
   "fallback": null,
   "matches": [
     {
-      "date": "2026-06-25",
-      "similarity": 0.906,
+      "date": "2026-11-23",
+      "similarity": 0.843,
       "env": {
-        "sent": 62,
-        "state6": "微热",
-        "temp": 63,
+        "sent": 92,
+        "state6": "沸点",
+        "temp": 92,
         "max_lbc": 5,
-        "zt": 85,
-        "zb_rate": 30.6,
-        "prem_avg": 2.44,
-        "damian": 8
+        "zt": 146,
+        "zb_rate": 14,
+        "prem_avg": 7.79,
+        "damian": 0
       },
       "nextDay": {
-        "date": "2026-06-26",
-        "sent": 31,
-        "state6": "过冷",
-        "max_lbc": 6,
-        "prem_avg": -0.04,
-        "sentDelta": -31.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-09-08",
-      "similarity": 0.871,
-      "env": {
+        "date": "2026-11-24",
         "sent": 60,
         "state6": "微热",
-        "temp": 67,
         "max_lbc": 4,
-        "zt": 73,
-        "zb_rate": 34,
-        "prem_avg": 2.91,
-        "damian": 2
-      },
-      "nextDay": {
-        "date": "2026-09-09",
-        "sent": 42,
-        "state6": "微冷",
-        "max_lbc": 5,
-        "prem_avg": 1.1,
-        "sentDelta": -18.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-08-26",
-      "similarity": 0.869,
-      "env": {
-        "sent": 55,
-        "state6": "微热",
-        "temp": 77,
-        "max_lbc": 5,
-        "zt": 52,
-        "zb_rate": 39.6,
-        "prem_avg": 2.34,
-        "damian": 2
-      },
-      "nextDay": {
-        "date": "2026-08-27",
-        "sent": 74,
-        "state6": "过热",
-        "max_lbc": 6,
-        "prem_avg": 2.55,
-        "sentDelta": 19.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-09-18",
-      "similarity": 0.867,
-      "env": {
-        "sent": 66,
-        "state6": "微热",
-        "temp": 89,
-        "max_lbc": 4,
-        "zt": 78,
-        "zb_rate": 24,
-        "prem_avg": 1.97,
-        "damian": 3
-      },
-      "nextDay": {
-        "date": "2026-09-21",
-        "sent": 79,
-        "state6": "过热",
-        "max_lbc": 5,
-        "prem_avg": 2.12,
-        "sentDelta": 13.0
-      },
-      "ladder": [
-        "华瓷股份(4板/家居用品)",
-        "锡华科技(4板/风电设备)",
-        "内蒙新华(3板/出版)",
-        "世联行(3板/房地产服)",
-        "经纬股份(2板/工程咨询)",
-        "华软科技(2板/化学制品)"
-      ],
-      "themes": [
-        "半导体",
-        "房地产开",
-        "光学光电"
-      ]
-    },
-    {
-      "date": "2026-10-28",
-      "similarity": 0.852,
-      "env": {
-        "sent": 59,
-        "state6": "微热",
-        "temp": 84,
-        "max_lbc": 5,
-        "zt": 72,
-        "zb_rate": 49,
-        "prem_avg": 2.37,
-        "damian": 6
-      },
-      "nextDay": {
-        "date": "2026-10-29",
-        "sent": 16,
-        "state6": "冰点",
-        "max_lbc": 4,
-        "prem_avg": -2.04,
-        "sentDelta": -43.0
-      },
-      "ladder": [
-        "襄阳轴承(5板/汽车零部)",
-        "青岛食品(3板/休闲食品)",
-        "光洋股份(3板/汽车零部)",
-        "东贝集团(2板/家电零部)",
-        "茂业商业(2板/一般零售)"
-      ],
-      "themes": [
-        "汽车零部",
-        "塑料",
-        "电子化学"
-      ]
-    },
-    {
-      "date": "2026-09-29",
-      "similarity": 0.84,
-      "env": {
-        "sent": 70,
-        "state6": "过热",
-        "temp": 70,
-        "max_lbc": 6,
-        "zt": 57,
-        "zb_rate": 12,
-        "prem_avg": 2.31,
-        "damian": null
-      },
-      "nextDay": {
-        "date": "2026-09-30",
-        "sent": 70,
-        "state6": "过热",
-        "max_lbc": 7,
-        "prem_avg": 2.87,
-        "sentDelta": 0.0
-      },
-      "ladder": [
-        "新华传媒(6板/出版)",
-        "雪龙集团(4板/汽车零部)",
-        "襄阳轴承(3板/汽车零部)"
-      ],
-      "themes": [
-        "电池",
-        "计算机设",
-        "房地产开"
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "similarity": 0.835,
-      "env": {
-        "sent": 69,
-        "state6": "微热",
-        "temp": 77,
-        "max_lbc": 4,
-        "zt": 84,
-        "zb_rate": 36,
-        "prem_avg": 4.43,
-        "damian": 5
-      },
-      "nextDay": {
-        "date": "2026-11-06",
-        "sent": 37,
-        "state6": "过冷",
-        "max_lbc": 5,
-        "prem_avg": -0.04,
+        "prem_avg": 4.41,
         "sentDelta": -32.0
       },
       "ladder": [
-        "闽发铝业(4板/工业金属)",
-        "浙文影业(4板/纺织制造)",
-        "永臻股份(3板/光伏设备)",
-        "鲁阳节能(3板/装修建材)",
-        "深中华A(2板/饰品)",
-        "金 螳 螂(2板/装修装饰)"
+        "真视通(5板/IT服务Ⅱ)",
+        "盛剑科技(5板/环保设备)",
+        "中京电子(3板/元件)",
+        "德龙汇能(2板/燃气Ⅱ)",
+        "克来机电(2板/汽车零部)"
       ],
       "themes": [
-        "通用设备",
-        "广告营销",
-        "光伏设备"
+        "小家电",
+        "化学制药",
+        "元件"
       ]
     },
     {
-      "date": "2026-09-14",
-      "similarity": 0.831,
+      "date": "2026-11-02",
+      "similarity": 0.74,
       "env": {
-        "sent": 60,
-        "state6": "微热",
-        "temp": 61,
-        "max_lbc": 4,
-        "zt": 55,
-        "zb_rate": 35,
-        "prem_avg": 3.74,
-        "damian": 2
+        "sent": 91,
+        "state6": "沸点",
+        "temp": 79,
+        "max_lbc": 6,
+        "zt": 125,
+        "zb_rate": 18,
+        "prem_avg": 5.55,
+        "damian": 0
       },
       "nextDay": {
-        "date": "2026-09-15",
-        "sent": 33,
+        "date": "2026-11-03",
+        "sent": 39,
         "state6": "过冷",
-        "max_lbc": 5,
-        "prem_avg": 0.31,
+        "max_lbc": 4,
+        "prem_avg": 1.54,
+        "sentDelta": -52.0
+      },
+      "ladder": [
+        "青岛食品(6板/休闲食品)",
+        "澳洋健康(4板/医疗服务)",
+        "桂林三金(3板/中药Ⅱ)",
+        "东方海洋(3板/农产品加)"
+      ],
+      "themes": [
+        "出版",
+        "影视院线",
+        "游戏Ⅱ"
+      ]
+    },
+    {
+      "date": "2026-08-04",
+      "similarity": 0.718,
+      "env": {
+        "sent": 92,
+        "state6": "沸点",
+        "temp": 93,
+        "max_lbc": 7,
+        "zt": 137,
+        "zb_rate": 22.2,
+        "prem_avg": 4.16,
+        "damian": 0
+      },
+      "nextDay": {
+        "date": "2026-08-05",
+        "sent": 83,
+        "state6": "过热",
+        "max_lbc": 8,
+        "prem_avg": 5.22,
+        "sentDelta": -9.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-09-07",
+      "similarity": 0.708,
+      "env": {
+        "sent": 87,
+        "state6": "沸点",
+        "temp": 87,
+        "max_lbc": 6,
+        "zt": 93,
+        "zb_rate": 17,
+        "prem_avg": 4.89,
+        "damian": 0
+      },
+      "nextDay": {
+        "date": "2026-09-08",
+        "sent": 60,
+        "state6": "微热",
+        "max_lbc": 4,
+        "prem_avg": 2.91,
         "sentDelta": -27.0
       },
       "ladder": [
-        "闽东电力(4板/电力)",
-        "中新赛克(3板/计算机设)",
-        "超声电子(3板/元件)",
-        "正和生态(2板/环境治理)",
-        "通达股份(2板/电网设备)"
+        "龙版传媒(6板/出版)",
+        "亚盛集团(3板/种植业)",
+        "百大集团(3板/一般零售)",
+        "海欣食品(2板/食品加工)",
+        "播恩集团(2板/饲料)"
       ],
       "themes": [
         "元件",
-        "通用设备",
-        "电力"
+        "通信设备",
+        "电网设备"
       ]
+    },
+    {
+      "date": "2026-07-27",
+      "similarity": 0.704,
+      "env": {
+        "sent": 86,
+        "state6": "沸点",
+        "temp": 100,
+        "max_lbc": 5,
+        "zt": 111,
+        "zb_rate": 18.2,
+        "prem_avg": 2.45,
+        "damian": 3
+      },
+      "nextDay": {
+        "date": "2026-07-28",
+        "sent": 41,
+        "state6": "微冷",
+        "max_lbc": 6,
+        "prem_avg": 0.85,
+        "sentDelta": -45.0
+      },
+      "ladder": [],
+      "themes": []
     }
   ]
 }
