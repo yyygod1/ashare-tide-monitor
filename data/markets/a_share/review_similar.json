@@ -1,157 +1,239 @@
 {
-  "computedAt": "2026-11-30T20:54:41Z",
-  "baseDate": "2026-11-30",
-  "threshold": 0.7,
-  "similarityMode": "absolute",
+  "computedAt": "2026-12-02T05:30:07Z",
+  "baseDate": "2026-12-01",
+  "threshold": 0.751,
+  "similarityMode": "relative",
   "candidateCount": 116,
-  "effectiveMatches": 5,
+  "effectiveMatches": 8,
   "fallback": null,
   "matches": [
     {
-      "date": "2026-11-23",
-      "similarity": 0.843,
+      "date": "2026-06-23",
+      "similarity": 0.887,
       "env": {
-        "sent": 92,
-        "state6": "沸点",
-        "temp": 92,
+        "sent": 49,
+        "state6": "微冷",
+        "temp": 8,
         "max_lbc": 5,
-        "zt": 146,
-        "zb_rate": 14,
-        "prem_avg": 7.79,
-        "damian": 0
+        "zt": 94,
+        "zb_rate": 37.8,
+        "prem_avg": 1.07,
+        "damian": 20
       },
       "nextDay": {
-        "date": "2026-11-24",
-        "sent": 60,
-        "state6": "微热",
+        "date": "2026-06-24",
+        "sent": 53,
+        "state6": "微冷",
         "max_lbc": 4,
-        "prem_avg": 4.41,
-        "sentDelta": -32.0
-      },
-      "ladder": [
-        "真视通(5板/IT服务Ⅱ)",
-        "盛剑科技(5板/环保设备)",
-        "中京电子(3板/元件)",
-        "德龙汇能(2板/燃气Ⅱ)",
-        "克来机电(2板/汽车零部)"
-      ],
-      "themes": [
-        "小家电",
-        "化学制药",
-        "元件"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "similarity": 0.74,
-      "env": {
-        "sent": 91,
-        "state6": "沸点",
-        "temp": 79,
-        "max_lbc": 6,
-        "zt": 125,
-        "zb_rate": 18,
-        "prem_avg": 5.55,
-        "damian": 0
-      },
-      "nextDay": {
-        "date": "2026-11-03",
-        "sent": 39,
-        "state6": "过冷",
-        "max_lbc": 4,
-        "prem_avg": 1.54,
-        "sentDelta": -52.0
-      },
-      "ladder": [
-        "青岛食品(6板/休闲食品)",
-        "澳洋健康(4板/医疗服务)",
-        "桂林三金(3板/中药Ⅱ)",
-        "东方海洋(3板/农产品加)"
-      ],
-      "themes": [
-        "出版",
-        "影视院线",
-        "游戏Ⅱ"
-      ]
-    },
-    {
-      "date": "2026-08-04",
-      "similarity": 0.718,
-      "env": {
-        "sent": 92,
-        "state6": "沸点",
-        "temp": 93,
-        "max_lbc": 7,
-        "zt": 137,
-        "zb_rate": 22.2,
-        "prem_avg": 4.16,
-        "damian": 0
-      },
-      "nextDay": {
-        "date": "2026-08-05",
-        "sent": 83,
-        "state6": "过热",
-        "max_lbc": 8,
-        "prem_avg": 5.22,
-        "sentDelta": -9.0
+        "prem_avg": -0.11,
+        "sentDelta": 4.0
       },
       "ladder": [],
       "themes": []
     },
     {
-      "date": "2026-09-07",
-      "similarity": 0.708,
+      "date": "2026-07-28",
+      "similarity": 0.877,
       "env": {
-        "sent": 87,
-        "state6": "沸点",
-        "temp": 87,
+        "sent": 42,
+        "state6": "微冷",
+        "temp": 19,
         "max_lbc": 6,
-        "zt": 93,
-        "zb_rate": 17,
-        "prem_avg": 4.89,
-        "damian": 0
+        "zt": 60,
+        "zb_rate": 40.3,
+        "prem_avg": 0.85,
+        "damian": 20
       },
       "nextDay": {
-        "date": "2026-09-08",
+        "date": "2026-07-29",
         "sent": 60,
         "state6": "微热",
-        "max_lbc": 4,
-        "prem_avg": 2.91,
-        "sentDelta": -27.0
+        "max_lbc": 7,
+        "prem_avg": 1.02,
+        "sentDelta": 18.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-09-24",
+      "similarity": 0.863,
+      "env": {
+        "sent": 45,
+        "state6": "微冷",
+        "temp": 23,
+        "max_lbc": 5,
+        "zt": 52,
+        "zb_rate": 16,
+        "prem_avg": -0.04,
+        "damian": 20
+      },
+      "nextDay": {
+        "date": "2026-09-28",
+        "sent": 29,
+        "state6": "过冷",
+        "max_lbc": 5,
+        "prem_avg": -1.91,
+        "sentDelta": -16.0
       },
       "ladder": [
-        "龙版传媒(6板/出版)",
-        "亚盛集团(3板/种植业)",
-        "百大集团(3板/一般零售)",
-        "海欣食品(2板/食品加工)",
-        "播恩集团(2板/饲料)"
+        "新华文轩(5板/出版)",
+        "泰慕士(4板/服装家纺)",
+        "新华传媒(4板/出版)",
+        "天威视讯(3板/电视广播)"
       ],
       "themes": [
-        "元件",
-        "通信设备",
-        "电网设备"
+        "林业Ⅱ",
+        "IT服务Ⅱ",
+        "通用设备"
       ]
     },
     {
-      "date": "2026-07-27",
-      "similarity": 0.704,
+      "date": "2026-11-06",
+      "similarity": 0.842,
       "env": {
-        "sent": 86,
-        "state6": "沸点",
-        "temp": 100,
+        "sent": 37,
+        "state6": "过冷",
+        "temp": 20,
         "max_lbc": 5,
-        "zt": 111,
-        "zb_rate": 18.2,
-        "prem_avg": 2.45,
-        "damian": 3
+        "zt": 32,
+        "zb_rate": 30,
+        "prem_avg": -0.04,
+        "damian": null
       },
       "nextDay": {
-        "date": "2026-07-28",
-        "sent": 41,
-        "state6": "微冷",
+        "date": "2026-11-09",
+        "sent": 70,
+        "state6": "过热",
         "max_lbc": 6,
-        "prem_avg": 0.85,
-        "sentDelta": -45.0
+        "prem_avg": 5.85,
+        "sentDelta": 33.0
+      },
+      "ladder": [
+        "闽发铝业(5板/工业金属)",
+        "浙文影业(5板/纺织制造)",
+        "永臻股份(4板/光伏设备)",
+        "春光科技(3板/家电零部)",
+        "贝特利(3板/光伏设备)"
+      ],
+      "themes": [
+        "纺织制造",
+        "铁路公路",
+        "光伏设备"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "similarity": 0.835,
+      "env": {
+        "sent": 39,
+        "state6": "过冷",
+        "temp": 15,
+        "max_lbc": 4,
+        "zt": 48,
+        "zb_rate": 41,
+        "prem_avg": 1.54,
+        "damian": 11
+      },
+      "nextDay": {
+        "date": "2026-11-04",
+        "sent": 44,
+        "state6": "微冷",
+        "max_lbc": 3,
+        "prem_avg": -0.88,
+        "sentDelta": 5.0
+      },
+      "ladder": [
+        "东方海洋(4板/农产品加)",
+        "阳光照明(4板/照明设备)",
+        "皇台酒业(3板/白酒Ⅱ)",
+        "浙文影业(2板/纺织制造)",
+        "大晟文化(2板/游戏Ⅱ)"
+      ],
+      "themes": [
+        "电力",
+        "饲料",
+        "文娱用品"
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "similarity": 0.832,
+      "env": {
+        "sent": 35,
+        "state6": "过冷",
+        "temp": 31,
+        "max_lbc": 5,
+        "zt": 47,
+        "zb_rate": 40,
+        "prem_avg": -0.18,
+        "damian": null
+      },
+      "nextDay": {
+        "date": "2026-11-02",
+        "sent": 91,
+        "state6": "沸点",
+        "max_lbc": 6,
+        "prem_avg": 5.55,
+        "sentDelta": 56.0
+      },
+      "ladder": [
+        "青岛食品(5板/休闲食品)",
+        "上海沪工(3板/通用设备)",
+        "澳洋健康(3板/医疗服务)",
+        "盛洋科技(2板/光学光电)",
+        "阳光照明(2板/照明设备)"
+      ],
+      "themes": [
+        "白酒Ⅱ",
+        "医疗服务",
+        "医疗器械"
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "similarity": 0.826,
+      "env": {
+        "sent": 40,
+        "state6": "微冷",
+        "temp": 31,
+        "max_lbc": 4,
+        "zt": 78,
+        "zb_rate": 34.1,
+        "prem_avg": 0.94,
+        "damian": 17
+      },
+      "nextDay": {
+        "date": "2026-08-19",
+        "sent": 16,
+        "state6": "冰点",
+        "max_lbc": 3,
+        "prem_avg": -2.64,
+        "sentDelta": -24.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-06-10",
+      "similarity": 0.821,
+      "env": {
+        "sent": 46,
+        "state6": "微冷",
+        "temp": 50,
+        "max_lbc": 4,
+        "zt": 70,
+        "zb_rate": 27.7,
+        "prem_avg": 0.3,
+        "damian": 14
+      },
+      "nextDay": {
+        "date": "2026-06-11",
+        "sent": 37,
+        "state6": "过冷",
+        "max_lbc": 3,
+        "prem_avg": 0.6,
+        "sentDelta": -9.0
       },
       "ladder": [],
       "themes": []

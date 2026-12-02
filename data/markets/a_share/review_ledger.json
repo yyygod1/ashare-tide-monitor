@@ -4533,7 +4533,7 @@
   {
     "id": "2026-11-30-deepseek-chat-1796072087",
     "predictDate": "2026-11-30",
-    "targetDate": "",
+    "targetDate": "2026-12-01",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-11-30T20:54:47Z",
@@ -4624,6 +4624,147 @@
       "state6": "沸点",
       "max_lbc": 5,
       "prem_avg": 7.34
+    },
+    "actual": {
+      "date": "2026-12-01",
+      "sent": 47,
+      "state6": "微冷",
+      "max_lbc": 5,
+      "prem_avg": -0.01,
+      "zt": 65,
+      "zb_rate": 37,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": false,
+      "heightHit": true,
+      "ztHit": false,
+      "zbRateHit": false,
+      "premiumHit": false,
+      "stanceHit": true,
+      "scored": 7,
+      "hits": 2,
+      "accuracy": 0.29,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "miss",
+        "stance": "hit",
+        "height": "hit",
+        "zt": "miss",
+        "zbRate": "miss",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 1,
+      "coreScored": 3,
+      "coreAccuracy": 0.33,
+      "brierState6": 0.825,
+      "logLoss": 1.6094,
+      "missReasons": [
+        "数据口径",
+        "外部冲击",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-02T05:30:07Z"
+  },
+  {
+    "id": "2026-12-01-deepseek-chat-1796189416",
+    "predictDate": "2026-12-01",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-02T05:30:16Z",
+    "prediction": {
+      "stance": "中性",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "震荡",
+      "crossValidation": "分歧",
+      "state6Next": "微冷",
+      "state6Probs": {
+        "冰点": 0.24,
+        "过冷": 0.16,
+        "微冷": 0.16,
+        "微热": 0.24,
+        "过热": 0.12,
+        "沸点": 0.08
+      },
+      "sentimentRange": [
+        40,
+        52
+      ],
+      "heightRange": [
+        4,
+        6
+      ],
+      "ztRange": [
+        45,
+        75
+      ],
+      "zbRateRange": [
+        28,
+        42
+      ],
+      "bigFaceRange": [
+        10,
+        22
+      ],
+      "streakRange": [
+        3,
+        6
+      ],
+      "redRatioRange": null,
+      "premiumSign": "负",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "克来机电(6板/汽车零部)",
+        "利君股份(4板/航空装备)",
+        "天圣制药(4板/化学制药)",
+        "证通电子(3板/计算机设)",
+        "中央商场(3板/一般零售)"
+      ],
+      "focusThemes": [
+        "汽车零部",
+        "航空装备",
+        "化学制药"
+      ],
+      "entryNecessary": [
+        "情绪分≥45",
+        "炸板率≤30%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价转正",
+        "大面数回落至10以下"
+      ],
+      "middleBand": "<40失效；40~45模糊观望；≥45必要",
+      "invalidConditions": [
+        "情绪分<40",
+        "炸板率>40%",
+        "大面>25"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "状态定义",
+      "dataBasis": "收盘实盘",
+      "riskNote": "高炸板率下高位接力易大面，溢价未转正前追涨风险高"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是资金温度 15 与最高板 5、涨停 65 家的背离——高度和涨停数不算低，但资金温度极低、炸板率 37%（高）、大面 19 家，说明承接极弱、赚钱效应差，属\"虚高实冷\"。今日情绪分 47（微冷）、昨涨停溢价 -0.01%（弱负）、veto 命中过冷（T2/T3/T6），更接近\"冰点/过冷区\"边缘而非确认低吸区：历史冰点/过冷区 44 次、平均性价比 0.722、次日上行 86%（95%CI 73~93%），但今日情绪分 47 已高于典型过冷（31~39），且溢价未转正、炸板率高，低吸性价比打折。情绪跳升类（50 次、次日上行仅 32%）与溢价转正类（24 次、33%）均偏空，今日不属追高区但也不构成高胜率低吸。主结果：次日情绪分区间 40~52，方向震荡，置信度：中（0.55）。六态辅助：微冷（先验 16%）。数据质量：zbRate=ok、bigFace=ok、redRatio=missing（未提供全市场红盘率），redRatio 缺失压低置信度一档。\n基准对照：区间宽度 12 对应历史命中基准约 40%，本次置信度 0.55 略高于基准，属弱优势。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏空（跳升/溢价转正类次日上行仅 32%/33%）、相似日＝分歧（8 个近邻中 4 次上行、4 次下行，幅度分化大）、状态转移＝偏空（微冷→冰点 24%、微热 24%，Top1 仅 18% 弱于基准）⇒ 综合：分歧。相似日梯队显示：情绪 42~49 的微冷日，次日高度多在 3~7 之间波动，接力结构不稳（如 09-24 由 5 板降至 5 板但情绪 -16）。明日重点观察 2 板卡位与首板换手充分结构，3 板以上接力风险偏高。关注名单（仅观察，非推荐）：克来机电(6板/汽车零部)、利君股份(4板/航空装备)、天圣制药(4板/化学制药)、证通电子(3板/计算机设)、中央商场(3板/一般零售)。\n\n**3) 入场条件与失效条件**\n\n必要条件：①情绪分 ≥45；②炸板率 ≤30%。确认项：昨涨停溢价转正、大面数回落至 10 以下。中间档：<40 失效；40~45 模糊（观望，等确认）；≥45 必要（配合炸板率）。失效条件：情绪分 <40 或炸板率 >40% 或大面 >25。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 34 次（≥30 达标），相似日有效匹配 8/116（≥3 达标），但 redRatio 缺失、六态先验弱于基准，信息可分性有限。回避情形：高炸板率下的高位接力、溢价未转正的追涨。仓位建议：1成试仓（分歧+弱优势，不宜重仓）。上次预测（11-30→12-01）预测追高区、实际微冷，失准归因：状态定义。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-01",
+      "sent": 47,
+      "state6": "微冷",
+      "max_lbc": 5,
+      "prem_avg": -0.01
     },
     "actual": null,
     "score": null,
