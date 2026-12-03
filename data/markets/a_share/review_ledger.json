@@ -4676,7 +4676,7 @@
   {
     "id": "2026-12-01-deepseek-chat-1796189416",
     "predictDate": "2026-12-01",
-    "targetDate": "",
+    "targetDate": "2026-12-02",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-02T05:30:16Z",
@@ -4765,6 +4765,148 @@
       "state6": "微冷",
       "max_lbc": 5,
       "prem_avg": -0.01
+    },
+    "actual": {
+      "date": "2026-12-02",
+      "sent": 76,
+      "state6": "过热",
+      "max_lbc": 6,
+      "prem_avg": 2.41,
+      "zt": 85,
+      "zb_rate": 25,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": false,
+      "heightHit": true,
+      "ztHit": false,
+      "zbRateHit": false,
+      "premiumHit": false,
+      "stanceHit": null,
+      "scored": 7,
+      "hits": 1,
+      "accuracy": 0.14,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "miss",
+        "stance": "miss",
+        "height": "hit",
+        "zt": "miss",
+        "zbRate": "miss",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 0,
+      "coreScored": 3,
+      "coreAccuracy": 0.0,
+      "brierState6": 0.9472,
+      "logLoss": 2.1203,
+      "missReasons": [
+        "数据口径",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-03T09:55:03Z"
+  },
+  {
+    "id": "2026-12-02-deepseek-chat-1796291710",
+    "predictDate": "2026-12-02",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-03T09:55:10Z",
+    "prediction": {
+      "stance": "追高区",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "下行",
+      "crossValidation": "偏空",
+      "state6Next": "不确定",
+      "state6Probs": {
+        "冰点": 0,
+        "过冷": 0.26,
+        "微冷": 0.26,
+        "微热": 0.16,
+        "过热": 0.26,
+        "沸点": 0.05
+      },
+      "sentimentRange": [
+        58,
+        70
+      ],
+      "heightRange": [
+        4,
+        6
+      ],
+      "ztRange": [
+        55,
+        85
+      ],
+      "zbRateRange": [
+        20,
+        32
+      ],
+      "bigFaceRange": [
+        2,
+        8
+      ],
+      "streakRange": [
+        8,
+        16
+      ],
+      "redRatioRange": null,
+      "premiumSign": "正",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "证通电子(6板/计算机设)",
+        "常山北明(5板/IT服务Ⅱ)",
+        "拓维信息(5板/软件开发)",
+        "天创股份(4板/服装家纺)",
+        "光迅科技(4板/通信设备)"
+      ],
+      "focusThemes": [
+        "元件",
+        "IT服务Ⅱ",
+        "软件开发"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥60",
+        "次日炸板率≤25%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价维持>1.5%",
+        "最高板不低于5板",
+        "大面数≤3"
+      ],
+      "middleBand": "<45失效不参与；45~60模糊仅观察；60~70模糊偏多1成试仓需溢价为正；70~85模糊偏空不追高等回踩；≥85按entryNecessary执行",
+      "invalidConditions": [
+        "情绪分跌破45",
+        "炸板率>30%",
+        "溢价转负且大面≥5",
+        "最高板降至3板以下"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "状态定义",
+      "dataBasis": "收盘实盘",
+      "riskNote": "高位钝化后回落概率偏高，5板以上接力与炸板率回升为主要风险"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾：资金温度 84 与最高板 6 板、涨停 85 家并不背离，真正背离的是「情绪分 76 过热 + 溢价 2.41% 显著正」与「炸板率 25% 已到中档上沿、大面 2 家」——即赚钱效应尚在，但承接质量开始松动。今日同时触发「溢价转正 / 情绪跳升」两类节点，而这两类在样本内平均性价比分别为 -0.28 与 -0.268，次日情绪上行占比仅 33%、31%（95%CI 18~53%、20~45%），属于历史性价比较差的追高区，而非低吸区；冰点/过冷区（46 次、上行占比 85%）才是高胜率区，今日不在此列。相似日 8 个有效匹配中，次日情绪分变化为 +2、-48、-9、-47、-47、-27、-39、+13，6/8 为下行，中位约 -18，指向高位钝化后回落为主。故主结果为次日情绪分区间 58~70、方向下行，置信度：中（0.55）。六态仅作辅助：过热→过冷 26%、微冷 26%、过热 26%、微热 16%、沸点 5%、冰点 0%，分布近乎三分，说明六态本身信息弱，不作主结论。数据质量：zbRate、bigFace 为实盘取到（ok），redRatio 无数据（missing），后者缺失使区间宽度无法进一步收窄，置信度不上调。基准对照：区间宽度 12 对应历史命中基准约 40%（情绪 ±15 带宽口径），本次置信度 0.55 略高于基准，但优势有限。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏空（溢价转正/情绪跳升次日上行仅 31~33%）、相似日＝偏空（6/8 下行）、状态转移＝分歧（过热→三态各 26%）⇒ 综合：偏空。相似日梯队显示，高位接力在次日普遍降档：08-27 的 6 板深中华A 次日高度仅 +1，09-21 的 5 板华瓷股份次日高度 +1 但情绪 -9，10-23 的 6 板海洋王/大业股份次日高度降至 4。明日应回避 5 板以上一致性接力，重点观察 2 板卡位与首板换手充分结构。重点关注名单（仅作观察对象）：证通电子(6板/计算机设)、常山北明(5板/IT服务Ⅱ)、拓维信息(5板/软件开发)、天创股份(4板/服装家纺)、光迅科技(4板/通信设备)；题材聚焦元件、IT服务Ⅱ、软件开发。\n\n**3) 入场条件与失效条件**\n\nentryNecessary：①次日情绪分 ≥ 60；②次日炸板率 ≤ 25%。entryConfirm：昨涨停溢价维持 >1.5%；最高板不低于 5 板；大面数 ≤ 3。middleBand：<45 失效（不参与）；45~60 模糊（仅观察，不建仓）；60~70 模糊偏多（1 成试仓，需溢价为正）；70~85 模糊偏空（不追高，等回踩）；≥85 必要（按 entryNecessary 执行）。失效条件：情绪分跌破 45；炸板率 >30%；溢价转负且大面 ≥5；最高板降至 3 板以下。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 35 次（≥30），相似日有效匹配 8 个（≥3），但 redRatio 缺失、六态先验 walk-forward Top1 仅 19% 且 Brier 0.9062 劣于基准 0.8064，六态不可过度依赖。需回避：5 板以上一致板接力、炸板率回升至 30% 以上的追高。仓位建议：1 成试仓。上一次预测（12-01→12-02，中性）实际情绪分 76、溢价 2.41%，失准归因：状态定义。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-02",
+      "sent": 76,
+      "state6": "过热",
+      "max_lbc": 6,
+      "prem_avg": 2.41
     },
     "actual": null,
     "score": null,
