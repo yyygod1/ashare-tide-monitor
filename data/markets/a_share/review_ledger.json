@@ -4816,7 +4816,7 @@
   {
     "id": "2026-12-02-deepseek-chat-1796291710",
     "predictDate": "2026-12-02",
-    "targetDate": "",
+    "targetDate": "2026-12-03",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-03T09:55:10Z",
@@ -4907,6 +4907,148 @@
       "state6": "过热",
       "max_lbc": 6,
       "prem_avg": 2.41
+    },
+    "actual": {
+      "date": "2026-12-03",
+      "sent": 62,
+      "state6": "微热",
+      "max_lbc": 6,
+      "prem_avg": 0.74,
+      "zt": 88,
+      "zb_rate": 23,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": true,
+      "state6Hit": false,
+      "heightHit": true,
+      "ztHit": false,
+      "zbRateHit": true,
+      "premiumHit": true,
+      "stanceHit": true,
+      "scored": 7,
+      "hits": 5,
+      "accuracy": 0.71,
+      "dimStatus": {
+        "sent": "hit",
+        "premium": "hit",
+        "stance": "hit",
+        "height": "hit",
+        "zt": "miss",
+        "zbRate": "hit",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 3,
+      "coreScored": 3,
+      "coreAccuracy": 1.0,
+      "brierState6": 0.9124,
+      "logLoss": 1.8225,
+      "missReasons": [
+        "数据口径",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-04T16:41:51Z"
+  },
+  {
+    "id": "2026-12-03-deepseek-chat-1796402517",
+    "predictDate": "2026-12-03",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-04T16:41:57Z",
+    "prediction": {
+      "stance": "中性",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "震荡",
+      "crossValidation": "偏空",
+      "state6Next": "过冷",
+      "state6Probs": {
+        "冰点": 0.1,
+        "过冷": 0.4,
+        "微冷": 0.25,
+        "微热": 0.0,
+        "过热": 0.15,
+        "沸点": 0.1
+      },
+      "sentimentRange": [
+        55,
+        66
+      ],
+      "heightRange": [
+        5,
+        6
+      ],
+      "ztRange": [
+        60,
+        90
+      ],
+      "zbRateRange": [
+        20,
+        30
+      ],
+      "bigFaceRange": [
+        10,
+        25
+      ],
+      "streakRange": [
+        null,
+        null
+      ],
+      "redRatioRange": [
+        null,
+        null
+      ],
+      "premiumSign": "正",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "证通电子(6板/计算机设)",
+        "常山北明(5板/IT服务Ⅱ)",
+        "天润科技(5板/软件开发)",
+        "光迅科技(4板/通信设备)"
+      ],
+      "focusThemes": [
+        "IT服务Ⅱ",
+        "通信设备"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥55",
+        "昨涨停溢价≥0.5%"
+      ],
+      "entryConfirm": [
+        "炸板率回落至<20%",
+        "高度维持≥6"
+      ],
+      "middleBand": "<45失效不参与；45~55模糊观望等确认；55~66必要区可小仓试；66~75模糊只做低位不做高位；≥75过热追高区回避",
+      "invalidConditions": [
+        "情绪分<45",
+        "溢价转负<-0.5%",
+        "炸板率>30%",
+        "高度跌破5"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "状态定义",
+      "dataBasis": "收盘实盘",
+      "riskNote": "资金温度与高度背离，高位接力退潮风险，样本先验弱于基准"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是资金温度 49 与最高板 6、涨停 88 家之间的背离——高度和家数仍在高位，但资金温度已明显偏低，昨涨停溢价仅 0.74%（弱正），大面 19 家，炸板率 23%（中档），说明高位接力资金在退，赚钱效应集中在少数连板而非普涨。今日命中 veto 过冷（T3），但情绪分 62 属微热，并非冰点/过冷区，因此不属于统计上性价比最高的低吸区（冰点/过冷区 45 次、次日上行 84%，95%CI 71~92%）；同时昨日的溢价转正/情绪跳升节点（12-02，性价比 -0.528）已被今日验证为溢价回落 -1.67、情绪 -15，属于典型的追高后衰减，故当前更接近「高位衰减后的中性偏防守」位置，而非可低吸的拐点。节点统计中溢价转正（24 次，次日上行 33%）与情绪跳升（51 次，次日上行 31%）均为偏空信号，今日环境与之部分重叠。次日情绪分区间 55~66，方向震荡，置信度：中（0.55）。六态辅助：微热→过冷 40%、微冷 25%，但该先验 Top1 命中仅 19%、Brier 0.8901 劣于基准 0.8064，仅作标签参考。数据质量：bigFace 今日 19 为实取（ok），zbRate 23% 为实取（ok），redRatio 未提供（missing），对置信度构成下调压力。基准对照：区间宽度 12 对应历史命中基准约 40%，本次置信度 0.55 略高于基准，主要因三源分歧已压档。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏空（溢价转正/情绪跳升次日上行仅 31~33%）、相似日＝偏空（8 个近邻中 6 个次日情绪下行，-21~-39）、状态转移＝偏空（过冷+微冷合计 65%）⇒ 综合：偏空。相似日梯队显示，高位板（7 板海鸥住工、6 板捷荣技术类）在次日多出现高度压缩，而 08-31 唯一上行样本是高度 6→7 的接力延续。明日重点观察 3 板以上接力是否断板、2 板卡位能否承接，回避高位一致板。观察对象（仅作梯队观察，非推荐）：证通电子(6板/计算机设)、常山北明(5板/IT服务Ⅱ)、天润科技(5板/软件开发)、光迅科技(4板/通信设备)。题材关注 IT服务Ⅱ、通信设备。\n\n**3) 入场条件与失效条件**\n\nentryNecessary：①次日情绪分 ≥55；②昨涨停溢价 ≥0.5%。entryConfirm：炸板率回落至 <20%；高度维持 ≥6。middleBand：<45 失效（不参与）；45~55 模糊（观望，等确认）；55~66 必要区（可小仓试）；66~75 模糊（只做低位不做高位）；≥75 视为过热追高区（回避）。失效条件：情绪分 <45，或溢价转负 <-0.5%，或炸板率 >30%，或高度跌破 5。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 36 次（≥30），相似日有效匹配 8 个（≥3），但 redRatio 缺失、六态先验弱于基准，且近 8 次核心维命中 45% 无显著优势。回避高位一致板与溢价快速衰减的接力。仓位建议：1成试仓。回看上次预测（12-02→12-03 预测追高区，实际微热 62、溢价 0.74%，命中 71%），失准归因：状态定义。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-03",
+      "sent": 62,
+      "state6": "微热",
+      "max_lbc": 6,
+      "prem_avg": 0.74
     },
     "actual": null,
     "score": null,
