@@ -1,209 +1,230 @@
 {
-  "computedAt": "2026-12-04T16:41:51Z",
-  "baseDate": "2026-12-03",
-  "threshold": 0.748,
+  "computedAt": "2026-12-07T21:29:46Z",
+  "baseDate": "2026-12-07",
+  "threshold": 0.792,
   "similarityMode": "relative",
   "candidateCount": 116,
   "effectiveMatches": 8,
   "fallback": null,
   "matches": [
     {
-      "date": "2026-08-03",
-      "similarity": 0.94,
+      "date": "2026-07-15",
+      "similarity": 0.913,
       "env": {
-        "sent": 60,
-        "state6": "微热",
-        "temp": 51,
-        "max_lbc": 6,
-        "zt": 75,
-        "zb_rate": 21.5,
-        "prem_avg": 1.11,
-        "damian": 13
+        "sent": 50,
+        "state6": "微冷",
+        "temp": 38,
+        "max_lbc": 4,
+        "zt": 71,
+        "zb_rate": 37.2,
+        "prem_avg": 1.44,
+        "damian": 10
       },
       "nextDay": {
-        "date": "2026-08-04",
-        "sent": 92,
-        "state6": "沸点",
-        "max_lbc": 7,
-        "prem_avg": 4.16,
-        "sentDelta": 32.0
+        "date": "2026-07-16",
+        "sent": 51,
+        "state6": "微冷",
+        "max_lbc": 5,
+        "prem_avg": 2.42,
+        "sentDelta": 1.0
       },
       "ladder": [],
       "themes": []
     },
     {
-      "date": "2026-09-01",
-      "similarity": 0.878,
+      "date": "2026-10-20",
+      "similarity": 0.884,
       "env": {
-        "sent": 63,
-        "state6": "微热",
-        "temp": 50,
-        "max_lbc": 7,
-        "zt": 83,
-        "zb_rate": 7,
-        "prem_avg": 1.17,
-        "damian": 13
+        "sent": 45,
+        "state6": "微冷",
+        "temp": 56,
+        "max_lbc": 4,
+        "zt": 54,
+        "zb_rate": 35,
+        "prem_avg": 1.59,
+        "damian": 9
       },
       "nextDay": {
-        "date": "2026-09-02",
-        "sent": 28,
-        "state6": "过冷",
+        "date": "2026-10-21",
+        "sent": 54,
+        "state6": "微冷",
         "max_lbc": 4,
-        "prem_avg": -1.35,
-        "sentDelta": -35.0
+        "prem_avg": 2.8,
+        "sentDelta": 9.0
       },
       "ladder": [
-        "海鸥住工(7板/家居用品)",
-        "捷荣技术(6板/消费电子)",
-        "万向德农(6板/种植业)",
-        "新赛股份(4板/种植业)"
+        "吉大正元(4板/软件开发)",
+        "东安动力(3板/汽车零部)",
+        "大业股份(3板/通用设备)",
+        "慕思股份(2板/家居用品)",
+        "福莱新材(2板/塑料)"
       ],
       "themes": [
-        "电力",
-        "种植业",
-        "数字媒体"
+        "消费电子",
+        "通用设备",
+        "半导体"
       ]
     },
     {
-      "date": "2026-06-25",
-      "similarity": 0.87,
+      "date": "2026-10-26",
+      "similarity": 0.877,
       "env": {
-        "sent": 60,
-        "state6": "微热",
-        "temp": 50,
-        "max_lbc": 5,
-        "zt": 85,
-        "zb_rate": 30.6,
-        "prem_avg": 2.44,
-        "damian": 8
+        "sent": 54,
+        "state6": "微冷",
+        "temp": 46,
+        "max_lbc": 4,
+        "zt": 55,
+        "zb_rate": 29,
+        "prem_avg": 2.36,
+        "damian": 10
       },
       "nextDay": {
-        "date": "2026-06-26",
-        "sent": 28,
+        "date": "2026-10-27",
+        "sent": 32,
         "state6": "过冷",
-        "max_lbc": 6,
-        "prem_avg": -0.04,
-        "sentDelta": -32.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-08-31",
-      "similarity": 0.852,
-      "env": {
-        "sent": 51,
-        "state6": "微冷",
-        "temp": 66,
-        "max_lbc": 6,
-        "zt": 88,
-        "zb_rate": 25,
-        "prem_avg": 0.26,
-        "damian": 19
-      },
-      "nextDay": {
-        "date": "2026-09-01",
-        "sent": 63,
-        "state6": "微热",
-        "max_lbc": 7,
-        "prem_avg": 1.17,
-        "sentDelta": 12.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-06-17",
-      "similarity": 0.852,
-      "env": {
-        "sent": 62,
-        "state6": "微热",
-        "temp": 43,
-        "max_lbc": 3,
-        "zt": 85,
-        "zb_rate": 25.6,
-        "prem_avg": 1.86,
-        "damian": 4
-      },
-      "nextDay": {
-        "date": "2026-06-18",
-        "sent": 40,
-        "state6": "微冷",
-        "max_lbc": 3,
-        "prem_avg": 0.64,
+        "max_lbc": 5,
+        "prem_avg": 0.55,
         "sentDelta": -22.0
       },
       "ladder": [],
       "themes": []
     },
     {
-      "date": "2026-08-10",
-      "similarity": 0.849,
+      "date": "2026-07-08",
+      "similarity": 0.858,
       "env": {
-        "sent": 69,
+        "sent": 50,
+        "state6": "微冷",
+        "temp": 32,
+        "max_lbc": 7,
+        "zt": 46,
+        "zb_rate": 35.6,
+        "prem_avg": 0.9,
+        "damian": 6
+      },
+      "nextDay": {
+        "date": "2026-07-09",
+        "sent": 59,
         "state6": "微热",
-        "temp": 48,
+        "max_lbc": 8,
+        "prem_avg": 1.17,
+        "sentDelta": 9.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-08-18",
+      "similarity": 0.855,
+      "env": {
+        "sent": 39,
+        "state6": "过冷",
+        "temp": 27,
+        "max_lbc": 4,
+        "zt": 78,
+        "zb_rate": 34.1,
+        "prem_avg": 0.94,
+        "damian": 17
+      },
+      "nextDay": {
+        "date": "2026-08-19",
+        "sent": 17,
+        "state6": "冰点",
+        "max_lbc": 3,
+        "prem_avg": -2.64,
+        "sentDelta": -22.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-09-11",
+      "similarity": 0.847,
+      "env": {
+        "sent": 36,
+        "state6": "过冷",
+        "temp": 31,
+        "max_lbc": 4,
+        "zt": 40,
+        "zb_rate": 31,
+        "prem_avg": -0.27,
+        "damian": 11
+      },
+      "nextDay": {
+        "date": "2026-09-14",
+        "sent": 60,
+        "state6": "微热",
+        "max_lbc": 4,
+        "prem_avg": 3.74,
+        "sentDelta": 24.0
+      },
+      "ladder": [
+        "瑞尔特(4板/家居用品)",
+        "闽东电力(3板/电力)",
+        "鼎信通讯(3板/通信设备)",
+        "中新赛克(2板/计算机设)",
+        "凯盛新能(2板/玻璃玻纤)"
+      ],
+      "themes": [
+        "元件",
+        "数字媒体",
+        "玻璃玻纤"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "similarity": 0.836,
+      "env": {
+        "sent": 39,
+        "state6": "过冷",
+        "temp": 15,
+        "max_lbc": 4,
+        "zt": 48,
+        "zb_rate": 41,
+        "prem_avg": 1.54,
+        "damian": 11
+      },
+      "nextDay": {
+        "date": "2026-11-04",
+        "sent": 44,
+        "state6": "微冷",
+        "max_lbc": 3,
+        "prem_avg": -0.88,
+        "sentDelta": 5.0
+      },
+      "ladder": [
+        "东方海洋(4板/农产品加)",
+        "阳光照明(4板/照明设备)",
+        "皇台酒业(3板/白酒Ⅱ)",
+        "浙文影业(2板/纺织制造)",
+        "大晟文化(2板/游戏Ⅱ)"
+      ],
+      "themes": [
+        "电力",
+        "饲料",
+        "文娱用品"
+      ]
+    },
+    {
+      "date": "2026-07-16",
+      "similarity": 0.835,
+      "env": {
+        "sent": 51,
+        "state6": "微冷",
+        "temp": 24,
         "max_lbc": 5,
-        "zt": 99,
-        "zb_rate": 22.8,
-        "prem_avg": 2.66,
+        "zt": 40,
+        "zb_rate": 42.3,
+        "prem_avg": 2.42,
         "damian": 8
       },
       "nextDay": {
-        "date": "2026-08-11",
-        "sent": 40,
-        "state6": "微冷",
-        "max_lbc": 6,
-        "prem_avg": 0.35,
-        "sentDelta": -29.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-07-29",
-      "similarity": 0.834,
-      "env": {
-        "sent": 58,
-        "state6": "微热",
-        "temp": 75,
-        "max_lbc": 7,
-        "zt": 81,
-        "zb_rate": 28.5,
-        "prem_avg": 1.02,
-        "damian": 12
-      },
-      "nextDay": {
-        "date": "2026-07-30",
-        "sent": 37,
-        "state6": "过冷",
-        "max_lbc": 8,
-        "prem_avg": -0.66,
-        "sentDelta": -21.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-09-22",
-      "similarity": 0.83,
-      "env": {
-        "sent": 70,
-        "state6": "过热",
-        "temp": 46,
-        "max_lbc": 6,
-        "zt": 63,
-        "zb_rate": 22,
-        "prem_avg": 3.19,
-        "damian": 5
-      },
-      "nextDay": {
-        "date": "2026-09-23",
-        "sent": 31,
-        "state6": "过冷",
-        "max_lbc": 4,
-        "prem_avg": -1.25,
-        "sentDelta": -39.0
+        "date": "2026-07-17",
+        "sent": 24,
+        "state6": "冰点",
+        "max_lbc": 3,
+        "prem_avg": -1.09,
+        "sentDelta": -27.0
       },
       "ladder": [],
       "themes": []
