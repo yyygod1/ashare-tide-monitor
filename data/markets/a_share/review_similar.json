@@ -1,19 +1,67 @@
 {
-  "computedAt": "2026-12-08T20:05:21Z",
-  "baseDate": "2026-12-07",
-  "threshold": 0.792,
+  "computedAt": "2026-12-09T23:09:55Z",
+  "baseDate": "2026-12-09",
+  "threshold": 0.781,
   "similarityMode": "relative",
   "candidateCount": 115,
   "effectiveMatches": 8,
   "fallback": null,
   "matches": [
     {
+      "date": "2026-10-26",
+      "similarity": 0.895,
+      "env": {
+        "sent": 54,
+        "state6": "微冷",
+        "temp": 46,
+        "max_lbc": 4,
+        "zt": 55,
+        "zb_rate": 29,
+        "prem_avg": 2.36,
+        "damian": 10
+      },
+      "nextDay": {
+        "date": "2026-10-27",
+        "sent": 32,
+        "state6": "过冷",
+        "max_lbc": 5,
+        "prem_avg": 0.55,
+        "sentDelta": -22.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-07-08",
+      "similarity": 0.864,
+      "env": {
+        "sent": 49,
+        "state6": "微冷",
+        "temp": 38,
+        "max_lbc": 7,
+        "zt": 46,
+        "zb_rate": 35.6,
+        "prem_avg": 0.9,
+        "damian": 6
+      },
+      "nextDay": {
+        "date": "2026-07-09",
+        "sent": 57,
+        "state6": "微热",
+        "max_lbc": 8,
+        "prem_avg": 1.17,
+        "sentDelta": 8.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
       "date": "2026-07-15",
-      "similarity": 0.924,
+      "similarity": 0.863,
       "env": {
         "sent": 48,
         "state6": "微冷",
-        "temp": 39,
+        "temp": 43,
         "max_lbc": 4,
         "zt": 71,
         "zb_rate": 37.2,
@@ -22,18 +70,42 @@
       },
       "nextDay": {
         "date": "2026-07-16",
-        "sent": 51,
+        "sent": 50,
         "state6": "微冷",
         "max_lbc": 5,
         "prem_avg": 2.42,
-        "sentDelta": 3.0
+        "sentDelta": 2.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-08-25",
+      "similarity": 0.858,
+      "env": {
+        "sent": 49,
+        "state6": "微冷",
+        "temp": 74,
+        "max_lbc": 5,
+        "zt": 65,
+        "zb_rate": 32.5,
+        "prem_avg": 0.36,
+        "damian": 7
+      },
+      "nextDay": {
+        "date": "2026-08-26",
+        "sent": 55,
+        "state6": "微热",
+        "max_lbc": 5,
+        "prem_avg": 2.34,
+        "sentDelta": 6.0
       },
       "ladder": [],
       "themes": []
     },
     {
       "date": "2026-10-20",
-      "similarity": 0.884,
+      "similarity": 0.851,
       "env": {
         "sent": 45,
         "state6": "微冷",
@@ -66,157 +138,95 @@
       ]
     },
     {
-      "date": "2026-10-26",
-      "similarity": 0.877,
+      "date": "2026-06-25",
+      "similarity": 0.848,
       "env": {
         "sent": 54,
         "state6": "微冷",
-        "temp": 46,
-        "max_lbc": 4,
-        "zt": 55,
-        "zb_rate": 29,
-        "prem_avg": 2.36,
-        "damian": 10
-      },
-      "nextDay": {
-        "date": "2026-10-27",
-        "sent": 32,
-        "state6": "过冷",
+        "temp": 57,
         "max_lbc": 5,
-        "prem_avg": 0.55,
-        "sentDelta": -22.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-06-29",
-      "similarity": 0.867,
-      "env": {
-        "sent": 48,
-        "state6": "微冷",
-        "temp": 27,
-        "max_lbc": 3,
-        "zt": 105,
-        "zb_rate": 31.1,
-        "prem_avg": 1.1,
-        "damian": 13
-      },
-      "nextDay": {
-        "date": "2026-06-30",
-        "sent": 78,
-        "state6": "过热",
-        "max_lbc": 3,
-        "prem_avg": 3,
-        "sentDelta": 30.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-07-08",
-      "similarity": 0.867,
-      "env": {
-        "sent": 49,
-        "state6": "微冷",
-        "temp": 33,
-        "max_lbc": 7,
-        "zt": 46,
-        "zb_rate": 35.6,
-        "prem_avg": 0.9,
-        "damian": 6
-      },
-      "nextDay": {
-        "date": "2026-07-09",
-        "sent": 57,
-        "state6": "微热",
-        "max_lbc": 8,
-        "prem_avg": 1.17,
-        "sentDelta": 8.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-06-17",
-      "similarity": 0.86,
-      "env": {
-        "sent": 48,
-        "state6": "微冷",
-        "temp": 25,
-        "max_lbc": 3,
         "zt": 85,
-        "zb_rate": 25.6,
-        "prem_avg": 1.86,
-        "damian": 4
+        "zb_rate": 30.6,
+        "prem_avg": 2.44,
+        "damian": 8
       },
       "nextDay": {
-        "date": "2026-06-18",
-        "sent": 37,
+        "date": "2026-06-26",
+        "sent": 31,
         "state6": "过冷",
-        "max_lbc": 3,
-        "prem_avg": 0.64,
-        "sentDelta": -11.0
+        "max_lbc": 6,
+        "prem_avg": -0.04,
+        "sentDelta": -23.0
       },
       "ladder": [],
       "themes": []
     },
     {
-      "date": "2026-08-18",
-      "similarity": 0.858,
-      "env": {
-        "sent": 39,
-        "state6": "过冷",
-        "temp": 28,
-        "max_lbc": 4,
-        "zt": 78,
-        "zb_rate": 34.1,
-        "prem_avg": 0.94,
-        "damian": 17
-      },
-      "nextDay": {
-        "date": "2026-08-19",
-        "sent": 17,
-        "state6": "冰点",
-        "max_lbc": 3,
-        "prem_avg": -2.64,
-        "sentDelta": -22.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-09-11",
+      "date": "2026-09-17",
       "similarity": 0.847,
       "env": {
-        "sent": 36,
+        "sent": 37,
         "state6": "过冷",
-        "temp": 31,
-        "max_lbc": 4,
-        "zt": 40,
-        "zb_rate": 31,
-        "prem_avg": -0.27,
-        "damian": 11
+        "temp": 51,
+        "max_lbc": 5,
+        "zt": 47,
+        "zb_rate": 30,
+        "prem_avg": -0.02,
+        "damian": 16
       },
       "nextDay": {
-        "date": "2026-09-14",
-        "sent": 60,
+        "date": "2026-09-18",
+        "sent": 66,
         "state6": "微热",
         "max_lbc": 4,
-        "prem_avg": 3.74,
-        "sentDelta": 24.0
+        "prem_avg": 1.97,
+        "sentDelta": 29.0
       },
       "ladder": [
-        "瑞尔特(4板/家居用品)",
-        "闽东电力(3板/电力)",
-        "鼎信通讯(3板/通信设备)",
-        "中新赛克(2板/计算机设)",
-        "凯盛新能(2板/玻璃玻纤)"
+        "澳弘电子(5板/元件)",
+        "中晶科技(3板/半导体)",
+        "华瓷股份(3板/家居用品)",
+        "内蒙新华(2板/出版)",
+        "世联行(2板/房地产服)"
       ],
       "themes": [
-        "元件",
-        "数字媒体",
-        "玻璃玻纤"
+        "汽车零部",
+        "农产品加",
+        "互联网电"
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "similarity": 0.841,
+      "env": {
+        "sent": 54,
+        "state6": "微冷",
+        "temp": 64,
+        "max_lbc": 4,
+        "zt": 50,
+        "zb_rate": 28,
+        "prem_avg": 2.8,
+        "damian": 7
+      },
+      "nextDay": {
+        "date": "2026-10-22",
+        "sent": 18,
+        "state6": "冰点",
+        "max_lbc": 5,
+        "prem_avg": -2.2,
+        "sentDelta": -36.0
+      },
+      "ladder": [
+        "东安动力(4板/汽车零部)",
+        "海洋王(4板/照明设备)",
+        "润建股份(3板/通信服务)",
+        "同为股份(2板/计算机设)",
+        "日海智能(2板/通信设备)"
+      ],
+      "themes": [
+        "出版",
+        "通用设备",
+        "光学光电"
       ]
     }
   ]

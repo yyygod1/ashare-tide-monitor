@@ -5101,7 +5101,7 @@
   {
     "id": "2026-12-07-deepseek-chat-1796678992",
     "predictDate": "2026-12-07",
-    "targetDate": "",
+    "targetDate": "2026-12-08",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-07T21:29:52Z",
@@ -5190,6 +5190,145 @@
       "state6": "微冷",
       "max_lbc": 4,
       "prem_avg": 1.3
+    },
+    "actual": {
+      "date": "2026-12-08",
+      "sent": 75,
+      "state6": "过热",
+      "max_lbc": 4,
+      "prem_avg": 3.3,
+      "zt": 108,
+      "zb_rate": 19,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": false,
+      "heightHit": true,
+      "ztHit": false,
+      "zbRateHit": false,
+      "premiumHit": true,
+      "stanceHit": null,
+      "scored": 7,
+      "hits": 2,
+      "accuracy": 0.29,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "hit",
+        "stance": "miss",
+        "height": "hit",
+        "zt": "miss",
+        "zbRate": "miss",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 1,
+      "coreScored": 3,
+      "coreAccuracy": 0.33,
+      "brierState6": 0.9742,
+      "logLoss": 2.2073,
+      "missReasons": [
+        "数据口径",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-09T23:09:55Z"
+  },
+  {
+    "id": "2026-12-09-deepseek-chat-1796857805",
+    "predictDate": "2026-12-09",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-09T23:10:05Z",
+    "prediction": {
+      "stance": "中性",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "震荡",
+      "crossValidation": "分歧",
+      "state6Next": "微冷",
+      "state6Probs": {
+        "冰点": 0.15,
+        "过冷": 0.2,
+        "微冷": 0.3,
+        "微热": 0.25,
+        "过热": 0.08,
+        "沸点": 0.02
+      },
+      "sentimentRange": [
+        44,
+        56
+      ],
+      "heightRange": [
+        4,
+        6
+      ],
+      "ztRange": [
+        40,
+        65
+      ],
+      "zbRateRange": [
+        22,
+        32
+      ],
+      "bigFaceRange": [
+        8,
+        18
+      ],
+      "streakRange": [
+        8,
+        14
+      ],
+      "redRatioRange": null,
+      "premiumSign": "正",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "捷荣技术(3板/消费电子)",
+        "华立股份(3板/装修建材)",
+        "西安饮食(2板/酒店餐饮)",
+        "中央商场(2板/一般零售)"
+      ],
+      "focusThemes": [
+        "消费电子",
+        "装修建材",
+        "一般零售"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥44",
+        "次日炸板率≤25%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价>1.5%",
+        "3板以上出现唯一高标封板"
+      ],
+      "middleBand": "<40失效不参与；40~44模糊观望等尾盘确认；44~56必要区满足即1成试仓；56~70模糊只做2板卡位不追高；≥70失效转追高区回避",
+      "invalidConditions": [
+        "情绪分跌破40",
+        "炸板率升破35%",
+        "昨涨停溢价转负且大面>20家"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "状态定义",
+      "dataBasis": "收盘实盘",
+      "riskNote": "高标断板后反抽与溢价弱正但大面双位数是主要亏钱来源"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是：资金温度 46 与最高板 5、涨停 53 家并不背离，真正背离的是「昨涨停溢价 0.84%（弱正）」与「大面 13 家」——赚钱效应偏薄而亏钱效应仍在，属于微冷环境下的弱修复，不是低吸区也不是追高区。\n\n对照节点统计：冰点/过冷区次日上行 85%（95%CI 72~93%），但今日情绪分 51 不在该区间；溢价转正次日上行仅 36%、情绪跳升仅 30%，今日两者均未触发（溢价 0.84% 属弱正，昨日跳升已兑现为今日 -24 分回落）。因此今日更接近「跳升后回落的第一天」，历史性价比中性偏低。\n\n相似日 8 例次日情绪分变化：+8、+2、+6、+9、+29、-22、-23、-36，中位数约 +4，但负向尾部很重（3 例跌 20 分以上），分歧明显。\n\n主结果：次日情绪分区间 44~56，方向震荡，置信度：中（0.55）。六态仅作辅助：微冷 30%、微热 25%、过冷 20%、冰点 15%、过热 8%、沸点 2%。\n\n数据质量：zbRate=ok、bigFace=ok、redRatio=missing（无全市场红盘率数据），redRatio 缺失使区间宽度不敢收窄，置信度压至中档。\n\n基准对照：区间宽度 12 对应历史命中基准约 40%，本次置信度 0.55 略高于基准，属弱优势。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏空（溢价转正/跳升样本次日上行仅 30~36%）、相似日＝分歧（中位 +4 但尾部 -22~-36）、状态转移＝偏空（微冷→微热仅 23%，冰点+过冷合计 38%）⇒ 综合：分歧。\n\n相似日梯队显示，10-20、10-21、09-17 三例当时均有 4~5 板高标存在，次日分化剧烈：09-17 高标延续（澳弘电子 5 板）后情绪 +29，10-21 高标断板后情绪 -36。今日最高板 5（电科网安 4 板后已断，捷荣技术、华立股份 3 板），梯队偏薄，重点观察 3 板以上能否出现唯一高标接力，以及 2 板卡位股（西安饮食、中央商场）能否换手充分。\n\n重点关注名单（仅观察，非推荐）：捷荣技术(3板/消费电子)、华立股份(3板/装修建材)、西安饮食(2板/酒店餐饮)、中央商场(2板/一般零售)。\n\n**3) 入场条件与失效条件**\n\nentryNecessary：①次日情绪分 ≥44；②次日炸板率 ≤25%。\nentryConfirm：昨涨停溢价转正 >1.5%；3 板以上出现唯一高标封板。\nmiddleBand：<40 失效（不参与）；40~44 模糊（观望，等尾盘确认）；44~56 必要区（满足即 1 成试仓）；56~70 模糊（只做 2 板卡位，不追高）；≥70 失效（转追高区，回避）。\ninvalidConditions：情绪分跌破 40；炸板率升破 35%；昨涨停溢价转负且大面 >20 家。\n\n**4) 风险与仓位**\n\n样本局限：节点台账已复核 38 次（≥30），相似日有效匹配 8 例（≥3），但 redRatio 缺失、六态先验 walk-forward 成绩（Top1 24%、Brier 0.8863）劣于基准（27.3%、0.8064），六态不可作主结论。回避情形：高标断板后的次日反抽、溢价弱正但大面仍双位数。\n\n仓位建议：1 成试仓（分歧环境不加重仓）。\n\n上次预测（12-07→12-08 中性）实际情绪分 75，失准归因：状态定义。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-09",
+      "sent": 51,
+      "state6": "微冷",
+      "max_lbc": 5,
+      "prem_avg": 0.84
     },
     "actual": null,
     "score": null,
