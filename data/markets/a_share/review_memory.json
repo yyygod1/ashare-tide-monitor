@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:09:55Z",
+  "updatedAt": "2026-12-11T01:13:33Z",
   "rows": 120,
   "range": {
     "start": "2026-06-16",
@@ -8,21 +8,21 @@
   "stats": {
     "冰点/过冷区": {
       "count": 46,
-      "avgScore": 0.719,
+      "avgScore": 0.713,
       "winRate": 0.85,
       "forwardLooking": false,
       "desc": "次日情绪分上行=记为胜"
     },
     "低位拐点(次日验证)": {
       "count": 39,
-      "avgScore": 1.031,
+      "avgScore": 1.024,
       "winRate": null,
       "forwardLooking": true,
       "desc": "标签含次日信息，胜率自证、不可引用"
     },
     "情绪跳升": {
       "count": 50,
-      "avgScore": -0.328,
+      "avgScore": -0.327,
       "winRate": 0.3,
       "forwardLooking": false,
       "desc": "次日情绪分上行=记为胜"
@@ -5936,11 +5936,11 @@
         },
         "in3Days": {
           "date": "2026-11-25",
-          "sent": 30,
-          "sentDelta": -1.0,
+          "sent": 35,
+          "sentDelta": 4.0,
           "state6": "过冷",
           "premDelta": 1.37,
-          "maxLbcDelta": 0
+          "maxLbcDelta": 1
         }
       },
       "score": 2.882
@@ -6040,10 +6040,10 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 30,
+        "sent": 35,
         "state6": "过冷",
         "temp": 23,
-        "max_lbc": 4,
+        "max_lbc": 5,
         "zt": 51,
         "zb_rate": 37,
         "prem_avg": -1.03,
@@ -6075,8 +6075,8 @@
           },
           {
             "theme": "航空装备",
-            "net": 2,
-            "zt": 2,
+            "net": 1,
+            "zt": 1,
             "max_lbc": 2,
             "core": [
               "利君股份(2板)"
@@ -6085,12 +6085,11 @@
           }
         ],
         "ladder": [
+          "中京电子(5板/元件)",
           "金新农(4板/饲料)",
           "克来机电(4板/汽车零部)",
           "汇洲智能(3板/通用设备)",
-          "杭州解百(3板/一般零售)",
-          "天圣制药(2板/化学制药)",
-          "全筑股份(2板/装修装饰)"
+          "杭州解百(3板/一般零售)"
         ],
         "lhbBuy": [
           "九阳股份(净+3.72亿, 10.01%)",
@@ -6102,21 +6101,21 @@
         "nextDay": {
           "date": "2026-11-26",
           "sent": 65,
-          "sentDelta": 35.0,
+          "sentDelta": 30.0,
           "state6": "微热",
           "premDelta": 3.35,
-          "maxLbcDelta": 1
+          "maxLbcDelta": 0
         },
         "in3Days": {
           "date": "2026-11-30",
-          "sent": 83,
-          "sentDelta": 53.0,
-          "state6": "过热",
-          "premDelta": 1.81,
-          "maxLbcDelta": 1
+          "sent": 85,
+          "sentDelta": 50.0,
+          "state6": "沸点",
+          "premDelta": 3.01,
+          "maxLbcDelta": 0
         }
       },
-      "score": 1.308
+      "score": 1.058
     },
     {
       "date": "2026-11-26",
@@ -6177,8 +6176,8 @@
         "ladder": [
           "克来机电(5板/汽车零部)",
           "杭州解百(4板/一般零售)",
-          "天圣制药(3板/化学制药)",
-          "利君股份(3板/航空装备)"
+          "利君股份(3板/航空装备)",
+          "天圣制药(3板/化学制药)"
         ],
         "lhbBuy": [
           "拓维信息(净+3.99亿, 10.03%)",
@@ -6226,47 +6225,45 @@
       "leaders": {
         "themes": [
           {
+            "theme": "IT服务Ⅱ",
+            "net": 6.39,
+            "zt": 50,
+            "max_lbc": 2,
+            "core": [
+              "常山北明(2板)"
+            ],
+            "follow": [
+              "天亿马(1板)",
+              "浙大网新(1板)"
+            ]
+          },
+          {
             "theme": "半导体",
-            "net": 4.82,
-            "zt": 66,
+            "net": 0.76,
+            "zt": 51,
             "max_lbc": 2,
             "core": [
               "三佳科技(2板)"
             ],
             "follow": [
               "大港股份(2板)",
-              "有研硅(1板)"
+              "金海通(1板)"
             ]
           },
           {
-            "theme": "IT服务Ⅱ",
-            "net": 4.2,
-            "zt": 36,
-            "max_lbc": 2,
-            "core": [
-              "常山北明(2板)"
-            ],
-            "follow": [
-              "浙大网新(1板)",
-              "大位科技(1板)"
-            ]
-          },
-          {
-            "theme": "专用设备",
-            "net": 0.42,
-            "zt": 16,
+            "theme": "环境治理",
+            "net": 0.31,
+            "zt": 4,
             "max_lbc": 1,
             "core": [
-              "南兴股份(1板)",
-              "芯碁微装(1板)"
+              "德林海(1板)",
+              "艾布鲁(1板)"
             ],
-            "follow": [
-              "英维克(1板)",
-              "威派格(1板)"
-            ]
+            "follow": []
           }
         ],
         "ladder": [
+          "克来机电(6板/汽车零部)",
           "克来机电(6板/汽车零部)",
           "利君股份(4板/航空装备)",
           "利君股份(4板/航空装备)",
@@ -6282,10 +6279,10 @@
       "outcome": {
         "nextDay": {
           "date": "2026-11-30",
-          "sent": 83,
-          "sentDelta": -12.0,
-          "state6": "过热",
-          "premDelta": -5.77,
+          "sent": 85,
+          "sentDelta": -10.0,
+          "state6": "沸点",
+          "premDelta": -4.57,
           "maxLbcDelta": -1
         },
         "in3Days": {
@@ -6297,7 +6294,7 @@
           "maxLbcDelta": 0
         }
       },
-      "score": -1.328
+      "score": -1.095
     },
     {
       "date": "2026-12-02",
@@ -6414,8 +6411,8 @@
         "themes": [
           {
             "theme": "IT服务Ⅱ",
-            "net": 6.5,
-            "zt": 4,
+            "net": 3.91,
+            "zt": 3,
             "max_lbc": 2,
             "core": [
               "神州信息(2板)"
@@ -6439,18 +6436,19 @@
             ]
           },
           {
-            "theme": "种植业",
-            "net": 3.37,
-            "zt": 2,
+            "theme": "农产品加",
+            "net": 2.75,
+            "zt": 1,
             "max_lbc": 1,
             "core": [
-              "万向德农(1板)"
+              "东方海洋(1板)"
             ],
             "follow": []
           }
         ],
         "ladder": [
           "大唐电信(3板/通信设备)",
+          "格尔软件(3板/软件开发)",
           "神州信息(2板/IT服务Ⅱ)",
           "电科网安(2板/计算机设)",
           "华立股份(1板/装修建材)",
@@ -6473,10 +6471,10 @@
         },
         "in3Days": {
           "date": "2026-12-09",
-          "sent": 51,
-          "sentDelta": 37.0,
+          "sent": 53,
+          "sentDelta": 39.0,
           "state6": "微冷",
-          "premDelta": 4.07,
+          "premDelta": 2.99,
           "maxLbcDelta": 2
         }
       },
@@ -6638,15 +6636,15 @@
       "outcome": {
         "nextDay": {
           "date": "2026-12-09",
-          "sent": 51,
-          "sentDelta": -24.0,
+          "sent": 53,
+          "sentDelta": -22.0,
           "state6": "微冷",
-          "premDelta": -2.46,
+          "premDelta": -3.54,
           "maxLbcDelta": 1
         },
         "in3Days": null
       },
-      "score": -0.643
+      "score": -0.79
     }
   ]
 }
