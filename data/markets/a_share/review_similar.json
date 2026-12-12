@@ -1,154 +1,15 @@
 {
-  "computedAt": "2026-12-11T01:13:33Z",
-  "baseDate": "2026-12-09",
-  "threshold": 0.765,
+  "computedAt": "2026-12-12T01:15:44Z",
+  "baseDate": "2026-12-10",
+  "threshold": 0.758,
   "similarityMode": "relative",
   "candidateCount": 115,
   "effectiveMatches": 8,
   "fallback": null,
   "matches": [
     {
-      "date": "2026-10-26",
-      "similarity": 0.88,
-      "env": {
-        "sent": 54,
-        "state6": "微冷",
-        "temp": 46,
-        "max_lbc": 4,
-        "zt": 55,
-        "zb_rate": 29,
-        "prem_avg": 2.36,
-        "damian": 10
-      },
-      "nextDay": {
-        "date": "2026-10-27",
-        "sent": 32,
-        "state6": "过冷",
-        "max_lbc": 5,
-        "prem_avg": 0.55,
-        "sentDelta": -22.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-09-17",
-      "similarity": 0.85,
-      "env": {
-        "sent": 37,
-        "state6": "过冷",
-        "temp": 51,
-        "max_lbc": 5,
-        "zt": 47,
-        "zb_rate": 30,
-        "prem_avg": -0.02,
-        "damian": 16
-      },
-      "nextDay": {
-        "date": "2026-09-18",
-        "sent": 66,
-        "state6": "微热",
-        "max_lbc": 4,
-        "prem_avg": 1.97,
-        "sentDelta": 29.0
-      },
-      "ladder": [
-        "澳弘电子(5板/元件)",
-        "中晶科技(3板/半导体)",
-        "华瓷股份(3板/家居用品)",
-        "内蒙新华(2板/出版)",
-        "世联行(2板/房地产服)"
-      ],
-      "themes": [
-        "汽车零部",
-        "农产品加",
-        "互联网电"
-      ]
-    },
-    {
-      "date": "2026-08-25",
-      "similarity": 0.843,
-      "env": {
-        "sent": 49,
-        "state6": "微冷",
-        "temp": 74,
-        "max_lbc": 5,
-        "zt": 65,
-        "zb_rate": 32.5,
-        "prem_avg": 0.36,
-        "damian": 7
-      },
-      "nextDay": {
-        "date": "2026-08-26",
-        "sent": 55,
-        "state6": "微热",
-        "max_lbc": 5,
-        "prem_avg": 2.34,
-        "sentDelta": 6.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-06-25",
-      "similarity": 0.834,
-      "env": {
-        "sent": 54,
-        "state6": "微冷",
-        "temp": 57,
-        "max_lbc": 5,
-        "zt": 85,
-        "zb_rate": 30.6,
-        "prem_avg": 2.44,
-        "damian": 8
-      },
-      "nextDay": {
-        "date": "2026-06-26",
-        "sent": 31,
-        "state6": "过冷",
-        "max_lbc": 6,
-        "prem_avg": -0.04,
-        "sentDelta": -23.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-09-24",
-      "similarity": 0.83,
-      "env": {
-        "sent": 45,
-        "state6": "微冷",
-        "temp": 23,
-        "max_lbc": 5,
-        "zt": 52,
-        "zb_rate": 16,
-        "prem_avg": -0.04,
-        "damian": 20
-      },
-      "nextDay": {
-        "date": "2026-09-28",
-        "sent": 29,
-        "state6": "过冷",
-        "max_lbc": 5,
-        "prem_avg": -1.91,
-        "sentDelta": -16.0
-      },
-      "ladder": [
-        "新华文轩(5板/出版)",
-        "泰慕士(4板/服装家纺)",
-        "新华传媒(4板/出版)",
-        "天威视讯(3板/电视广播)"
-      ],
-      "themes": [
-        "林业Ⅱ",
-        "IT服务Ⅱ",
-        "通用设备"
-      ]
-    },
-    {
       "date": "2026-10-21",
-      "similarity": 0.828,
+      "similarity": 0.872,
       "env": {
         "sent": 54,
         "state6": "微冷",
@@ -181,52 +42,192 @@
       ]
     },
     {
-      "date": "2026-07-15",
-      "similarity": 0.827,
+      "date": "2026-08-26",
+      "similarity": 0.871,
       "env": {
-        "sent": 48,
-        "state6": "微冷",
-        "temp": 48,
-        "max_lbc": 4,
-        "zt": 71,
-        "zb_rate": 37.2,
-        "prem_avg": 1.44,
-        "damian": 10
+        "sent": 55,
+        "state6": "微热",
+        "temp": 76,
+        "max_lbc": 5,
+        "zt": 52,
+        "zb_rate": 39.6,
+        "prem_avg": 2.34,
+        "damian": 2
       },
       "nextDay": {
-        "date": "2026-07-16",
-        "sent": 50,
-        "state6": "微冷",
-        "max_lbc": 5,
-        "prem_avg": 2.42,
-        "sentDelta": 2.0
+        "date": "2026-08-27",
+        "sent": 73,
+        "state6": "过热",
+        "max_lbc": 6,
+        "prem_avg": 2.55,
+        "sentDelta": 18.0
       },
       "ladder": [],
       "themes": []
     },
     {
-      "date": "2026-07-08",
-      "similarity": 0.826,
+      "date": "2026-08-07",
+      "similarity": 0.861,
       "env": {
-        "sent": 49,
+        "sent": 44,
         "state6": "微冷",
-        "temp": 38,
-        "max_lbc": 7,
-        "zt": 46,
-        "zb_rate": 35.6,
-        "prem_avg": 0.9,
-        "damian": 6
+        "temp": 86,
+        "max_lbc": 4,
+        "zt": 74,
+        "zb_rate": 32.2,
+        "prem_avg": 1.1,
+        "damian": 16
       },
       "nextDay": {
-        "date": "2026-07-09",
-        "sent": 57,
+        "date": "2026-08-10",
+        "sent": 69,
         "state6": "微热",
-        "max_lbc": 8,
-        "prem_avg": 1.17,
-        "sentDelta": 8.0
+        "max_lbc": 5,
+        "prem_avg": 2.66,
+        "sentDelta": 25.0
       },
       "ladder": [],
       "themes": []
+    },
+    {
+      "date": "2026-09-08",
+      "similarity": 0.856,
+      "env": {
+        "sent": 60,
+        "state6": "微热",
+        "temp": 68,
+        "max_lbc": 4,
+        "zt": 73,
+        "zb_rate": 34,
+        "prem_avg": 2.91,
+        "damian": 2
+      },
+      "nextDay": {
+        "date": "2026-09-09",
+        "sent": 43,
+        "state6": "微冷",
+        "max_lbc": 5,
+        "prem_avg": 1.1,
+        "sentDelta": -17.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-10-26",
+      "similarity": 0.834,
+      "env": {
+        "sent": 54,
+        "state6": "微冷",
+        "temp": 46,
+        "max_lbc": 4,
+        "zt": 55,
+        "zb_rate": 29,
+        "prem_avg": 2.36,
+        "damian": 10
+      },
+      "nextDay": {
+        "date": "2026-10-27",
+        "sent": 32,
+        "state6": "过冷",
+        "max_lbc": 5,
+        "prem_avg": 0.55,
+        "sentDelta": -22.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-08-25",
+      "similarity": 0.83,
+      "env": {
+        "sent": 49,
+        "state6": "微冷",
+        "temp": 73,
+        "max_lbc": 5,
+        "zt": 65,
+        "zb_rate": 32.5,
+        "prem_avg": 0.36,
+        "damian": 7
+      },
+      "nextDay": {
+        "date": "2026-08-26",
+        "sent": 55,
+        "state6": "微热",
+        "max_lbc": 5,
+        "prem_avg": 2.34,
+        "sentDelta": 6.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-10-28",
+      "similarity": 0.829,
+      "env": {
+        "sent": 59,
+        "state6": "微热",
+        "temp": 84,
+        "max_lbc": 5,
+        "zt": 72,
+        "zb_rate": 49,
+        "prem_avg": 2.37,
+        "damian": 6
+      },
+      "nextDay": {
+        "date": "2026-10-29",
+        "sent": 16,
+        "state6": "冰点",
+        "max_lbc": 4,
+        "prem_avg": -2.04,
+        "sentDelta": -43.0
+      },
+      "ladder": [
+        "襄阳轴承(5板/汽车零部)",
+        "青岛食品(3板/休闲食品)",
+        "光洋股份(3板/汽车零部)",
+        "东贝集团(2板/家电零部)",
+        "茂业商业(2板/一般零售)"
+      ],
+      "themes": [
+        "汽车零部",
+        "塑料",
+        "电子化学"
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "similarity": 0.828,
+      "env": {
+        "sent": 60,
+        "state6": "微热",
+        "temp": 61,
+        "max_lbc": 4,
+        "zt": 55,
+        "zb_rate": 35,
+        "prem_avg": 3.74,
+        "damian": 2
+      },
+      "nextDay": {
+        "date": "2026-09-15",
+        "sent": 33,
+        "state6": "过冷",
+        "max_lbc": 5,
+        "prem_avg": 0.31,
+        "sentDelta": -27.0
+      },
+      "ladder": [
+        "闽东电力(4板/电力)",
+        "中新赛克(3板/计算机设)",
+        "超声电子(3板/元件)",
+        "正和生态(2板/环境治理)",
+        "通达股份(2板/电网设备)"
+      ],
+      "themes": [
+        "元件",
+        "通用设备",
+        "电力"
+      ]
     }
   ]
 }
