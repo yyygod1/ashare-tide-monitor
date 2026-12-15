@@ -5379,7 +5379,7 @@
   {
     "id": "2026-12-10-deepseek-chat-1797038151",
     "predictDate": "2026-12-10",
-    "targetDate": "",
+    "targetDate": "2026-12-11",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-12T01:15:51Z",
@@ -5471,6 +5471,148 @@
       "state6": "微冷",
       "max_lbc": 4,
       "prem_avg": 2.65
+    },
+    "actual": {
+      "date": "2026-12-11",
+      "sent": 73,
+      "state6": "过热",
+      "max_lbc": 5,
+      "prem_avg": 3.01,
+      "zt": 57,
+      "zb_rate": 21,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": false,
+      "heightHit": true,
+      "ztHit": true,
+      "zbRateHit": false,
+      "premiumHit": true,
+      "stanceHit": null,
+      "scored": 7,
+      "hits": 3,
+      "accuracy": 0.43,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "hit",
+        "stance": "miss",
+        "height": "hit",
+        "zt": "hit",
+        "zbRate": "miss",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 1,
+      "coreScored": 3,
+      "coreAccuracy": 0.33,
+      "brierState6": 0.8606,
+      "logLoss": 1.772,
+      "missReasons": [
+        "数据口径",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-15T04:37:45Z"
+  },
+  {
+    "id": "2026-12-14-deepseek-chat-1797309471",
+    "predictDate": "2026-12-14",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-15T04:37:51Z",
+    "prediction": {
+      "stance": "中性",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "震荡",
+      "crossValidation": "偏空",
+      "state6Next": "微冷",
+      "state6Probs": {
+        "冰点": 0.14,
+        "过冷": 0.33,
+        "微冷": 0.19,
+        "微热": 0.0,
+        "过热": 0.24,
+        "沸点": 0.1
+      },
+      "sentimentRange": [
+        45,
+        57
+      ],
+      "heightRange": [
+        5,
+        6
+      ],
+      "ztRange": [
+        40,
+        55
+      ],
+      "zbRateRange": [
+        35,
+        50
+      ],
+      "bigFaceRange": [
+        5,
+        10
+      ],
+      "streakRange": [
+        8,
+        14
+      ],
+      "redRatioRange": null,
+      "premiumSign": "正",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "西安饮食(5板/酒店餐饮)",
+        "峨眉山Ａ(3板/旅游及景)",
+        "华新精科(3板/电机Ⅱ)",
+        "富奥股份(2板/汽车零部)",
+        "桂林旅游(2板/旅游及景)"
+      ],
+      "focusThemes": [
+        "通用设备",
+        "IT服务Ⅱ",
+        "农化制品"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥45",
+        "次日炸板率≤35%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价维持>1.5%",
+        "最高板不降至4以下",
+        "大面数≤5"
+      ],
+      "middleBand": "<40失效不参与；40~45模糊仅观察；45~57必要区满足必要条件可小仓试；57~70模糊需entryConfirm至少两项确认；≥70追高区回避",
+      "invalidConditions": [
+        "情绪分<40",
+        "炸板率>45%",
+        "昨涨停溢价转负",
+        "最高板降至3以下"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "状态定义",
+      "dataBasis": "收盘实盘",
+      "riskNote": "微热区叠加高炸板率，接力资金承接弱，追高易吃大面"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是资金温度 69 与炸板率 46% 的背离——温度仍偏暖，但近半数涨停被砸，接力资金承接力弱于表面读数。今日情绪分 57（微热）、最高板 6、涨停 50 家、大面 7、昨涨停溢价 3.11%（显著正），veto 微冷命中 T4。按节点统计，当前不属于高性价比低吸区：冰点/过冷区 43 次、次日上行 86%（95%CI 73~93%）才是有效低吸样本，而今日既非冰点也非过冷；「情绪跳升」51 次、次日上行仅 29%（95%CI 18~43%），「溢价转正」26 次、38%，均偏空，今日溢价显著正叠加微热，更接近这两类需回避的追高/衰减节点。最近节点 12-11 情绪跳升后次日已回落 -16.0，12-10 溢价转正后次日冲高 73 再回落，说明微热区的上行多为一次性脉冲。主结果：次日情绪分区间 45~57，方向震荡偏下，置信度：中（0.55）。六态辅助标签：微冷（先验 19%），但该先验 walk-forward Top1 仅 28%、Brier 0.8945 劣于基准 0.8064，仅作标签不作主结论。数据质量：zbRate=ok、bigFace=ok、redRatio=missing（未提供全市场红盘率），redRatio 缺失使置信度下调一档。基准对照：区间宽度 12 对应历史命中基准约 40%，本次置信度 0.55 略高于基准，属弱优势。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏空（跳升/溢价转正次日上行仅 29%/38%）、相似日＝分歧（8 个近邻中 6 个次日下行，2 个上行）、状态转移＝偏空（微热→过冷 33%、过热 24%，微热 0%）⇒ 综合：偏空。相似日梯队显示，下行样本（10-28、11-24、09-14、10-21）多为 4~5 板高度、汽车零部/通用设备等旧题材接力失败；上行样本（08-26、07-22）则靠高度维持与溢价续正。明日重点观察 3 板以上接力是否断板，以及 2 板卡位能否换手充分；首板换手充分者优先于高位接力。重点关注名单（仅作当时梯队观察对象）：西安饮食(5板/酒店餐饮)、峨眉山Ａ(3板/旅游及景)、华新精科(3板/电机Ⅱ)、富奥股份(2板/汽车零部)、桂林旅游(2板/旅游及景)。题材关注：通用设备、IT服务Ⅱ、农化制品。\n\n**3) 入场条件与失效条件**\n\nentryNecessary（须全部满足）：①次日情绪分 ≥45；②次日炸板率 ≤35%。entryConfirm：昨涨停溢价维持 >1.5%；最高板不降至 4 以下；大面数 ≤5。middleBand（无缝隙覆盖）：<40 失效（不参与）；40~45 模糊（仅观察，不出手）；45~57 必要区（满足必要条件可小仓试）；57~70 模糊（需 entryConfirm 至少两项确认）；≥70 追高区（回避，不新开仓）。失效条件：情绪分 <40；炸板率 >45%；昨涨停溢价转负；最高板降至 3 以下。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 40 次（≥30），相似日有效匹配 8 个（≥3），但 redRatio 缺失、六态先验劣于基准，且近 8 次核心维命中仅 44%（4/8 量级，低于基准优势不明显），故仓位从严。回避情形：高位 5~6 板断板、炸板率继续走高、溢价由正转负。仓位建议：1成试仓（仅满足必要条件后小仓，不追高）。上次预测（12-10→12-11 中性）实际情绪分 73 过热，失准归因：状态定义。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-14",
+      "sent": 57,
+      "state6": "微热",
+      "max_lbc": 6,
+      "prem_avg": 3.11
     },
     "actual": null,
     "score": null,
