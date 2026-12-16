@@ -1,83 +1,15 @@
 {
-  "computedAt": "2026-12-16T03:31:14Z",
-  "baseDate": "2026-12-15",
-  "threshold": 0.772,
+  "computedAt": "2026-12-16T18:41:38Z",
+  "baseDate": "2026-12-16",
+  "threshold": 0.758,
   "similarityMode": "relative",
   "candidateCount": 116,
   "effectiveMatches": 8,
   "fallback": null,
   "matches": [
     {
-      "date": "2026-11-17",
-      "similarity": 0.914,
-      "env": {
-        "sent": 33,
-        "state6": "过冷",
-        "temp": 48,
-        "max_lbc": 3,
-        "zt": 37,
-        "zb_rate": 35,
-        "prem_avg": 0.46,
-        "damian": 10
-      },
-      "nextDay": {
-        "date": "2026-11-18",
-        "sent": 42,
-        "state6": "微冷",
-        "max_lbc": 4,
-        "prem_avg": 1.46,
-        "sentDelta": 9.0
-      },
-      "ladder": [
-        "华东重机(3板/工程机械)",
-        "顺钠股份(2板/电网设备)",
-        "长虹美菱(2板/白色家电)",
-        "摩恩电气(1板/电网设备)",
-        "亚泰集团(1板/综合Ⅱ)"
-      ],
-      "themes": [
-        "半导体",
-        "照明设备",
-        "化学制品"
-      ]
-    },
-    {
-      "date": "2026-09-10",
-      "similarity": 0.912,
-      "env": {
-        "sent": 25,
-        "state6": "过冷",
-        "temp": 49,
-        "max_lbc": 4,
-        "zt": 35,
-        "zb_rate": 39,
-        "prem_avg": -0.32,
-        "damian": 13
-      },
-      "nextDay": {
-        "date": "2026-09-11",
-        "sent": 35,
-        "state6": "过冷",
-        "max_lbc": 4,
-        "prem_avg": -0.27,
-        "sentDelta": 10.0
-      },
-      "ladder": [
-        "桂林旅游(4板/旅游及景)",
-        "瑞尔特(3板/家居用品)",
-        "云煤能源(3板/焦炭Ⅱ)",
-        "新农开发(2板/种植业)",
-        "国创高新(2板/炼化及贸)"
-      ],
-      "themes": [
-        "元件",
-        "电力",
-        "游戏Ⅱ"
-      ]
-    },
-    {
       "date": "2026-10-19",
-      "similarity": 0.878,
+      "similarity": 0.887,
       "env": {
         "sent": 32,
         "state6": "过冷",
@@ -111,8 +43,110 @@
       ]
     },
     {
+      "date": "2026-09-10",
+      "similarity": 0.884,
+      "env": {
+        "sent": 26,
+        "state6": "过冷",
+        "temp": 50,
+        "max_lbc": 4,
+        "zt": 35,
+        "zb_rate": 39,
+        "prem_avg": -0.32,
+        "damian": 13
+      },
+      "nextDay": {
+        "date": "2026-09-11",
+        "sent": 36,
+        "state6": "过冷",
+        "max_lbc": 4,
+        "prem_avg": -0.27,
+        "sentDelta": 10.0
+      },
+      "ladder": [
+        "桂林旅游(4板/旅游及景)",
+        "瑞尔特(3板/家居用品)",
+        "云煤能源(3板/焦炭Ⅱ)",
+        "新农开发(2板/种植业)",
+        "国创高新(2板/炼化及贸)"
+      ],
+      "themes": [
+        "元件",
+        "电力",
+        "游戏Ⅱ"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "similarity": 0.876,
+      "env": {
+        "sent": 33,
+        "state6": "过冷",
+        "temp": 48,
+        "max_lbc": 3,
+        "zt": 37,
+        "zb_rate": 35,
+        "prem_avg": 0.46,
+        "damian": 10
+      },
+      "nextDay": {
+        "date": "2026-11-18",
+        "sent": 42,
+        "state6": "微冷",
+        "max_lbc": 4,
+        "prem_avg": 1.46,
+        "sentDelta": 9.0
+      },
+      "ladder": [
+        "华东重机(3板/工程机械)",
+        "顺钠股份(2板/电网设备)",
+        "长虹美菱(2板/白色家电)",
+        "摩恩电气(1板/电网设备)",
+        "亚泰集团(1板/综合Ⅱ)"
+      ],
+      "themes": [
+        "半导体",
+        "照明设备",
+        "化学制品"
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "similarity": 0.854,
+      "env": {
+        "sent": 34,
+        "state6": "过冷",
+        "temp": 66,
+        "max_lbc": 5,
+        "zt": 44,
+        "zb_rate": 43,
+        "prem_avg": 0.12,
+        "damian": 12
+      },
+      "nextDay": {
+        "date": "2026-09-04",
+        "sent": 24,
+        "state6": "冰点",
+        "max_lbc": 5,
+        "prem_avg": -0.54,
+        "sentDelta": -10.0
+      },
+      "ladder": [
+        "国芳集团(5板/一般零售)",
+        "集泰股份(4板/化学制品)",
+        "龙版传媒(4板/出版)",
+        "云南旅游(2板/旅游及景)",
+        "太阳电缆(2板/电网设备)"
+      ],
+      "themes": [
+        "汽车零部",
+        "工业金属",
+        "电网设备"
+      ]
+    },
+    {
       "date": "2026-09-15",
-      "similarity": 0.877,
+      "similarity": 0.846,
       "env": {
         "sent": 33,
         "state6": "过冷",
@@ -145,11 +179,11 @@
     },
     {
       "date": "2026-07-20",
-      "similarity": 0.877,
+      "similarity": 0.829,
       "env": {
-        "sent": 35,
+        "sent": 36,
         "state6": "过冷",
-        "temp": 48,
+        "temp": 50,
         "max_lbc": 3,
         "zt": 53,
         "zb_rate": 49.6,
@@ -158,22 +192,22 @@
       },
       "nextDay": {
         "date": "2026-07-21",
-        "sent": 74,
+        "sent": 76,
         "state6": "过热",
         "max_lbc": 4,
         "prem_avg": 1.2,
-        "sentDelta": 39.0
+        "sentDelta": 40.0
       },
       "ladder": [],
       "themes": []
     },
     {
       "date": "2026-07-24",
-      "similarity": 0.874,
+      "similarity": 0.827,
       "env": {
         "sent": 25,
         "state6": "过冷",
-        "temp": 36,
+        "temp": 38,
         "max_lbc": 4,
         "zt": 40,
         "zb_rate": 44.2,
@@ -182,72 +216,38 @@
       },
       "nextDay": {
         "date": "2026-07-27",
-        "sent": 85,
+        "sent": 87,
         "state6": "沸点",
         "max_lbc": 5,
         "prem_avg": 2.45,
-        "sentDelta": 60.0
+        "sentDelta": 62.0
       },
       "ladder": [],
       "themes": []
     },
     {
-      "date": "2026-07-17",
-      "similarity": 0.846,
+      "date": "2026-08-21",
+      "similarity": 0.825,
       "env": {
         "sent": 25,
         "state6": "过冷",
-        "temp": 20,
+        "temp": 77,
         "max_lbc": 3,
-        "zt": 32,
-        "zb_rate": 41,
-        "prem_avg": -1.09,
-        "damian": 15
+        "zt": 54,
+        "zb_rate": 28.6,
+        "prem_avg": -1.66,
+        "damian": 26
       },
       "nextDay": {
-        "date": "2026-07-20",
-        "sent": 35,
+        "date": "2026-08-24",
+        "sent": 33,
         "state6": "过冷",
-        "max_lbc": 3,
-        "prem_avg": 0.5,
-        "sentDelta": 10.0
+        "max_lbc": 4,
+        "prem_avg": 0.05,
+        "sentDelta": 8.0
       },
       "ladder": [],
       "themes": []
-    },
-    {
-      "date": "2026-09-03",
-      "similarity": 0.843,
-      "env": {
-        "sent": 34,
-        "state6": "过冷",
-        "temp": 67,
-        "max_lbc": 5,
-        "zt": 44,
-        "zb_rate": 43,
-        "prem_avg": 0.12,
-        "damian": 12
-      },
-      "nextDay": {
-        "date": "2026-09-04",
-        "sent": 24,
-        "state6": "冰点",
-        "max_lbc": 5,
-        "prem_avg": -0.54,
-        "sentDelta": -10.0
-      },
-      "ladder": [
-        "国芳集团(5板/一般零售)",
-        "集泰股份(4板/化学制品)",
-        "龙版传媒(4板/出版)",
-        "云南旅游(2板/旅游及景)",
-        "太阳电缆(2板/电网设备)"
-      ],
-      "themes": [
-        "汽车零部",
-        "工业金属",
-        "电网设备"
-      ]
     }
   ]
 }

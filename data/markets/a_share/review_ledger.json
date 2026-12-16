@@ -5664,7 +5664,7 @@
   {
     "id": "2026-12-15-deepseek-chat-1797391880",
     "predictDate": "2026-12-15",
-    "targetDate": "",
+    "targetDate": "2026-12-16",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-16T03:31:20Z",
@@ -5759,6 +5759,147 @@
       "state6": "过冷",
       "max_lbc": 3,
       "prem_avg": 0.12
+    },
+    "actual": {
+      "date": "2026-12-16",
+      "sent": 27,
+      "state6": "过冷",
+      "max_lbc": 3,
+      "prem_avg": 0.48,
+      "zt": 32,
+      "zb_rate": 40,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": true,
+      "heightHit": true,
+      "ztHit": false,
+      "zbRateHit": true,
+      "premiumHit": true,
+      "stanceHit": false,
+      "scored": 7,
+      "hits": 4,
+      "accuracy": 0.57,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "hit",
+        "stance": "miss",
+        "height": "hit",
+        "zt": "miss",
+        "zbRate": "hit",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "hit"
+      },
+      "coreHits": 1,
+      "coreScored": 3,
+      "coreAccuracy": 0.33,
+      "brierState6": 0.6482,
+      "logLoss": 1.3093,
+      "missReasons": [
+        "数据口径"
+      ]
+    },
+    "reviewedAt": "2026-12-16T18:41:38Z"
+  },
+  {
+    "id": "2026-12-16-deepseek-chat-1797446503",
+    "predictDate": "2026-12-16",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-16T18:41:43Z",
+    "prediction": {
+      "stance": "低吸区",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "上行",
+      "crossValidation": "分歧",
+      "state6Next": "过冷",
+      "state6Probs": {
+        "冰点": 0.09,
+        "过冷": 0.31,
+        "微冷": 0.19,
+        "微热": 0.12,
+        "过热": 0.19,
+        "沸点": 0.1
+      },
+      "sentimentRange": [
+        27,
+        39
+      ],
+      "heightRange": [
+        3,
+        4
+      ],
+      "ztRange": [
+        30,
+        45
+      ],
+      "zbRateRange": [
+        30,
+        42
+      ],
+      "bigFaceRange": [
+        4,
+        10
+      ],
+      "streakRange": [
+        3,
+        6
+      ],
+      "redRatioRange": null,
+      "premiumSign": "正",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "3板以上接力",
+      "watchlist": [
+        "首开股份(3板/房地产开)",
+        "广宇集团(2板/房地产开)",
+        "兆威机电(2板/电机Ⅱ)",
+        "铁流股份(2板/汽车零部)",
+        "维宏股份(1板/计算机设)"
+      ],
+      "focusThemes": [
+        "汽车零部",
+        "计算机设",
+        "造纸"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥30",
+        "次日炸板率≤35%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价>0.5%",
+        "最高板升至4板",
+        "涨停家数≥40家"
+      ],
+      "middleBand": "<30失效不参与；30~35模糊仅观察不出手；≥35且炸板率≤35%视为必要触发成立",
+      "invalidConditions": [
+        "情绪分跌破27",
+        "炸板率>45%",
+        "最高板降至2板以下",
+        "大面数>10"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "状态定义",
+      "dataBasis": "收盘实盘",
+      "riskNote": "过冷区可继续下探且状态转移先验弱于基准，方向分歧下仅宜轻仓试错"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是资金温度 66 与最高板仅 3、涨停 32 家、炸板率 40% 的背离——温度不低但高度与赚钱效应被压制，属“有资金无梯队”的过冷结构。今日情绪分 27（过冷）、溢价 0.48%（弱正）、大面 8，落在“冰点/过冷区”节点（历史 44 次，次日情绪上行占比 82%，95%CI 68~91%，平均性价比 0.709），属历史性价比较高的低吸区而非追高区；但 12-15→12-16 已验证过冷区可继续下探（情绪 -9.0、溢价 -1.26），故不宜给高置信。主结果：次日情绪分区间 27~39，方向震荡偏上，置信度：中（0.55）。六态仅作辅助：state6Next=过冷，分布见 JSON。数据质量：zbRate=ok、bigFace=ok、redRatio=missing（未提供全市场红盘率，仅影响 redRatioRange 取值，不改变主结论，置信度已按此压一档）。基准对照：区间宽度 12 对应历史命中基准约 40%，本次自评 0.55 略高于基准，属弱优势。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏多（过冷区次日上行 82%）／相似日＝分歧（8 个近邻中 5 个上行、3 个下行，幅度从 -10 到 +62）／状态转移＝偏空（过冷→过冷 31% 为最高单项，先验成绩弱于基准）⇒ 综合：分歧，置信度压一档。相似日梯队显示：过冷日次日走强时，多为“3 板以上接力”打开高度（如 09-15 的 5 板闽东电力、09-10 的 4 板桂林旅游），走弱时则是高位板断层。明日重点观察 3 板首开股份能否晋级、2 板广宇集团/兆威机电能否卡位，以及首板换手是否充分。重点关注名单（仅观察，非推荐）：首开股份(3板/房地产开)、广宇集团(2板/房地产开)、兆威机电(2板/电机Ⅱ)、铁流股份(2板/汽车零部)、维宏股份(1板/计算机设)。题材聚焦汽车零部、计算机设、造纸。\n\n**3) 入场条件与失效条件**\n\n必要条件（须全部满足）：①次日情绪分 ≥30；②次日炸板率 ≤35%。确认项：昨涨停溢价转正且 >0.5%、最高板升至 4 板、涨停家数回升至 40 家以上。中间档处理：<30 失效（不参与）；30~35 模糊（仅观察，不出手）；≥35 且炸板率 ≤35% 才视为必要触发成立。失效条件：情绪分跌破 27 或炸板率 >45%，或最高板降至 2 板以下，或大面数 >10。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 42 次（≥30）、相似日有效匹配 8 个（≥3）、溢价数据齐全，硬约束未触发；但状态转移先验 Brier 0.9007 劣于基准 0.8064，六态信息弱，且 redRatio 缺失。需回避：高位板断层、炸板率继续走高、溢价转负的情形。仓位建议：1成试仓（过冷区低吸但方向分歧，不宜重仓）。回看上次预测（12-15→12-16 预测低吸区，实际过冷、情绪 27）：失准归因取“状态定义”——过冷区内部仍可继续下探，节点标签未区分过冷深度。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-16",
+      "sent": 27,
+      "state6": "过冷",
+      "max_lbc": 3,
+      "prem_avg": 0.48
     },
     "actual": null,
     "score": null,
