@@ -5522,7 +5522,7 @@
   {
     "id": "2026-12-14-deepseek-chat-1797309471",
     "predictDate": "2026-12-14",
-    "targetDate": "",
+    "targetDate": "2026-12-15",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-15T04:37:51Z",
@@ -5613,6 +5613,152 @@
       "state6": "微热",
       "max_lbc": 6,
       "prem_avg": 3.11
+    },
+    "actual": {
+      "date": "2026-12-15",
+      "sent": 28,
+      "state6": "过冷",
+      "max_lbc": 3,
+      "prem_avg": 0.12,
+      "zt": 40,
+      "zb_rate": 41,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": false,
+      "heightHit": false,
+      "ztHit": true,
+      "zbRateHit": true,
+      "premiumHit": true,
+      "stanceHit": null,
+      "scored": 7,
+      "hits": 3,
+      "accuracy": 0.43,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "hit",
+        "stance": "miss",
+        "height": "miss",
+        "zt": "hit",
+        "zbRate": "hit",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 1,
+      "coreScored": 3,
+      "coreAccuracy": 0.33,
+      "brierState6": 0.5722,
+      "logLoss": 1.1087,
+      "missReasons": [
+        "数据口径",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-16T03:31:14Z"
+  },
+  {
+    "id": "2026-12-15-deepseek-chat-1797391880",
+    "predictDate": "2026-12-15",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-16T03:31:20Z",
+    "prediction": {
+      "stance": "低吸区",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "上行",
+      "crossValidation": "偏多",
+      "state6Next": "过冷",
+      "state6Probs": {
+        "冰点": 0.12,
+        "过冷": 0.27,
+        "微冷": 0.21,
+        "微热": 0.12,
+        "过热": 0.18,
+        "沸点": 0.1
+      },
+      "sentimentRange": [
+        30,
+        42
+      ],
+      "heightRange": [
+        3,
+        4
+      ],
+      "ztRange": [
+        35,
+        55
+      ],
+      "zbRateRange": [
+        30,
+        42
+      ],
+      "bigFaceRange": [
+        4,
+        9
+      ],
+      "streakRange": [
+        null,
+        null
+      ],
+      "redRatioRange": [
+        null,
+        null
+      ],
+      "premiumSign": "正",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "利仁科技(2板/小家电)",
+        "首开股份(2板/房地产开)",
+        "大连热电(3板/电力)",
+        "浙江荣泰(1板/汽车零部)",
+        "巨轮智能(1板/专用设备)",
+        "兆威机电(1板/电机Ⅱ)"
+      ],
+      "focusThemes": [
+        "汽车零部",
+        "专用设备",
+        "电机Ⅱ"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥30",
+        "次日炸板率≤35%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价转正且>0.5%",
+        "最高板维持≥3",
+        "大面数≤6"
+      ],
+      "middleBand": "<30失效不参与；30~35模糊仅观察不出手；35~42必要可小仓试；>42且炸板率>35%视为过热追高转观望",
+      "invalidConditions": [
+        "情绪分<30",
+        "炸板率>45%",
+        "最高板降至2板以下",
+        "大面数≥10"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "状态定义",
+      "dataBasis": "收盘实盘",
+      "riskNote": "过冷区修复依赖次日确认，炸板率与大面数未降则低吸逻辑失效"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是：资金温度 51 已回到中性偏暖，但最高板仅 3、涨停 40 家、炸板率 41%（高）、大面 9 家，赚钱效应尚未修复——温度领先于情绪，属于“过冷区内的弱修复起点”，而非追高区。依据：情绪分 28 命中 T2 过冷 veto；节点统计中「冰点/过冷区」出现 45 次、次日情绪上行占比 82%（95%CI 68~91%），是唯一显著偏多的节点类型；而「情绪跳升」「溢价转正」次日上行占比仅 29%/38%，当前不属此类。昨涨停溢价 0.12% 为弱正，未达显著正（>1.5%），说明接力资金仍谨慎。综合判断：更接近历史性价比较高的低吸观察区，但需次日确认，不宜直接重仓。主结果：次日情绪分区间 30~42，方向上行，置信度：中（0.55）。六态辅助标签：过冷（先验 27%，但该先验 walk-forward Top1 仅 23%、Brier 0.9085 劣于基准 0.8064，仅作参考）。数据质量：zbRate=ok、bigFace=ok、redRatio=missing（无全市场红盘率数据），缺失项使置信度下调一档。基准对照：区间宽度 12 对应历史命中基准约 40%，本次置信度 0.55 略高于基准，属弱优势。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏多（过冷区次日上行 82%）｜相似日＝偏多（8 个有效匹配中 6 个次日情绪上行，+9~+60）｜状态转移＝分歧（过冷 27%、微冷 21%、过热 18%，Top1 仅 23%）⇒ 综合：偏多。相似日梯队显示，过冷次日多以「2 板卡位 + 首板换手」启动，3 板以上接力成功率低（如 11-17 次日高度仅 3→4）。明日重点观察：①2 板卡位（利仁科技/小家电、首开股份/房地产开）能否放量晋级；②首板换手充分的汽车零部、专用设备、电机Ⅱ方向（浙江荣泰、巨轮智能、兆威机电等，仅作观察对象，非推荐）；③3 板大连热电（电力）是否成为情绪标杆。回避无梯队支撑的孤立首板。\n\n**3) 入场条件与失效条件**\n\nentryNecessary（须全部满足）：①次日情绪分 ≥30；②次日炸板率 ≤35%。entryConfirm：昨涨停溢价转正且 >0.5%；最高板维持 ≥3；大面数 ≤6。middleBand：<30 失效（不参与）；30~35 模糊（仅观察，不出手）；35~42 必要（可小仓试）；>42 且炸板率 >35% 视为过热追高，转为观望。失效条件：情绪分 <30；或炸板率 >45%；或最高板降至 2 板以下；或大面数 ≥10。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 41 次（≥30），相似日有效匹配 8 个（≥3），溢价数据完整，硬约束未触发；但 redRatio 缺失、六态先验弱于基准，结论稳健性有限。回避情形：炸板率维持 40% 以上、大面数不降反升时的“假修复”。仓位建议：1 成试仓，待 entryNecessary 全部满足后再考虑加至 3 成。失准归因：上一次预测（中性）vs 实际（过冷 28、高度 3），失准项为情绪区间与高度区间，归因取「状态定义」。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-15",
+      "sent": 28,
+      "state6": "过冷",
+      "max_lbc": 3,
+      "prem_avg": 0.12
     },
     "actual": null,
     "score": null,
