@@ -5809,7 +5809,7 @@
   {
     "id": "2026-12-16-deepseek-chat-1797446503",
     "predictDate": "2026-12-16",
-    "targetDate": "",
+    "targetDate": "2026-12-17",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-16T18:41:43Z",
@@ -5900,6 +5900,146 @@
       "state6": "过冷",
       "max_lbc": 3,
       "prem_avg": 0.48
+    },
+    "actual": {
+      "date": "2026-12-17",
+      "sent": 47,
+      "state6": "微冷",
+      "max_lbc": 4,
+      "prem_avg": 1.7,
+      "zt": 48,
+      "zb_rate": 36,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": false,
+      "heightHit": true,
+      "ztHit": false,
+      "zbRateHit": true,
+      "premiumHit": true,
+      "stanceHit": true,
+      "scored": 7,
+      "hits": 4,
+      "accuracy": 0.57,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "hit",
+        "stance": "hit",
+        "height": "hit",
+        "zt": "miss",
+        "zbRate": "hit",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 2,
+      "coreScored": 3,
+      "coreAccuracy": 0.67,
+      "brierState6": 0.8208,
+      "logLoss": 1.6607,
+      "missReasons": [
+        "数据口径",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-17T14:55:25Z"
+  },
+  {
+    "id": "2026-12-17-deepseek-chat-1797519334",
+    "predictDate": "2026-12-17",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-17T14:55:34Z",
+    "prediction": {
+      "stance": "中性",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "震荡",
+      "crossValidation": "分歧",
+      "state6Next": "微冷",
+      "state6Probs": {
+        "冰点": 0.16,
+        "过冷": 0.2,
+        "微冷": 0.12,
+        "微热": 0.32,
+        "过热": 0.16,
+        "沸点": 0.04
+      },
+      "sentimentRange": [
+        40,
+        52
+      ],
+      "heightRange": [
+        3,
+        5
+      ],
+      "ztRange": [
+        40,
+        58
+      ],
+      "zbRateRange": [
+        28,
+        40
+      ],
+      "bigFaceRange": [
+        2,
+        8
+      ],
+      "streakRange": [
+        8,
+        16
+      ],
+      "redRatioRange": null,
+      "premiumSign": "正",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "首开股份(4板/房地产开)",
+        "电科芯片(3板/半导体)",
+        "汇源通信(2板/通信设备)",
+        "千里科技(2板/乘用车)",
+        "秦安股份(1板/汽车零部)"
+      ],
+      "focusThemes": [
+        "通信设备",
+        "汽车零部",
+        "电机Ⅱ"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥45",
+        "炸板率≤30%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价维持>1.5%",
+        "4板股不炸板"
+      ],
+      "middleBand": "<40失效不参与／40~45模糊仅观察不出手／45~55必要区间满足必要条件可1成试仓／>55且炸板率>35%视为过热追高回避",
+      "invalidConditions": [
+        "情绪分跌破40",
+        "炸板率升破40%",
+        "最高板断板且无3板接续"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "数据口径",
+      "dataBasis": "收盘实盘",
+      "riskNote": "情绪跳升节点历史次日上行仅28%，且六态转移先验劣于基准，修复中继易反复。"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是资金温度 62 与最高板仅 4 的背离——温度不低但高度未打开，说明资金在题材内轮动而非做高度接力。今日情绪分 47（微冷）、涨停 48 家、炸板率 36%（高）、昨涨停溢价 1.7%（显著正）、大面 3，属\"微冷+溢价转正\"组合。统计上，冰点/过冷区（44 次，次日上行 84%）才是高性价比低吸区，而今日已从 12-16 的 28 分修复至 47 分，属修复中继而非冰点；\"情绪跳升\"节点（50 次，次日上行仅 28%）历史上偏空，今日正被标记为情绪跳升（性价比 0.0），故不构成追高区，但也不是最优低吸位，定性为**中性偏谨慎**。次日情绪分区间 40~52，方向震荡，置信度：中（0.55）。六态辅助标签：微冷（先验 12%，但转移先验 walk-forward 仅 29% 命中、Brier 0.8785 劣于基准 0.8064，仅作参考）。数据质量：zbRate=ok、bigFace=ok、redRatio=missing（缺全市场红盘率，压低置信度一档）。\n基准对照：区间宽度 12 对应历史命中基准约 40%，本次置信度 0.55 略高于基准，优势有限。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏空（情绪跳升次日上行 28%）｜相似日＝分歧（8 个近邻中 4 涨 4 跌，+9/+27/+23/+2 对 -24/-17/-36/-22）｜状态转移＝偏多（微热 32%）⇒ 综合：分歧。\n相似日梯队显示，次日走强的样本多靠 4 板核心维持高度（如 10-20 吉大正元 4 板、12-07 华映科技/格尔软件双 4 板），走弱的样本则是 4 板独苗后断层（11-18 华东重机）。明日重点观察 4 板首开股份能否续板、3 板电科芯片的接力质量，以及 2 板汇源通信（通信设备）、千里科技（乘用车）的卡位；首板秦安股份、北特科技（汽车零部）看换手是否充分。梯队层级优先于个股。\n\n**3) 入场条件与失效条件**\n\nentryNecessary：①次日情绪分 ≥45；②炸板率 ≤30%。\nentryConfirm：昨涨停溢价维持 >1.5%；4 板股不炸板。\nmiddleBand：<40 失效（不参与）／40~45 模糊（仅观察，不出手）／45~55 必要区间（满足必要条件可 1 成试仓）／>55 且炸板率 >35% 视为过热追高，回避。\n失效条件：情绪分跌破 40；炸板率升破 40%；最高板断板且无 3 板接续。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 43 次（≥30）、相似日有效匹配 8 个（≥3）、溢价数据完整，硬约束未触发；但六态转移先验劣于基准、redRatio 缺失，判断可靠性打折。回避情形：4 板独苗断层、炸板率继续走高。仓位建议：**1 成试仓**，不满足必要条件则观望。回看上次预测（12-16→12-17 预测低吸区，实际情绪分 47 微冷），失准归因为数据口径。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-17",
+      "sent": 47,
+      "state6": "微冷",
+      "max_lbc": 4,
+      "prem_avg": 1.7
     },
     "actual": null,
     "score": null,
