@@ -1,15 +1,15 @@
 {
-  "computedAt": "2026-12-17T14:55:25Z",
+  "computedAt": "2026-12-18T14:45:36Z",
   "baseDate": "2026-12-17",
-  "threshold": 0.781,
+  "threshold": 0.787,
   "similarityMode": "relative",
-  "candidateCount": 116,
+  "candidateCount": 115,
   "effectiveMatches": 8,
   "fallback": null,
   "matches": [
     {
       "date": "2026-10-20",
-      "similarity": 0.948,
+      "similarity": 0.941,
       "env": {
         "sent": 45,
         "state6": "微冷",
@@ -43,7 +43,7 @@
     },
     {
       "date": "2026-11-18",
-      "similarity": 0.932,
+      "similarity": 0.925,
       "env": {
         "sent": 42,
         "state6": "微冷",
@@ -77,11 +77,11 @@
     },
     {
       "date": "2026-09-09",
-      "similarity": 0.909,
+      "similarity": 0.9,
       "env": {
         "sent": 43,
         "state6": "微冷",
-        "temp": 66,
+        "temp": 67,
         "max_lbc": 5,
         "zt": 48,
         "zb_rate": 36,
@@ -101,11 +101,11 @@
     },
     {
       "date": "2026-07-15",
-      "similarity": 0.882,
+      "similarity": 0.89,
       "env": {
-        "sent": 52,
+        "sent": 53,
         "state6": "微冷",
-        "temp": 50,
+        "temp": 53,
         "max_lbc": 4,
         "zt": 71,
         "zb_rate": 37.2,
@@ -114,18 +114,18 @@
       },
       "nextDay": {
         "date": "2026-07-16",
-        "sent": 54,
+        "sent": 53,
         "state6": "微冷",
         "max_lbc": 5,
         "prem_avg": 2.42,
-        "sentDelta": 2.0
+        "sentDelta": 0.0
       },
       "ladder": [],
       "themes": []
     },
     {
       "date": "2026-10-21",
-      "similarity": 0.877,
+      "similarity": 0.883,
       "env": {
         "sent": 54,
         "state6": "微冷",
@@ -159,7 +159,7 @@
     },
     {
       "date": "2026-12-07",
-      "similarity": 0.875,
+      "similarity": 0.882,
       "env": {
         "sent": 48,
         "state6": "微冷",
@@ -193,32 +193,8 @@
       ]
     },
     {
-      "date": "2026-08-07",
-      "similarity": 0.852,
-      "env": {
-        "sent": 45,
-        "state6": "微冷",
-        "temp": 85,
-        "max_lbc": 4,
-        "zt": 74,
-        "zb_rate": 32.2,
-        "prem_avg": 1.1,
-        "damian": 16
-      },
-      "nextDay": {
-        "date": "2026-08-10",
-        "sent": 68,
-        "state6": "微热",
-        "max_lbc": 5,
-        "prem_avg": 2.66,
-        "sentDelta": 23.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
       "date": "2026-10-26",
-      "similarity": 0.85,
+      "similarity": 0.856,
       "env": {
         "sent": 54,
         "state6": "微冷",
@@ -236,6 +212,30 @@
         "max_lbc": 5,
         "prem_avg": 0.55,
         "sentDelta": -22.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-08-07",
+      "similarity": 0.848,
+      "env": {
+        "sent": 45,
+        "state6": "微冷",
+        "temp": 84,
+        "max_lbc": 4,
+        "zt": 74,
+        "zb_rate": 32.2,
+        "prem_avg": 1.1,
+        "damian": 16
+      },
+      "nextDay": {
+        "date": "2026-08-10",
+        "sent": 68,
+        "state6": "微热",
+        "max_lbc": 5,
+        "prem_avg": 2.66,
+        "sentDelta": 23.0
       },
       "ladder": [],
       "themes": []
