@@ -5951,7 +5951,7 @@
   {
     "id": "2026-12-17-deepseek-chat-1797519334",
     "predictDate": "2026-12-17",
-    "targetDate": "",
+    "targetDate": "2026-12-18",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-17T14:55:34Z",
@@ -6040,6 +6040,148 @@
       "state6": "微冷",
       "max_lbc": 4,
       "prem_avg": 1.7
+    },
+    "actual": {
+      "date": "2026-12-18",
+      "sent": 44,
+      "state6": "微冷",
+      "max_lbc": 3,
+      "prem_avg": 1.9,
+      "zt": 50,
+      "zb_rate": 25,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": true,
+      "state6Hit": true,
+      "heightHit": true,
+      "ztHit": true,
+      "zbRateHit": false,
+      "premiumHit": true,
+      "stanceHit": null,
+      "scored": 7,
+      "hits": 5,
+      "accuracy": 0.71,
+      "dimStatus": {
+        "sent": "hit",
+        "premium": "hit",
+        "stance": "miss",
+        "height": "hit",
+        "zt": "hit",
+        "zbRate": "miss",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "hit"
+      },
+      "coreHits": 2,
+      "coreScored": 3,
+      "coreAccuracy": 0.67,
+      "brierState6": 0.9696,
+      "logLoss": 2.1203,
+      "missReasons": [
+        "数据口径"
+      ]
+    },
+    "reviewedAt": "2026-12-21T17:39:37Z"
+  },
+  {
+    "id": "2026-12-21-deepseek-chat-1797874783",
+    "predictDate": "2026-12-21",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-21T17:39:43Z",
+    "prediction": {
+      "stance": "追高区",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "下行",
+      "crossValidation": "偏空",
+      "state6Next": "微冷",
+      "state6Probs": {
+        "冰点": 0.05,
+        "过冷": 0.23,
+        "微冷": 0.32,
+        "微热": 0.18,
+        "过热": 0.17,
+        "沸点": 0.05
+      },
+      "sentimentRange": [
+        50,
+        62
+      ],
+      "heightRange": [
+        3,
+        5
+      ],
+      "ztRange": [
+        45,
+        70
+      ],
+      "zbRateRange": [
+        25,
+        35
+      ],
+      "bigFaceRange": [
+        1,
+        5
+      ],
+      "streakRange": [
+        null,
+        null
+      ],
+      "redRatioRange": [
+        null,
+        null
+      ],
+      "premiumSign": "正",
+      "positionAdvice": "观望",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "国光电器(4板/消费电子)",
+        "海能达(3板/通信设备)",
+        "太极股份(3板/IT服务Ⅱ)",
+        "凯撒旅业(2板/旅游及景)"
+      ],
+      "focusThemes": [
+        "IT服务Ⅱ",
+        "计算机设",
+        "通信设备"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥55",
+        "次日炸板率≤25%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价维持>1.5%",
+        "高度≥4且3板以上有晋级"
+      ],
+      "middleBand": "<45失效不参与；45~55模糊仅观察不新开仓；55~70满足必要条件可小仓试；>70过热不追高只减不加",
+      "invalidConditions": [
+        "情绪分<45",
+        "炸板率>30%",
+        "溢价转负(<-1.5%)",
+        "最高板降至≤3"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "数据口径",
+      "dataBasis": "收盘实盘",
+      "riskNote": "过热veto叠加情绪跳升节点历史性价比为负，高位接力易断板，样本先验弱于基准。"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是资金温度 87 与最高板仅 4 的背离——温度处于高位，但高度未打开，涨停 86 家、炸板率 26%（高）、溢价 2.71%（显著正）共同指向「过热但未加速」的追高区，而非低吸区。今日被标记为「情绪跳升」节点，该类型历史 50 次、平均性价比 -0.312、次日情绪上行占比仅 26%（95%CI 16~40%），是统计上最差的节点类型；同时 veto 过热。相似日 8 个有效匹配中，次日情绪分 6 跌 2 涨（-47、-36、-22、-15、-19、-32 对 +13、+2），中位数约 -18。综合判断：明日情绪分区间 50~62，方向下行，置信度：中（0.55）。六态辅助标签取「微冷」（先验 32%，但该先验 walk-forward Top1 仅 26%、Brier 0.8869 劣于基准 0.8064，仅作参考）。数据质量：zbRate=ok、bigFace=ok、redRatio=missing（未提供全市场红盘率，故 redRatioRange 给 null，置信度下调一档至中）。基准对照：区间宽度 12 对应的历史命中基准约 40%，本次置信度 0.55 略高于基准，但优势有限。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏空（情绪跳升 26% 上行）｜相似日＝偏空（6/8 下跌）｜状态转移＝偏空（过热→微冷 32%、过冷 23%）⇒ 综合：偏空。相似日梯队显示，高位股次日普遍承压（12-08 电科网安 4 板次日情绪 -22），而 09-18 的 +13 案例中 4 板双雄（华瓷、锡华）延续。明日重点观察 3 板以上接力是否断板（国光电器 4 板、粤宏远Ａ/海能达 3 板），以及 2 板卡位（凯撒旅业、峨眉山Ａ）能否承接；首板换手充分的 IT 服务（太极股份 3 板）与计算机设备（力鼎光电、三未信安）为题材观察对象。重点关注名单：国光电器(4板/消费电子)、海能达(3板/通信设备)、太极股份(3板/IT服务Ⅱ)、凯撒旅业(2板/旅游及景)。\n\n**3) 入场条件与失效条件**\n\n必要条件（entryNecessary）：① 次日情绪分 ≥55；② 次日炸板率 ≤25%。确认项（entryConfirm）：昨涨停溢价维持 >1.5%；高度 ≥4 且 3 板以上有晋级。中间档（middleBand）：<45 失效（不参与）；45~55 模糊（仅观察，不新开仓）；55~70 必要阈值区（满足必要条件可小仓试）；>70 过热区（不追高，只减不加）。失效条件：情绪分 <45；或炸板率 >30%；或溢价转负（<-1.5%）；或最高板降至 ≤3。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 44 次（≥30）、相似日有效匹配 8 个（≥3）、溢价数据齐全，硬约束不触发；但六态先验弱于基准、redRatio 缺失，估算成分存在。需回避：4 板以上高位接力、炸板率回升时的追涨。仓位建议：观望（过热 veto + 情绪跳升节点性价比为负，不新开仓，持仓者逢高减）。校准回看：上一次预测（12-17→12-18）预测中性、实际微冷，失准归因为「数据口径＋状态定义」。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-21",
+      "sent": 71,
+      "state6": "过热",
+      "max_lbc": 4,
+      "prem_avg": 2.71
     },
     "actual": null,
     "score": null,
