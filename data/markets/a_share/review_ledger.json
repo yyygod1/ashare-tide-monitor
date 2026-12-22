@@ -6090,7 +6090,7 @@
   {
     "id": "2026-12-21-deepseek-chat-1797874783",
     "predictDate": "2026-12-21",
-    "targetDate": "",
+    "targetDate": "2026-12-22",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-21T17:39:43Z",
@@ -6182,6 +6182,145 @@
       "state6": "过热",
       "max_lbc": 4,
       "prem_avg": 2.71
+    },
+    "actual": {
+      "date": "2026-12-22",
+      "sent": 20,
+      "state6": "冰点",
+      "max_lbc": 4,
+      "prem_avg": -0.36,
+      "zt": 32,
+      "zb_rate": 47,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": false,
+      "heightHit": true,
+      "ztHit": false,
+      "zbRateHit": false,
+      "premiumHit": false,
+      "stanceHit": true,
+      "scored": 7,
+      "hits": 2,
+      "accuracy": 0.29,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "miss",
+        "stance": "hit",
+        "height": "hit",
+        "zt": "miss",
+        "zbRate": "miss",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 1,
+      "coreScored": 3,
+      "coreAccuracy": 0.33,
+      "brierState6": 1.1216,
+      "logLoss": 2.9957,
+      "missReasons": [
+        "数据口径",
+        "外部冲击",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-22T15:37:16Z"
+  },
+  {
+    "id": "2026-12-22-deepseek-chat-1797953841",
+    "predictDate": "2026-12-22",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-22T15:37:21Z",
+    "prediction": {
+      "stance": "低吸区",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "上行",
+      "crossValidation": "分歧",
+      "state6Next": "过冷",
+      "state6Probs": {
+        "冰点": 0.15,
+        "过冷": 0.45,
+        "微冷": 0.15,
+        "微热": 0.05,
+        "过热": 0.15,
+        "沸点": 0.05
+      },
+      "sentimentRange": [
+        28,
+        40
+      ],
+      "heightRange": [
+        3,
+        5
+      ],
+      "ztRange": [
+        30,
+        50
+      ],
+      "zbRateRange": [
+        35,
+        50
+      ],
+      "bigFaceRange": [
+        10,
+        25
+      ],
+      "streakRange": null,
+      "redRatioRange": null,
+      "premiumSign": "负",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "百傲化学(2板/农化制品)",
+        "广田集团(2板/装修装饰)",
+        "粤宏远Ａ(4板/房地产开)",
+        "凯撒旅业(3板/旅游及景)"
+      ],
+      "focusThemes": [
+        "农化制品",
+        "其他电源",
+        "IT服务Ⅱ"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥28",
+        "炸板率≤40%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价转正",
+        "涨停家数回升至40家以上",
+        "最高板不跌破4"
+      ],
+      "middleBand": "<28失效／28~35模糊仅观察／35~40小仓确认／≥40按确认项执行",
+      "invalidConditions": [
+        "情绪分<28",
+        "炸板率>45%",
+        "最高板降至3以下",
+        "昨涨停溢价<-1.5%"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "外部冲击",
+      "dataBasis": "收盘实盘",
+      "riskNote": "冰点区修复多为弱修复，接力端溢价仍负，追高易吃大面。"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是资金温度13与最高板4、涨停32家的背离：温度已到极冷，但高度未压缩、涨停家数也未到20家以下的极端，说明亏钱效应集中在接力端（炸板率47%、大面25、昨涨停溢价-0.36%弱负），而非全面冰封。按节点统计，冰点/过冷区出现44次、次日情绪上行占比82%（95%CI 68~91%），是样本中性价比较高的低吸区；但今日性价比0.0、温度13低于历史冰点均值，且veto命中T3/T4/T6/T7，属于「低吸区但需确认」而非直接出手。六态先验（冰点→过冷50%）walk-forward仅27%，与多数类持平，只作辅助。**主结果：次日情绪分区间28~40，方向震荡偏上，置信度：中（0.55）**；`state6Next`=过冷，`state6Probs`见JSON。数据质量：zbRate/redRatio/bigFace均ok，但redRatio与streakRange无历史取值，按missing处理，压低置信度一档。\n基准对照：区间宽度12对应历史命中基准约40%，本次置信度0.55略高于基准，但受veto与样本口径影响，不作高置信。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏多（冰点区82%上行）、相似日＝分歧（8例中5例上行、3例仅+2~+13小幅修复，且溢价多为负）、状态转移＝偏多（过冷50%）⇒ 综合：分歧。\n相似日梯队显示，冰点次日多为「高度维持4~5、溢价仍负」的弱修复，接力端不友好；重点观察2板卡位与首板换手充分结构，回避3板以上接力。关注名单（仅观察）：百傲化学(2板/农化制品)、广田集团(2板/装修装饰)、粤宏远Ａ(4板/房地产开)、凯撒旅业(3板/旅游及景)；题材看农化制品、其他电源、IT服务Ⅱ。\n\n**3) 入场条件与失效条件**\n\nentryNecessary：①次日情绪分≥28；②炸板率≤40%。entryConfirm：昨涨停溢价转正、涨停家数回升至40家以上、高度不破4。middleBand：<28失效／28~35模糊（仅观察不试仓）／35~40可小仓确认／≥40必要阈值以上按确认项执行。失效条件：情绪分<28、炸板率>45%、高度降至3以下、溢价<-1.5%。\n\n**4) 风险与仓位**\n\n台账已复核45条（≥30）、相似日有效匹配8（≥3）、溢价数据齐全，不触发样本不足硬约束；但六态先验与基准持平、redRatio缺失，判断尺度已收紧。仓位建议：1成试仓，仅在必要条件满足后出手，不追高。上次预测（12-21→12-22）预测追高区、实际冰点，失准归因：外部冲击。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-22",
+      "sent": 20,
+      "state6": "冰点",
+      "max_lbc": 4,
+      "prem_avg": -0.36
     },
     "actual": null,
     "score": null,

@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-21T17:39:37Z",
-  "rows": 120,
+  "updatedAt": "2026-12-22T15:37:15Z",
+  "rows": 121,
   "range": {
     "start": "2026-06-29",
-    "end": "2026-12-21"
+    "end": "2026-12-22"
   },
   "stats": {
     "情绪跳升": {
       "count": 50,
-      "avgScore": -0.312,
+      "avgScore": -0.332,
       "winRate": 0.26,
       "forwardLooking": false,
       "desc": "次日情绪分上行=记为胜"
     },
     "冰点/过冷区": {
-      "count": 43,
-      "avgScore": 0.713,
-      "winRate": 0.84,
+      "count": 44,
+      "avgScore": 0.697,
+      "winRate": 0.82,
       "forwardLooking": false,
       "desc": "次日情绪分上行=记为胜"
     },
     "低位拐点(次日验证)": {
       "count": 36,
-      "avgScore": 1.051,
+      "avgScore": 1.042,
       "winRate": null,
       "forwardLooking": true,
       "desc": "标签含次日信息，胜率自证、不可引用"
@@ -6073,7 +6073,7 @@
         "ladder": [
           "格尔软件(3板/软件开发)",
           "大唐电信(3板/半导体)",
-          "江南化工(2板/化学制品)",
+          "神州信息(2板/IT服务Ⅱ)",
           "电科网安(2板/计算机设)",
           "四通股份(1板/家居用品)",
           "华立股份(1板/装修建材)"
@@ -6622,10 +6622,10 @@
         },
         "in3Days": {
           "date": "2026-12-21",
-          "sent": 71,
-          "sentDelta": 43.0,
-          "state6": "过热",
-          "premDelta": 2.23,
+          "sent": 65,
+          "sentDelta": 37.0,
+          "state6": "微热",
+          "premDelta": 0.8,
           "maxLbcDelta": 1
         }
       },
@@ -6709,7 +6709,14 @@
           "premDelta": 0.2,
           "maxLbcDelta": -1
         },
-        "in3Days": null
+        "in3Days": {
+          "date": "2026-12-22",
+          "sent": 20,
+          "sentDelta": -27.0,
+          "state6": "冰点",
+          "premDelta": -2.06,
+          "maxLbcDelta": 0
+        }
       },
       "score": -0.183
     },
@@ -6733,6 +6740,19 @@
       "leaders": {
         "themes": [
           {
+            "theme": "半导体",
+            "net": 3.56,
+            "zt": 3,
+            "max_lbc": 1,
+            "core": [
+              "康强电子(1板)",
+              "诚邦股份(1板)"
+            ],
+            "follow": [
+              "至纯科技(1板)"
+            ]
+          },
+          {
             "theme": "通信设备",
             "net": 3.32,
             "zt": 3,
@@ -6747,8 +6767,8 @@
           },
           {
             "theme": "IT服务Ⅱ",
-            "net": 2.01,
-            "zt": 5,
+            "net": 2.12,
+            "zt": 4,
             "max_lbc": 2,
             "core": [
               "太极股份(2板)"
@@ -6757,16 +6777,6 @@
               "思创智联(1板)",
               "捷顺科技(1板)"
             ]
-          },
-          {
-            "theme": "包装印刷",
-            "net": 1.81,
-            "zt": 1,
-            "max_lbc": 1,
-            "core": [
-              "顺灏股份(1板)"
-            ],
-            "follow": []
           }
         ],
         "ladder": [
@@ -6786,15 +6796,15 @@
       "outcome": {
         "nextDay": {
           "date": "2026-12-21",
-          "sent": 71,
-          "sentDelta": 27.0,
-          "state6": "过热",
-          "premDelta": 0.81,
+          "sent": 65,
+          "sentDelta": 21.0,
+          "state6": "微热",
+          "premDelta": -0.62,
           "maxLbcDelta": 1
         },
         "in3Days": null
       },
-      "score": 0.752
+      "score": 0.413
     },
     {
       "date": "2026-12-21",
@@ -6802,14 +6812,14 @@
         "情绪跳升"
       ],
       "env": {
-        "sent": 71,
-        "state6": "过热",
+        "sent": 65,
+        "state6": "微热",
         "temp": 87,
         "max_lbc": 4,
         "zt": 86,
         "zb_rate": 26,
-        "prem_avg": 2.71,
-        "damian": 1,
+        "prem_avg": 1.28,
+        "damian": 0,
         "lhb_net": 30.85,
         "diverge": true
       },
@@ -6843,20 +6853,23 @@
             ]
           },
           {
-            "theme": "医疗器械",
-            "net": 5.04,
-            "zt": 1,
+            "theme": "生物制品",
+            "net": 4.74,
+            "zt": 3,
             "max_lbc": 1,
             "core": [
-              "九安医疗(1板)"
+              "义翘神州(1板)",
+              "近岸蛋白(1板)"
             ],
-            "follow": []
+            "follow": [
+              "百普赛斯(1板)"
+            ]
           }
         ],
         "ladder": [
           "国光电器(4板/消费电子)",
-          "粤宏远Ａ(3板/房地产开)",
           "海能达(3板/通信设备)",
+          "粤宏远Ａ(3板/房地产开)",
           "凯撒旅业(2板/旅游及景)",
           "峨眉山Ａ(2板/旅游及景)"
         ],
@@ -6864,6 +6877,84 @@
           "中国长城(净+5.33亿, 9.98%)",
           "九安医疗(净+5.04亿, 10%)",
           "九安医疗(净+4.6亿, 10%)"
+        ]
+      },
+      "outcome": {
+        "nextDay": {
+          "date": "2026-12-22",
+          "sent": 20,
+          "sentDelta": -45.0,
+          "state6": "冰点",
+          "premDelta": -1.64,
+          "maxLbcDelta": 0
+        },
+        "in3Days": null
+      },
+      "score": -1.023
+    },
+    {
+      "date": "2026-12-22",
+      "types": [
+        "冰点/过冷区"
+      ],
+      "env": {
+        "sent": 20,
+        "state6": "冰点",
+        "temp": 13,
+        "max_lbc": 4,
+        "zt": 32,
+        "zb_rate": 47,
+        "prem_avg": -0.36,
+        "damian": 25,
+        "lhb_net": 8.87,
+        "diverge": false
+      },
+      "leaders": {
+        "themes": [
+          {
+            "theme": "农化制品",
+            "net": 1.83,
+            "zt": 3,
+            "max_lbc": 2,
+            "core": [
+              "百傲化学(2板)"
+            ],
+            "follow": [
+              "红太阳(2板)",
+              "红四方(1板)"
+            ]
+          },
+          {
+            "theme": "其他电源",
+            "net": 1.65,
+            "zt": 1,
+            "max_lbc": 1,
+            "core": [
+              "融发核电(1板)"
+            ],
+            "follow": []
+          },
+          {
+            "theme": "IT服务Ⅱ",
+            "net": 1.14,
+            "zt": 1,
+            "max_lbc": 1,
+            "core": [
+              "荣联科技(1板)"
+            ],
+            "follow": []
+          }
+        ],
+        "ladder": [
+          "粤宏远Ａ(4板/房地产开)",
+          "凯撒旅业(3板/旅游及景)",
+          "百傲化学(2板/农化制品)",
+          "广田集团(2板/装修装饰)"
+        ],
+        "lhbBuy": [
+          "襄阳轴承(净+2.5亿, 6.65%)",
+          "融发核电(净+1.65亿, 10.06%)",
+          "红太阳(净+1.5亿, 9.98%)"
         ]
       },
       "outcome": {
