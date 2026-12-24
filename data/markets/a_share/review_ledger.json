@@ -6371,7 +6371,7 @@
   {
     "id": "2026-12-23-deepseek-chat-1798040116",
     "predictDate": "2026-12-23",
-    "targetDate": "",
+    "targetDate": "2026-12-24",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-23T15:35:16Z",
@@ -6462,6 +6462,145 @@
       "state6": "微冷",
       "max_lbc": 5,
       "prem_avg": 0.84
+    },
+    "actual": {
+      "date": "2026-12-24",
+      "sent": 54,
+      "state6": "微冷",
+      "max_lbc": 3,
+      "prem_avg": 1.17,
+      "zt": 62,
+      "zb_rate": 27,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": true,
+      "heightHit": false,
+      "ztHit": false,
+      "zbRateHit": false,
+      "premiumHit": true,
+      "stanceHit": null,
+      "scored": 7,
+      "hits": 2,
+      "accuracy": 0.29,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "hit",
+        "stance": "miss",
+        "height": "miss",
+        "zt": "miss",
+        "zbRate": "miss",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "hit"
+      },
+      "coreHits": 1,
+      "coreScored": 3,
+      "coreAccuracy": 0.33,
+      "brierState6": 0.612,
+      "logLoss": 1.204,
+      "missReasons": [
+        "数据口径"
+      ]
+    },
+    "reviewedAt": "2026-12-24T15:29:03Z"
+  },
+  {
+    "id": "2026-12-24-deepseek-chat-1798126149",
+    "predictDate": "2026-12-24",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-24T15:29:09Z",
+    "prediction": {
+      "stance": "中性",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "震荡",
+      "crossValidation": "分歧",
+      "state6Next": "微冷",
+      "state6Probs": {
+        "冰点": 0.18,
+        "过冷": 0.12,
+        "微冷": 0.3,
+        "微热": 0.28,
+        "过热": 0.1,
+        "沸点": 0.02
+      },
+      "sentimentRange": [
+        48,
+        60
+      ],
+      "heightRange": [
+        3,
+        4
+      ],
+      "ztRange": [
+        50,
+        70
+      ],
+      "zbRateRange": [
+        22,
+        32
+      ],
+      "bigFaceRange": [
+        4,
+        10
+      ],
+      "streakRange": [
+        8,
+        16
+      ],
+      "redRatioRange": null,
+      "premiumSign": "正",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "广东鸿图(3板/汽车零部)",
+        "恒宝股份(2板/通信设备)",
+        "德豪润达(2板/小家电)",
+        "天融信(1板/软件开发)"
+      ],
+      "focusThemes": [
+        "通信设备",
+        "医疗服务"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥48",
+        "次日昨涨停溢价>0%"
+      ],
+      "entryConfirm": [
+        "炸板率回落至25%以下",
+        "最高板升至4板",
+        "大面数≤5"
+      ],
+      "middleBand": "<40失效；40~48模糊只观察不出手；≥48且溢价为正构成必要触发；≥70且溢价>1.5%视为过热追高区不参与",
+      "invalidConditions": [
+        "情绪分跌破40",
+        "昨涨停溢价转负",
+        "炸板率升破35%",
+        "最高板降至2板及以下"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "数据口径",
+      "dataBasis": "收盘实盘",
+      "riskNote": "情绪跳升节点历史次日上行仅28%，且redRatio缺失，区间上沿判断不稳，仅宜小仓试错。"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是资金温度 72 与最高板仅 3 的背离：钱不冷，但高度没打开，涨停 62 家、炸板率 27%（高）、大面 7，属于“有量无高度”的微冷修复段，而非冰点低吸区。今日被标为「情绪跳升」，该节点历史 50 次、次日情绪上行占比仅 28%（95%CI 17~42%），平均性价比 -0.284，是四类节点中最差的一档；同时「溢价转正」25 次、次日上行 40%，也不支持追高。真正高胜率的是「冰点/过冷区」（43 次、上行 86%），但今日情绪分 54 已不在该区间，故定性为**中性偏谨慎**，不属高性价比低吸区，也不构成追高区。次日情绪分区间 48~60（宽度 12），方向震荡，置信度：中（0.55）。六态辅助标签取微冷。数据质量：zbRate、bigFace 为 ok，redRatio 缺失（missing），对区间上沿判断有拖累，置信度已下调一档。\n\n基准对照：宽度 12 对应的历史命中基准约 40%，本次置信度 0.55 略高于基准，但优势有限。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏空（情绪跳升 28%、溢价转正 40%）、相似日＝分歧（8 个近邻中 4 次次日大跌至冰点/过冷，4 次上行至微热/过热）、状态转移＝偏多（微热 33% 居首，但该先验 Top1 仅 27%、Brier 0.9002 劣于基准 0.8064，参考价值低）⇒ 综合：分歧，置信度压一档。相似日梯队显示，10-21、10-13 两次大跌前均为 4 板高度、溢价 2%+ 的结构，而今日高度仅 3、溢价 1.17%，结构更接近 08-25、08-31 的温和修复型。明日重点看**2 板卡位**（恒宝股份 2 板/通信设备、德豪润达 2 板/小家电）能否晋级，以及 3 板广东鸿图（汽车零部）是否断板；首板换手充分的通信设备、医疗服务方向可作观察。重点关注名单：广东鸿图(3板/汽车零部)、恒宝股份(2板/通信设备)、德豪润达(2板/小家电)、天融信(1板/软件开发)。\n\n**3) 入场条件与失效条件**\n\n必要条件（须全部满足）：①次日情绪分 ≥48；②次日昨涨停溢价 >0%。确认项：炸板率回落至 25% 以下、最高板升至 4 板、大面数 ≤5。中间档处理：<40 失效；40~48 模糊，只观察不出手；≥48 且溢价为正才构成必要触发；若情绪分 ≥70 且溢价 >1.5%，视为过热追高区，同样不参与。失效条件：情绪分跌破 40、溢价转负、炸板率升破 35%、最高板降至 2 板及以下。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 47 次（≥30）、相似日有效匹配 8 个（≥3），但 redRatio 缺失、六态先验弱于基准，且近 8 次核心维命中率仅 44%，低于基准优势线。回避情形：早盘溢价快速转负、3 板股集体断板。仓位建议：**1成试仓**，仅在必要条件同时满足时出手，否则观望。上次预测（12-23→12-24，中性）实际情绪分 54、高度 3，失准归因为数据口径。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-24",
+      "sent": 54,
+      "state6": "微冷",
+      "max_lbc": 3,
+      "prem_avg": 1.17
     },
     "actual": null,
     "score": null,
