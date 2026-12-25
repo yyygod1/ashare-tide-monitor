@@ -1,15 +1,63 @@
 {
-  "computedAt": "2026-12-24T15:29:03Z",
+  "computedAt": "2026-12-25T15:30:50Z",
   "baseDate": "2026-12-24",
-  "threshold": 0.768,
+  "threshold": 0.758,
   "similarityMode": "relative",
-  "candidateCount": 116,
+  "candidateCount": 115,
   "effectiveMatches": 8,
   "fallback": null,
   "matches": [
     {
+      "date": "2026-08-25",
+      "similarity": 0.884,
+      "env": {
+        "sent": 52,
+        "state6": "微冷",
+        "temp": 72,
+        "max_lbc": 5,
+        "zt": 65,
+        "zb_rate": 32.5,
+        "prem_avg": 0.36,
+        "damian": 7
+      },
+      "nextDay": {
+        "date": "2026-08-26",
+        "sent": 57,
+        "state6": "微热",
+        "max_lbc": 5,
+        "prem_avg": 2.34,
+        "sentDelta": 5.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-10-13",
+      "similarity": 0.882,
+      "env": {
+        "sent": 45,
+        "state6": "微冷",
+        "temp": 64,
+        "max_lbc": 3,
+        "zt": 67,
+        "zb_rate": 22,
+        "prem_avg": 0.88,
+        "damian": 10
+      },
+      "nextDay": {
+        "date": "2026-10-14",
+        "sent": 17,
+        "state6": "冰点",
+        "max_lbc": 4,
+        "prem_avg": -0.36,
+        "sentDelta": -28.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
       "date": "2026-10-21",
-      "similarity": 0.878,
+      "similarity": 0.872,
       "env": {
         "sent": 54,
         "state6": "微冷",
@@ -42,80 +90,32 @@
       ]
     },
     {
-      "date": "2026-10-13",
-      "similarity": 0.876,
+      "date": "2026-08-07",
+      "similarity": 0.853,
       "env": {
-        "sent": 45,
+        "sent": 47,
         "state6": "微冷",
-        "temp": 64,
-        "max_lbc": 3,
-        "zt": 67,
-        "zb_rate": 22,
-        "prem_avg": 0.88,
-        "damian": 10
-      },
-      "nextDay": {
-        "date": "2026-10-14",
-        "sent": 17,
-        "state6": "冰点",
+        "temp": 85,
         "max_lbc": 4,
-        "prem_avg": -0.36,
-        "sentDelta": -28.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-08-25",
-      "similarity": 0.875,
-      "env": {
-        "sent": 52,
-        "state6": "微冷",
-        "temp": 73,
-        "max_lbc": 5,
-        "zt": 65,
-        "zb_rate": 32.5,
-        "prem_avg": 0.36,
-        "damian": 7
+        "zt": 74,
+        "zb_rate": 32.2,
+        "prem_avg": 1.1,
+        "damian": 16
       },
       "nextDay": {
-        "date": "2026-08-26",
-        "sent": 56,
+        "date": "2026-08-10",
+        "sent": 69,
         "state6": "微热",
         "max_lbc": 5,
-        "prem_avg": 2.34,
-        "sentDelta": 4.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-07-15",
-      "similarity": 0.86,
-      "env": {
-        "sent": 58,
-        "state6": "微热",
-        "temp": 64,
-        "max_lbc": 4,
-        "zt": 71,
-        "zb_rate": 37.2,
-        "prem_avg": 1.44,
-        "damian": 10
-      },
-      "nextDay": {
-        "date": "2026-07-16",
-        "sent": 58,
-        "state6": "微热",
-        "max_lbc": 5,
-        "prem_avg": 2.42,
-        "sentDelta": 0.0
+        "prem_avg": 2.66,
+        "sentDelta": 22.0
       },
       "ladder": [],
       "themes": []
     },
     {
       "date": "2026-10-26",
-      "similarity": 0.847,
+      "similarity": 0.841,
       "env": {
         "sent": 54,
         "state6": "微冷",
@@ -138,32 +138,41 @@
       "themes": []
     },
     {
-      "date": "2026-08-07",
-      "similarity": 0.845,
+      "date": "2026-12-17",
+      "similarity": 0.835,
       "env": {
         "sent": 47,
         "state6": "微冷",
-        "temp": 86,
+        "temp": 62,
         "max_lbc": 4,
-        "zt": 74,
-        "zb_rate": 32.2,
-        "prem_avg": 1.1,
-        "damian": 16
+        "zt": 48,
+        "zb_rate": 36,
+        "prem_avg": 1.7,
+        "damian": 3
       },
       "nextDay": {
-        "date": "2026-08-10",
-        "sent": 69,
-        "state6": "微热",
-        "max_lbc": 5,
-        "prem_avg": 2.66,
-        "sentDelta": 22.0
+        "date": "2026-12-18",
+        "sent": 44,
+        "state6": "微冷",
+        "max_lbc": 3,
+        "prem_avg": 1.9,
+        "sentDelta": -3.0
       },
-      "ladder": [],
-      "themes": []
+      "ladder": [
+        "首开股份(4板/房地产开)",
+        "电科芯片(3板/半导体)",
+        "汇源通信(2板/通信设备)",
+        "千里科技(2板/乘用车)"
+      ],
+      "themes": [
+        "通信设备",
+        "汽车零部",
+        "电机Ⅱ"
+      ]
     },
     {
       "date": "2026-12-10",
-      "similarity": 0.833,
+      "similarity": 0.827,
       "env": {
         "sent": 57,
         "state6": "微热",
@@ -185,7 +194,7 @@
       "ladder": [
         "西安饮食(4板/酒店餐饮)",
         "会稽山(4板/非白酒)",
-        "西安饮食(3板/酒店餐饮)",
+        "银宝山新(3板/专用设备)",
         "诚邦股份(3板/半导体)",
         "华新精科(2板/电机Ⅱ)",
         "快克智能(2板/自动化设)"
@@ -197,25 +206,25 @@
       ]
     },
     {
-      "date": "2026-08-31",
-      "similarity": 0.832,
+      "date": "2026-07-15",
+      "similarity": 0.827,
       "env": {
-        "sent": 54,
-        "state6": "微冷",
-        "temp": 66,
-        "max_lbc": 6,
-        "zt": 88,
-        "zb_rate": 25,
-        "prem_avg": 0.26,
-        "damian": 19
+        "sent": 61,
+        "state6": "微热",
+        "temp": 60,
+        "max_lbc": 4,
+        "zt": 71,
+        "zb_rate": 37.2,
+        "prem_avg": 1.44,
+        "damian": 10
       },
       "nextDay": {
-        "date": "2026-09-01",
-        "sent": 66,
+        "date": "2026-07-16",
+        "sent": 60,
         "state6": "微热",
-        "max_lbc": 7,
-        "prem_avg": 1.17,
-        "sentDelta": 12.0
+        "max_lbc": 5,
+        "prem_avg": 2.42,
+        "sentDelta": -1.0
       },
       "ladder": [],
       "themes": []
