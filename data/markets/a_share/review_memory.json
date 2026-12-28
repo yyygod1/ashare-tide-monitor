@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-25T15:30:49Z",
-  "rows": 120,
+  "updatedAt": "2026-12-28T18:42:13Z",
+  "rows": 121,
   "range": {
-    "start": "2026-07-02",
-    "end": "2026-12-24"
+    "start": "2026-07-03",
+    "end": "2026-12-28"
   },
   "stats": {
     "冰点/过冷区": {
-      "count": 41,
-      "avgScore": 0.784,
+      "count": 42,
+      "avgScore": 0.774,
       "winRate": 0.88,
       "forwardLooking": false,
       "desc": "次日情绪分上行=记为胜"
     },
     "低位拐点(次日验证)": {
-      "count": 36,
-      "avgScore": 1.049,
+      "count": 37,
+      "avgScore": 1.035,
       "winRate": null,
       "forwardLooking": true,
       "desc": "标签含次日信息，胜率自证、不可引用"
     },
     "溢价转正": {
       "count": 25,
-      "avgScore": -0.237,
+      "avgScore": -0.236,
       "winRate": 0.4,
       "forwardLooking": false,
       "desc": "次日情绪分上行=记为胜"
     },
     "情绪跳升": {
-      "count": 50,
-      "avgScore": -0.311,
-      "winRate": 0.3,
+      "count": 51,
+      "avgScore": -0.304,
+      "winRate": 0.29,
       "forwardLooking": false,
       "desc": "次日情绪分上行=记为胜"
     }
@@ -43,9 +43,9 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 31,
+        "sent": 35,
         "state6": "过冷",
-        "temp": 75,
+        "temp": 67,
         "max_lbc": 6,
         "zt": 33,
         "zb_rate": 49.3,
@@ -66,22 +66,22 @@
       "outcome": {
         "nextDay": {
           "date": "2026-07-08",
-          "sent": 67,
-          "sentDelta": 36.0,
-          "state6": "微热",
+          "sent": 72,
+          "sentDelta": 37.0,
+          "state6": "过热",
           "premDelta": 3.62,
           "maxLbcDelta": 1
         },
         "in3Days": {
           "date": "2026-07-10",
-          "sent": 43,
-          "sentDelta": 12.0,
+          "sent": 46,
+          "sentDelta": 11.0,
           "state6": "微冷",
           "premDelta": 3.22,
           "maxLbcDelta": -4
         }
       },
-      "score": 1.37
+      "score": 1.387
     },
     {
       "date": "2026-07-08",
@@ -90,9 +90,9 @@
         "情绪跳升"
       ],
       "env": {
-        "sent": 67,
-        "state6": "微热",
-        "temp": 80,
+        "sent": 72,
+        "state6": "过热",
+        "temp": 75,
         "max_lbc": 7,
         "zt": 46,
         "zb_rate": 35.6,
@@ -113,8 +113,8 @@
       "outcome": {
         "nextDay": {
           "date": "2026-07-09",
-          "sent": 75,
-          "sentDelta": 8.0,
+          "sent": 81,
+          "sentDelta": 9.0,
           "state6": "过热",
           "premDelta": 0.27,
           "maxLbcDelta": 1
@@ -122,13 +122,13 @@
         "in3Days": {
           "date": "2026-07-13",
           "sent": 19,
-          "sentDelta": -48.0,
+          "sentDelta": -53.0,
           "state6": "冰点",
           "premDelta": -3.55,
           "maxLbcDelta": -4
         }
       },
-      "score": 0.345
+      "score": 0.362
     },
     {
       "date": "2026-07-09",
@@ -136,7 +136,7 @@
         "情绪跳升"
       ],
       "env": {
-        "sent": 75,
+        "sent": 81,
         "state6": "过热",
         "temp": 100,
         "max_lbc": 8,
@@ -145,7 +145,7 @@
         "prem_avg": 1.17,
         "damian": 5,
         "lhb_net": 98.05,
-        "diverge": false
+        "diverge": null
       },
       "leaders": {
         "themes": [],
@@ -159,8 +159,8 @@
       "outcome": {
         "nextDay": {
           "date": "2026-07-10",
-          "sent": 43,
-          "sentDelta": -32.0,
+          "sent": 46,
+          "sentDelta": -35.0,
           "state6": "微冷",
           "premDelta": -0.67,
           "maxLbcDelta": -6
@@ -168,13 +168,13 @@
         "in3Days": {
           "date": "2026-07-14",
           "sent": 77,
-          "sentDelta": 2.0,
+          "sentDelta": -4.0,
           "state6": "过热",
           "premDelta": 3.04,
           "maxLbcDelta": -5
         }
       },
-      "score": -1.645
+      "score": -1.695
     },
     {
       "date": "2026-07-13",
@@ -185,7 +185,7 @@
       "env": {
         "sent": 19,
         "state6": "冰点",
-        "temp": 13,
+        "temp": 14,
         "max_lbc": 3,
         "zt": 27,
         "zb_rate": 47.7,
@@ -214,8 +214,8 @@
         },
         "in3Days": {
           "date": "2026-07-16",
-          "sent": 60,
-          "sentDelta": 41.0,
+          "sent": 59,
+          "sentDelta": 40.0,
           "state6": "微热",
           "premDelta": 5.07,
           "maxLbcDelta": 2
@@ -232,7 +232,7 @@
       "env": {
         "sent": 77,
         "state6": "过热",
-        "temp": 89,
+        "temp": 88,
         "max_lbc": 3,
         "zt": 79,
         "zb_rate": 28.4,
@@ -261,8 +261,8 @@
         },
         "in3Days": {
           "date": "2026-07-17",
-          "sent": 33,
-          "sentDelta": -44.0,
+          "sent": 32,
+          "sentDelta": -45.0,
           "state6": "过冷",
           "premDelta": -5.3,
           "maxLbcDelta": 0
@@ -277,9 +277,9 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 33,
+        "sent": 32,
         "state6": "过冷",
-        "temp": 17,
+        "temp": 18,
         "max_lbc": 3,
         "zt": 32,
         "zb_rate": 41,
@@ -301,21 +301,21 @@
         "nextDay": {
           "date": "2026-07-20",
           "sent": 42,
-          "sentDelta": 9.0,
+          "sentDelta": 10.0,
           "state6": "微冷",
           "premDelta": 1.59,
           "maxLbcDelta": 0
         },
         "in3Days": {
           "date": "2026-07-22",
-          "sent": 57,
+          "sent": 56,
           "sentDelta": 24.0,
           "state6": "微热",
           "premDelta": 2.57,
           "maxLbcDelta": 2
         }
       },
-      "score": 0.415
+      "score": 0.432
     },
     {
       "date": "2026-07-20",
@@ -327,7 +327,7 @@
       "env": {
         "sent": 42,
         "state6": "微冷",
-        "temp": 62,
+        "temp": 58,
         "max_lbc": 3,
         "zt": 53,
         "zb_rate": 49.6,
@@ -348,8 +348,8 @@
       "outcome": {
         "nextDay": {
           "date": "2026-07-21",
-          "sent": 79,
-          "sentDelta": 37.0,
+          "sent": 78,
+          "sentDelta": 36.0,
           "state6": "过热",
           "premDelta": 0.7,
           "maxLbcDelta": 1
@@ -363,7 +363,7 @@
           "maxLbcDelta": 3
         }
       },
-      "score": 0.9
+      "score": 0.883
     },
     {
       "date": "2026-07-21",
@@ -371,7 +371,7 @@
         "情绪跳升"
       ],
       "env": {
-        "sent": 79,
+        "sent": 78,
         "state6": "过热",
         "temp": 100,
         "max_lbc": 4,
@@ -394,7 +394,7 @@
       "outcome": {
         "nextDay": {
           "date": "2026-07-22",
-          "sent": 57,
+          "sent": 56,
           "sentDelta": -22.0,
           "state6": "微热",
           "premDelta": 0.28,
@@ -402,8 +402,8 @@
         },
         "in3Days": {
           "date": "2026-07-24",
-          "sent": 31,
-          "sentDelta": -48.0,
+          "sent": 32,
+          "sentDelta": -46.0,
           "state6": "过冷",
           "premDelta": -1.74,
           "maxLbcDelta": 0
@@ -419,7 +419,7 @@
       "env": {
         "sent": 93,
         "state6": "沸点",
-        "temp": 69,
+        "temp": 67,
         "max_lbc": 6,
         "zt": 115,
         "zb_rate": 21.6,
@@ -440,22 +440,22 @@
       "outcome": {
         "nextDay": {
           "date": "2026-07-24",
-          "sent": 31,
-          "sentDelta": -62.0,
+          "sent": 32,
+          "sentDelta": -61.0,
           "state6": "过冷",
           "premDelta": -4.9,
           "maxLbcDelta": -2
         },
         "in3Days": {
           "date": "2026-07-28",
-          "sent": 50,
-          "sentDelta": -43.0,
+          "sent": 51,
+          "sentDelta": -42.0,
           "state6": "微冷",
           "premDelta": -3.51,
           "maxLbcDelta": 0
         }
       },
-      "score": -2.183
+      "score": -2.167
     },
     {
       "date": "2026-07-24",
@@ -464,9 +464,9 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 31,
+        "sent": 32,
         "state6": "过冷",
-        "temp": 41,
+        "temp": 38,
         "max_lbc": 4,
         "zt": 40,
         "zb_rate": 44.2,
@@ -488,7 +488,7 @@
         "nextDay": {
           "date": "2026-07-27",
           "sent": 87,
-          "sentDelta": 56.0,
+          "sentDelta": 55.0,
           "state6": "沸点",
           "premDelta": 2.99,
           "maxLbcDelta": 1
@@ -496,13 +496,13 @@
         "in3Days": {
           "date": "2026-07-29",
           "sent": 67,
-          "sentDelta": 36.0,
+          "sentDelta": 35.0,
           "state6": "微热",
           "premDelta": 1.56,
           "maxLbcDelta": 3
         }
       },
-      "score": 1.598
+      "score": 1.582
     },
     {
       "date": "2026-07-27",
@@ -534,22 +534,22 @@
       "outcome": {
         "nextDay": {
           "date": "2026-07-28",
-          "sent": 50,
-          "sentDelta": -37.0,
+          "sent": 51,
+          "sentDelta": -36.0,
           "state6": "微冷",
           "premDelta": -1.6,
           "maxLbcDelta": 1
         },
         "in3Days": {
           "date": "2026-07-30",
-          "sent": 47,
-          "sentDelta": -40.0,
+          "sent": 48,
+          "sentDelta": -39.0,
           "state6": "微冷",
           "premDelta": -3.11,
           "maxLbcDelta": 3
         }
       },
-      "score": -0.717
+      "score": -0.7
     },
     {
       "date": "2026-07-29",
@@ -559,7 +559,7 @@
       "env": {
         "sent": 67,
         "state6": "微热",
-        "temp": 80,
+        "temp": 79,
         "max_lbc": 7,
         "zt": 81,
         "zb_rate": 28.5,
@@ -580,22 +580,22 @@
       "outcome": {
         "nextDay": {
           "date": "2026-07-30",
-          "sent": 47,
-          "sentDelta": -20.0,
+          "sent": 48,
+          "sentDelta": -19.0,
           "state6": "微冷",
           "premDelta": -1.68,
           "maxLbcDelta": 1
         },
         "in3Days": {
           "date": "2026-08-03",
-          "sent": 64,
-          "sentDelta": -3.0,
+          "sent": 65,
+          "sentDelta": -2.0,
           "state6": "微热",
           "premDelta": 0.09,
           "maxLbcDelta": -1
         }
       },
-      "score": -0.447
+      "score": -0.43
     },
     {
       "date": "2026-07-31",
@@ -627,8 +627,8 @@
       "outcome": {
         "nextDay": {
           "date": "2026-08-03",
-          "sent": 64,
-          "sentDelta": -11.0,
+          "sent": 65,
+          "sentDelta": -10.0,
           "state6": "微热",
           "premDelta": -0.85,
           "maxLbcDelta": -3
@@ -642,7 +642,7 @@
           "maxLbcDelta": -1
         }
       },
-      "score": -0.825
+      "score": -0.808
     },
     {
       "date": "2026-08-04",
@@ -652,7 +652,7 @@
       "env": {
         "sent": 92,
         "state6": "沸点",
-        "temp": 92,
+        "temp": 91,
         "max_lbc": 7,
         "zt": 137,
         "zb_rate": 22.2,
@@ -696,9 +696,9 @@
         "情绪跳升"
       ],
       "env": {
-        "sent": 69,
+        "sent": 68,
         "state6": "微热",
-        "temp": 50,
+        "temp": 48,
         "max_lbc": 5,
         "zt": 99,
         "zb_rate": 22.8,
@@ -720,7 +720,7 @@
         "nextDay": {
           "date": "2026-08-11",
           "sent": 43,
-          "sentDelta": -26.0,
+          "sentDelta": -25.0,
           "state6": "微冷",
           "premDelta": -2.31,
           "maxLbcDelta": 1
@@ -728,13 +728,13 @@
         "in3Days": {
           "date": "2026-08-13",
           "sent": 35,
-          "sentDelta": -34.0,
+          "sentDelta": -33.0,
           "state6": "过冷",
           "premDelta": -2.01,
           "maxLbcDelta": 0
         }
       },
-      "score": -0.652
+      "score": -0.635
     },
     {
       "date": "2026-08-11",
@@ -744,7 +744,7 @@
       "env": {
         "sent": 43,
         "state6": "微冷",
-        "temp": 52,
+        "temp": 50,
         "max_lbc": 6,
         "zt": 58,
         "zb_rate": 37.7,
@@ -765,22 +765,22 @@
       "outcome": {
         "nextDay": {
           "date": "2026-08-12",
-          "sent": 82,
-          "sentDelta": 39.0,
+          "sent": 81,
+          "sentDelta": 38.0,
           "state6": "过热",
           "premDelta": 2.32,
           "maxLbcDelta": 1
         },
         "in3Days": {
           "date": "2026-08-14",
-          "sent": 38,
-          "sentDelta": -5.0,
+          "sent": 37,
+          "sentDelta": -6.0,
           "state6": "过冷",
           "premDelta": -0.98,
           "maxLbcDelta": -1
         }
       },
-      "score": 1.203
+      "score": 1.187
     },
     {
       "date": "2026-08-12",
@@ -788,9 +788,9 @@
         "情绪跳升"
       ],
       "env": {
-        "sent": 82,
+        "sent": 81,
         "state6": "过热",
-        "temp": 80,
+        "temp": 79,
         "max_lbc": 7,
         "zt": 91,
         "zb_rate": 20.2,
@@ -812,21 +812,21 @@
         "nextDay": {
           "date": "2026-08-13",
           "sent": 35,
-          "sentDelta": -47.0,
+          "sentDelta": -46.0,
           "state6": "过冷",
           "premDelta": -2.02,
           "maxLbcDelta": -2
         },
         "in3Days": {
           "date": "2026-08-17",
-          "sent": 77,
+          "sent": 76,
           "sentDelta": -5.0,
           "state6": "过热",
           "premDelta": 0.38,
           "maxLbcDelta": -3
         }
       },
-      "score": -1.453
+      "score": -1.437
     },
     {
       "date": "2026-08-13",
@@ -836,7 +836,7 @@
       "env": {
         "sent": 35,
         "state6": "过冷",
-        "temp": 42,
+        "temp": 40,
         "max_lbc": 5,
         "zt": 59,
         "zb_rate": 44.5,
@@ -857,22 +857,22 @@
       "outcome": {
         "nextDay": {
           "date": "2026-08-14",
-          "sent": 38,
-          "sentDelta": 3.0,
+          "sent": 37,
+          "sentDelta": 2.0,
           "state6": "过冷",
           "premDelta": -1.28,
           "maxLbcDelta": 0
         },
         "in3Days": {
           "date": "2026-08-18",
-          "sent": 43,
-          "sentDelta": 8.0,
+          "sent": 42,
+          "sentDelta": 7.0,
           "state6": "微冷",
           "premDelta": 0.29,
           "maxLbcDelta": -1
         }
       },
-      "score": -0.163
+      "score": -0.18
     },
     {
       "date": "2026-08-14",
@@ -881,9 +881,9 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 38,
+        "sent": 37,
         "state6": "过冷",
-        "temp": 69,
+        "temp": 68,
         "max_lbc": 5,
         "zt": 62,
         "zb_rate": 32.3,
@@ -904,7 +904,7 @@
       "outcome": {
         "nextDay": {
           "date": "2026-08-17",
-          "sent": 77,
+          "sent": 76,
           "sentDelta": 39.0,
           "state6": "过热",
           "premDelta": 3.68,
@@ -912,7 +912,7 @@
         },
         "in3Days": {
           "date": "2026-08-19",
-          "sent": 18,
+          "sent": 17,
           "sentDelta": -20.0,
           "state6": "冰点",
           "premDelta": -2.01,
@@ -928,7 +928,7 @@
         "情绪跳升"
       ],
       "env": {
-        "sent": 77,
+        "sent": 76,
         "state6": "过热",
         "temp": 88,
         "max_lbc": 4,
@@ -951,7 +951,7 @@
       "outcome": {
         "nextDay": {
           "date": "2026-08-18",
-          "sent": 43,
+          "sent": 42,
           "sentDelta": -34.0,
           "state6": "微冷",
           "premDelta": -2.11,
@@ -960,7 +960,7 @@
         "in3Days": {
           "date": "2026-08-20",
           "sent": 38,
-          "sentDelta": -39.0,
+          "sentDelta": -38.0,
           "state6": "过冷",
           "premDelta": -4.77,
           "maxLbcDelta": 0
@@ -975,7 +975,7 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 18,
+        "sent": 17,
         "state6": "冰点",
         "temp": 3,
         "max_lbc": 3,
@@ -999,7 +999,7 @@
         "nextDay": {
           "date": "2026-08-20",
           "sent": 38,
-          "sentDelta": 20.0,
+          "sentDelta": 21.0,
           "state6": "过冷",
           "premDelta": 0.92,
           "maxLbcDelta": 1
@@ -1007,13 +1007,13 @@
         "in3Days": {
           "date": "2026-08-24",
           "sent": 35,
-          "sentDelta": 17.0,
+          "sentDelta": 18.0,
           "state6": "过冷",
           "premDelta": 2.69,
           "maxLbcDelta": 1
         }
       },
-      "score": 0.653
+      "score": 0.67
     },
     {
       "date": "2026-08-20",
@@ -1024,7 +1024,7 @@
       "env": {
         "sent": 38,
         "state6": "过冷",
-        "temp": 72,
+        "temp": 71,
         "max_lbc": 4,
         "zt": 78,
         "zb_rate": 39.8,
@@ -1045,22 +1045,22 @@
       "outcome": {
         "nextDay": {
           "date": "2026-08-21",
-          "sent": 27,
-          "sentDelta": -11.0,
+          "sent": 26,
+          "sentDelta": -12.0,
           "state6": "过冷",
           "premDelta": 0.06,
           "maxLbcDelta": -1
         },
         "in3Days": {
           "date": "2026-08-25",
-          "sent": 52,
-          "sentDelta": 14.0,
+          "sent": 51,
+          "sentDelta": 13.0,
           "state6": "微冷",
           "premDelta": 2.08,
           "maxLbcDelta": 1
         }
       },
-      "score": -0.34
+      "score": -0.357
     },
     {
       "date": "2026-08-21",
@@ -1069,9 +1069,9 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 27,
+        "sent": 26,
         "state6": "过冷",
-        "temp": 76,
+        "temp": 75,
         "max_lbc": 3,
         "zt": 54,
         "zb_rate": 28.6,
@@ -1093,7 +1093,7 @@
         "nextDay": {
           "date": "2026-08-24",
           "sent": 35,
-          "sentDelta": 8.0,
+          "sentDelta": 9.0,
           "state6": "过冷",
           "premDelta": 1.71,
           "maxLbcDelta": 1
@@ -1101,13 +1101,13 @@
         "in3Days": {
           "date": "2026-08-26",
           "sent": 57,
-          "sentDelta": 30.0,
+          "sentDelta": 31.0,
           "state6": "微热",
           "premDelta": 4.0,
           "maxLbcDelta": 2
         }
       },
-      "score": 0.585
+      "score": 0.602
     },
     {
       "date": "2026-08-24",
@@ -1120,7 +1120,7 @@
       "env": {
         "sent": 35,
         "state6": "过冷",
-        "temp": 24,
+        "temp": 22,
         "max_lbc": 4,
         "zt": 46,
         "zb_rate": 33.8,
@@ -1141,8 +1141,8 @@
       "outcome": {
         "nextDay": {
           "date": "2026-08-25",
-          "sent": 52,
-          "sentDelta": 17.0,
+          "sent": 51,
+          "sentDelta": 16.0,
           "state6": "微冷",
           "premDelta": 0.31,
           "maxLbcDelta": 1
@@ -1156,7 +1156,7 @@
           "maxLbcDelta": 2
         }
       },
-      "score": 0.502
+      "score": 0.485
     },
     {
       "date": "2026-08-25",
@@ -1164,9 +1164,9 @@
         "情绪跳升"
       ],
       "env": {
-        "sent": 52,
+        "sent": 51,
         "state6": "微冷",
-        "temp": 72,
+        "temp": 71,
         "max_lbc": 5,
         "zt": 65,
         "zb_rate": 32.5,
@@ -1188,21 +1188,21 @@
         "nextDay": {
           "date": "2026-08-26",
           "sent": 57,
-          "sentDelta": 5.0,
+          "sentDelta": 6.0,
           "state6": "微热",
           "premDelta": 1.98,
           "maxLbcDelta": 0
         },
         "in3Days": {
           "date": "2026-08-28",
-          "sent": 77,
-          "sentDelta": 25.0,
+          "sent": 78,
+          "sentDelta": 27.0,
           "state6": "过热",
           "premDelta": 1.88,
           "maxLbcDelta": 2
         }
       },
-      "score": 0.413
+      "score": 0.43
     },
     {
       "date": "2026-08-27",
@@ -1273,8 +1273,8 @@
       "outcome": {
         "nextDay": {
           "date": "2026-08-28",
-          "sent": 77,
-          "sentDelta": 2.0,
+          "sent": 78,
+          "sentDelta": 3.0,
           "state6": "过热",
           "premDelta": -0.31,
           "maxLbcDelta": 1
@@ -1288,7 +1288,7 @@
           "maxLbcDelta": 1
         }
       },
-      "score": 0.148
+      "score": 0.165
     },
     {
       "date": "2026-09-01",
@@ -1298,7 +1298,7 @@
       "env": {
         "sent": 67,
         "state6": "微热",
-        "temp": 52,
+        "temp": 51,
         "max_lbc": 7,
         "zt": 83,
         "zb_rate": 7,
@@ -1385,7 +1385,7 @@
       "env": {
         "sent": 29,
         "state6": "过冷",
-        "temp": 33,
+        "temp": 32,
         "max_lbc": 4,
         "zt": 52,
         "zb_rate": 22,
@@ -1451,8 +1451,8 @@
       "outcome": {
         "nextDay": {
           "date": "2026-09-03",
-          "sent": 35,
-          "sentDelta": 6.0,
+          "sent": 34,
+          "sentDelta": 5.0,
           "state6": "过冷",
           "premDelta": 1.47,
           "maxLbcDelta": 1
@@ -1466,7 +1466,7 @@
           "maxLbcDelta": 2
         }
       },
-      "score": 0.512
+      "score": 0.495
     },
     {
       "date": "2026-09-03",
@@ -1475,9 +1475,9 @@
         "溢价转正"
       ],
       "env": {
-        "sent": 35,
+        "sent": 34,
         "state6": "过冷",
-        "temp": 65,
+        "temp": 64,
         "max_lbc": 5,
         "zt": 44,
         "zb_rate": 43,
@@ -1541,7 +1541,7 @@
         "nextDay": {
           "date": "2026-09-04",
           "sent": 24,
-          "sentDelta": -11.0,
+          "sentDelta": -10.0,
           "state6": "冰点",
           "premDelta": -0.66,
           "maxLbcDelta": 0
@@ -1549,13 +1549,13 @@
         "in3Days": {
           "date": "2026-09-08",
           "sent": 61,
-          "sentDelta": 26.0,
+          "sentDelta": 27.0,
           "state6": "微热",
           "premDelta": 2.79,
           "maxLbcDelta": -1
         }
       },
-      "score": -0.293
+      "score": -0.277
     },
     {
       "date": "2026-09-04",
@@ -1566,7 +1566,7 @@
       "env": {
         "sent": 24,
         "state6": "冰点",
-        "temp": 38,
+        "temp": 37,
         "max_lbc": 5,
         "zt": 39,
         "zb_rate": 55,
@@ -1652,7 +1652,7 @@
       "env": {
         "sent": 88,
         "state6": "沸点",
-        "temp": 88,
+        "temp": 87,
         "max_lbc": 6,
         "zt": 93,
         "zb_rate": 17,
@@ -1726,8 +1726,8 @@
         },
         "in3Days": {
           "date": "2026-09-10",
-          "sent": 27,
-          "sentDelta": -61.0,
+          "sent": 26,
+          "sentDelta": -62.0,
           "state6": "过冷",
           "premDelta": -5.21,
           "maxLbcDelta": -2
@@ -1742,9 +1742,9 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 27,
+        "sent": 26,
         "state6": "过冷",
-        "temp": 49,
+        "temp": 48,
         "max_lbc": 4,
         "zt": 35,
         "zb_rate": 39,
@@ -1806,7 +1806,7 @@
       "outcome": {
         "nextDay": {
           "date": "2026-09-11",
-          "sent": 37,
+          "sent": 36,
           "sentDelta": 10.0,
           "state6": "过冷",
           "premDelta": 0.05,
@@ -1815,7 +1815,7 @@
         "in3Days": {
           "date": "2026-09-15",
           "sent": 33,
-          "sentDelta": 6.0,
+          "sentDelta": 7.0,
           "state6": "过冷",
           "premDelta": 0.63,
           "maxLbcDelta": 1
@@ -1831,9 +1831,9 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 37,
+        "sent": 36,
         "state6": "过冷",
-        "temp": 31,
+        "temp": 29,
         "max_lbc": 4,
         "zt": 40,
         "zb_rate": 31,
@@ -1897,7 +1897,7 @@
         "nextDay": {
           "date": "2026-09-14",
           "sent": 61,
-          "sentDelta": 24.0,
+          "sentDelta": 25.0,
           "state6": "微热",
           "premDelta": 4.01,
           "maxLbcDelta": 0
@@ -1905,13 +1905,13 @@
         "in3Days": {
           "date": "2026-09-16",
           "sent": 84,
-          "sentDelta": 47.0,
+          "sentDelta": 48.0,
           "state6": "过热",
           "premDelta": 3.92,
           "maxLbcDelta": 2
         }
       },
-      "score": 1.068
+      "score": 1.085
     },
     {
       "date": "2026-09-14",
@@ -1997,8 +1997,8 @@
         },
         "in3Days": {
           "date": "2026-09-17",
-          "sent": 38,
-          "sentDelta": -23.0,
+          "sent": 37,
+          "sentDelta": -24.0,
           "state6": "过冷",
           "premDelta": -3.76,
           "maxLbcDelta": 1
@@ -2015,7 +2015,7 @@
       "env": {
         "sent": 33,
         "state6": "过冷",
-        "temp": 52,
+        "temp": 51,
         "max_lbc": 5,
         "zt": 32,
         "zb_rate": 43,
@@ -2103,7 +2103,7 @@
       "env": {
         "sent": 84,
         "state6": "过热",
-        "temp": 84,
+        "temp": 83,
         "max_lbc": 6,
         "zt": 89,
         "zb_rate": 11,
@@ -2166,22 +2166,22 @@
       "outcome": {
         "nextDay": {
           "date": "2026-09-17",
-          "sent": 38,
-          "sentDelta": -46.0,
+          "sent": 37,
+          "sentDelta": -47.0,
           "state6": "过冷",
           "premDelta": -3.67,
           "maxLbcDelta": -1
         },
         "in3Days": {
           "date": "2026-09-21",
-          "sent": 81,
-          "sentDelta": -3.0,
+          "sent": 80,
+          "sentDelta": -4.0,
           "state6": "过热",
           "premDelta": -1.53,
           "maxLbcDelta": -1
         }
       },
-      "score": -1.545
+      "score": -1.562
     },
     {
       "date": "2026-09-17",
@@ -2190,9 +2190,9 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 38,
+        "sent": 37,
         "state6": "过冷",
-        "temp": 50,
+        "temp": 49,
         "max_lbc": 5,
         "zt": 47,
         "zb_rate": 30,
@@ -2255,7 +2255,7 @@
         "nextDay": {
           "date": "2026-09-18",
           "sent": 66,
-          "sentDelta": 28.0,
+          "sentDelta": 29.0,
           "state6": "微热",
           "premDelta": 1.99,
           "maxLbcDelta": -1
@@ -2263,13 +2263,13 @@
         "in3Days": {
           "date": "2026-09-22",
           "sent": 71,
-          "sentDelta": 33.0,
+          "sentDelta": 34.0,
           "state6": "过热",
           "premDelta": 3.21,
           "maxLbcDelta": 1
         }
       },
-      "score": 0.632
+      "score": 0.648
     },
     {
       "date": "2026-09-18",
@@ -2345,8 +2345,8 @@
       "outcome": {
         "nextDay": {
           "date": "2026-09-21",
-          "sent": 81,
-          "sentDelta": 15.0,
+          "sent": 80,
+          "sentDelta": 14.0,
           "state6": "过热",
           "premDelta": 0.15,
           "maxLbcDelta": 1
@@ -2360,7 +2360,7 @@
           "maxLbcDelta": 0
         }
       },
-      "score": 0.442
+      "score": 0.425
     },
     {
       "date": "2026-09-21",
@@ -2368,7 +2368,7 @@
         "情绪跳升"
       ],
       "env": {
-        "sent": 81,
+        "sent": 80,
         "state6": "过热",
         "temp": 72,
         "max_lbc": 5,
@@ -2435,7 +2435,7 @@
         "nextDay": {
           "date": "2026-09-22",
           "sent": 71,
-          "sentDelta": -10.0,
+          "sentDelta": -9.0,
           "state6": "过热",
           "premDelta": 1.07,
           "maxLbcDelta": 1
@@ -2443,13 +2443,13 @@
         "in3Days": {
           "date": "2026-09-24",
           "sent": 45,
-          "sentDelta": -36.0,
+          "sentDelta": -35.0,
           "state6": "微冷",
           "premDelta": -2.16,
           "maxLbcDelta": 0
         }
       },
-      "score": 0.178
+      "score": 0.195
     },
     {
       "date": "2026-09-23",
@@ -2460,7 +2460,7 @@
       "env": {
         "sent": 32,
         "state6": "过冷",
-        "temp": 40,
+        "temp": 39,
         "max_lbc": 4,
         "zt": 51,
         "zb_rate": 34,
@@ -2547,7 +2547,7 @@
       "env": {
         "sent": 45,
         "state6": "微冷",
-        "temp": 23,
+        "temp": 22,
         "max_lbc": 5,
         "zt": 52,
         "zb_rate": 16,
@@ -5871,7 +5871,7 @@
             ],
             "follow": [
               "伟星新材(1板)",
-              "北新建材(1板)"
+              "三棵树(1板)"
             ]
           },
           {
@@ -5891,8 +5891,8 @@
           "格尔软件(4板/软件开发)",
           "神州信息(3板/IT服务Ⅱ)",
           "博菲电气(3板/塑料)",
-          "四通股份(2板/家居用品)",
-          "华立股份(2板/装修建材)"
+          "华立股份(2板/装修建材)",
+          "四通股份(2板/家居用品)"
         ],
         "lhbBuy": [
           "电科网安(净+2.45亿, 9.99%)",
@@ -6115,7 +6115,7 @@
           {
             "theme": "IT服务Ⅱ",
             "net": 2.05,
-            "zt": 2,
+            "zt": 3,
             "max_lbc": 2,
             "core": [
               "浙大网新(2板)"
@@ -6170,11 +6170,11 @@
         },
         "in3Days": {
           "date": "2026-12-16",
-          "sent": 28,
-          "sentDelta": -47.0,
+          "sent": 26,
+          "sentDelta": -49.0,
           "state6": "过冷",
           "premDelta": -3.07,
-          "maxLbcDelta": -2
+          "maxLbcDelta": -3
         }
       },
       "score": 1.108
@@ -6200,8 +6200,8 @@
         "themes": [
           {
             "theme": "汽车零部",
-            "net": 3.09,
-            "zt": 3,
+            "net": 4.13,
+            "zt": 4,
             "max_lbc": 1,
             "core": [
               "浙江荣泰(1板)",
@@ -6238,6 +6238,7 @@
         ],
         "ladder": [
           "大连热电(3板/电力)",
+          "大连热电(3板/电力)",
           "利仁科技(2板/小家电)",
           "首开股份(2板/房地产开)",
           "南宁百货(1板/一般零售)",
@@ -6252,11 +6253,11 @@
       "outcome": {
         "nextDay": {
           "date": "2026-12-16",
-          "sent": 28,
-          "sentDelta": -8.0,
+          "sent": 26,
+          "sentDelta": -10.0,
           "state6": "过冷",
           "premDelta": -1.26,
-          "maxLbcDelta": 0
+          "maxLbcDelta": -1
         },
         "in3Days": {
           "date": "2026-12-18",
@@ -6267,7 +6268,7 @@
           "maxLbcDelta": 0
         }
       },
-      "score": -0.343
+      "score": -0.543
     },
     {
       "date": "2026-12-16",
@@ -6276,10 +6277,10 @@
         "低位拐点(次日验证)"
       ],
       "env": {
-        "sent": 28,
+        "sent": 26,
         "state6": "过冷",
         "temp": 66,
-        "max_lbc": 3,
+        "max_lbc": 2,
         "zt": 32,
         "zb_rate": 40,
         "prem_avg": 0.48,
@@ -6290,28 +6291,27 @@
       "leaders": {
         "themes": [
           {
+            "theme": "汽车零部",
+            "net": 6.16,
+            "zt": 6,
+            "max_lbc": 2,
+            "core": [
+              "铁流股份(2板)"
+            ],
+            "follow": [
+              "双环传动(1板)"
+            ]
+          },
+          {
             "theme": "电机Ⅱ",
             "net": 2.69,
-            "zt": 2,
+            "zt": 3,
             "max_lbc": 2,
             "core": [
               "兆威机电(2板)"
             ],
             "follow": [
               "鸣志电器(1板)"
-            ]
-          },
-          {
-            "theme": "汽车零部",
-            "net": 2.36,
-            "zt": 3,
-            "max_lbc": 2,
-            "core": [
-              "铁流股份(2板)"
-            ],
-            "follow": [
-              "双环传动(1板)",
-              "新坐标(1板)"
             ]
           },
           {
@@ -6327,11 +6327,10 @@
           }
         ],
         "ladder": [
-          "首开股份(3板/房地产开)",
-          "广宇集团(2板/房地产开)",
           "兆威机电(2板/电机Ⅱ)",
-          "千里科技(1板/乘用车)",
-          "国光电器(1板/消费电子)"
+          "电科芯片(2板/半导体)",
+          "维宏股份(1板/计算机设)",
+          "智度股份(1板/广告营销)"
         ],
         "lhbBuy": [
           "兆威机电(净+2.69亿, 10%)",
@@ -6343,21 +6342,21 @@
         "nextDay": {
           "date": "2026-12-17",
           "sent": 47,
-          "sentDelta": 19.0,
+          "sentDelta": 21.0,
           "state6": "微冷",
           "premDelta": 1.22,
-          "maxLbcDelta": 1
+          "maxLbcDelta": 2
         },
         "in3Days": {
           "date": "2026-12-21",
           "sent": 65,
-          "sentDelta": 37.0,
+          "sentDelta": 39.0,
           "state6": "微热",
           "premDelta": 0.8,
-          "maxLbcDelta": 1
+          "maxLbcDelta": 2
         }
       },
-      "score": 0.687
+      "score": 0.887
     },
     {
       "date": "2026-12-17",
@@ -6588,20 +6587,23 @@
             ]
           },
           {
-            "theme": "医疗器械",
-            "net": 5.04,
-            "zt": 1,
+            "theme": "生物制品",
+            "net": 4.74,
+            "zt": 3,
             "max_lbc": 1,
             "core": [
-              "九安医疗(1板)"
+              "义翘神州(1板)",
+              "近岸蛋白(1板)"
             ],
-            "follow": []
+            "follow": [
+              "百普赛斯(1板)"
+            ]
           }
         ],
         "ladder": [
           "国光电器(4板/消费电子)",
-          "粤宏远Ａ(3板/房地产开)",
           "海能达(3板/通信设备)",
+          "粤宏远Ａ(3板/房地产开)",
           "凯撒旅业(2板/旅游及景)",
           "峨眉山Ａ(2板/旅游及景)"
         ],
@@ -6652,9 +6654,19 @@
       "leaders": {
         "themes": [
           {
-            "theme": "农化制品",
-            "net": 1.83,
+            "theme": "其他电源",
+            "net": 4.94,
             "zt": 3,
+            "max_lbc": 1,
+            "core": [
+              "融发核电(1板)"
+            ],
+            "follow": []
+          },
+          {
+            "theme": "农化制品",
+            "net": 4.82,
+            "zt": 5,
             "max_lbc": 2,
             "core": [
               "百傲化学(2板)"
@@ -6665,22 +6677,12 @@
             ]
           },
           {
-            "theme": "其他电源",
-            "net": 1.65,
-            "zt": 1,
+            "theme": "金属新材",
+            "net": 1.9,
+            "zt": 2,
             "max_lbc": 1,
             "core": [
-              "融发核电(1板)"
-            ],
-            "follow": []
-          },
-          {
-            "theme": "IT服务Ⅱ",
-            "net": 1.14,
-            "zt": 1,
-            "max_lbc": 1,
-            "core": [
-              "荣联科技(1板)"
+              "英洛华(1板)"
             ],
             "follow": []
           }
@@ -6688,8 +6690,9 @@
         "ladder": [
           "粤宏远Ａ(4板/房地产开)",
           "凯撒旅业(3板/旅游及景)",
+          "凯撒旅业(3板/旅游及景)",
           "百傲化学(2板/农化制品)",
-          "广田集团(2板/装修装饰)"
+          "中交发展(2板/房地产服)"
         ],
         "lhbBuy": [
           "襄阳轴承(净+2.5亿, 6.65%)",
@@ -6706,7 +6709,14 @@
           "premDelta": 1.2,
           "maxLbcDelta": 1
         },
-        "in3Days": null
+        "in3Days": {
+          "date": "2026-12-25",
+          "sent": 25,
+          "sentDelta": 5.0,
+          "state6": "过冷",
+          "premDelta": null,
+          "maxLbcDelta": 0
+        }
       },
       "score": 0.8
     },
@@ -6785,9 +6795,170 @@
           "premDelta": 0.33,
           "maxLbcDelta": -2
         },
-        "in3Days": null
+        "in3Days": {
+          "date": "2026-12-28",
+          "sent": 48,
+          "sentDelta": 2.0,
+          "state6": "微冷",
+          "premDelta": 0.7,
+          "maxLbcDelta": -2
+        }
       },
       "score": -0.162
+    },
+    {
+      "date": "2026-12-25",
+      "types": [
+        "冰点/过冷区",
+        "低位拐点(次日验证)"
+      ],
+      "env": {
+        "sent": 25,
+        "state6": "过冷",
+        "temp": 30,
+        "max_lbc": 4,
+        "zt": 24,
+        "zb_rate": 38,
+        "prem_avg": null,
+        "damian": null,
+        "lhb_net": -4.42,
+        "diverge": false
+      },
+      "leaders": {
+        "themes": [
+          {
+            "theme": "软件开发",
+            "net": 5.98,
+            "zt": 4,
+            "max_lbc": 2,
+            "core": [
+              "天融信(2板)"
+            ],
+            "follow": [
+              "海量数据(1板)",
+              "启明星辰(1板)"
+            ]
+          },
+          {
+            "theme": "环境治理",
+            "net": 1.37,
+            "zt": 1,
+            "max_lbc": 1,
+            "core": [
+              "华宏科技(1板)"
+            ],
+            "follow": []
+          },
+          {
+            "theme": "电池",
+            "net": 0.83,
+            "zt": 3,
+            "max_lbc": 1,
+            "core": [
+              "龙蟠科技(1板)",
+              "科恒股份(1板)"
+            ],
+            "follow": [
+              "维科技术(1板)"
+            ]
+          }
+        ],
+        "ladder": [
+          "广东鸿图(4板/汽车零部)",
+          "恒宝股份(3板/通信设备)",
+          "爱丽家居(3板/家居用品)",
+          "大庆华科(2板/炼化及贸)",
+          "天融信(2板/软件开发)"
+        ],
+        "lhbBuy": [
+          "启明星辰(净+3.15亿, 9.98%)",
+          "天融信(净+2.52亿, 10%)",
+          "天融信(净+1.45亿, 10%)"
+        ]
+      },
+      "outcome": {
+        "nextDay": {
+          "date": "2026-12-28",
+          "sent": 48,
+          "sentDelta": 23.0,
+          "state6": "微冷",
+          "premDelta": null,
+          "maxLbcDelta": -1
+        },
+        "in3Days": null
+      },
+      "score": 0.325
+    },
+    {
+      "date": "2026-12-28",
+      "types": [
+        "情绪跳升"
+      ],
+      "env": {
+        "sent": 48,
+        "state6": "微冷",
+        "temp": 52,
+        "max_lbc": 3,
+        "zt": 44,
+        "zb_rate": 27,
+        "prem_avg": 1.54,
+        "damian": 5,
+        "lhb_net": 17.87,
+        "diverge": false
+      },
+      "leaders": {
+        "themes": [
+          {
+            "theme": "IT服务Ⅱ",
+            "net": 3.17,
+            "zt": 2,
+            "max_lbc": 2,
+            "core": [
+              "榕基软件(2板)"
+            ],
+            "follow": [
+              "神州信息(1板)"
+            ]
+          },
+          {
+            "theme": "软件开发",
+            "net": 2.05,
+            "zt": 1,
+            "max_lbc": 3,
+            "core": [
+              "天融信(3板)"
+            ],
+            "follow": []
+          },
+          {
+            "theme": "环境治理",
+            "net": 1.7,
+            "zt": 1,
+            "max_lbc": 2,
+            "core": [
+              "华宏科技(2板)"
+            ],
+            "follow": []
+          }
+        ],
+        "ladder": [
+          "天融信(3板/软件开发)",
+          "浙江东方(2板/多元金融)",
+          "华宏科技(2板/环境治理)",
+          "乐凯胶片(1板/塑料)",
+          "秦川机床(1板/通用设备)"
+        ],
+        "lhbBuy": [
+          "神州信息(净+2.49亿, 10.04%)",
+          "神州信息(净+2.49亿, 10.04%)",
+          "天融信(净+2.05亿, 10.04%)"
+        ]
+      },
+      "outcome": {
+        "nextDay": null,
+        "in3Days": null
+      },
+      "score": 0.0
     }
   ]
 }
