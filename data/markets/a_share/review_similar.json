@@ -1,265 +1,252 @@
 {
-  "computedAt": "2026-12-28T18:42:14Z",
-  "baseDate": "2026-12-28",
-  "threshold": 0.756,
+  "computedAt": "2026-12-29T16:16:50Z",
+  "baseDate": "2026-12-29",
+  "threshold": 0.759,
   "similarityMode": "relative",
   "candidateCount": 116,
   "effectiveMatches": 8,
   "fallback": null,
   "matches": [
     {
-      "date": "2026-12-18",
-      "similarity": 0.895,
+      "date": "2026-11-11",
+      "similarity": 0.921,
       "env": {
-        "sent": 44,
-        "state6": "微冷",
-        "temp": 36,
-        "max_lbc": 3,
-        "zt": 50,
-        "zb_rate": 25,
-        "prem_avg": 1.9,
-        "damian": null
-      },
-      "nextDay": {
-        "date": "2026-12-21",
-        "sent": 65,
+        "sent": 69,
         "state6": "微热",
+        "temp": 87,
         "max_lbc": 4,
-        "prem_avg": 1.28,
-        "sentDelta": 21.0
-      },
-      "ladder": [
-        "国光电器(3板/消费电子)",
-        "汇源通信(3板/通信设备)",
-        "海能达(2板/通信设备)",
-        "茂硕电源(2板/消费电子)",
-        "海汽集团(1板/铁路公路)",
-        "凯撒旅业(1板/旅游及景)"
-      ],
-      "themes": [
-        "半导体",
-        "通信设备",
-        "IT服务Ⅱ"
-      ]
-    },
-    {
-      "date": "2026-10-20",
-      "similarity": 0.888,
-      "env": {
-        "sent": 45,
-        "state6": "微冷",
-        "temp": 56,
-        "max_lbc": 4,
-        "zt": 54,
-        "zb_rate": 35,
-        "prem_avg": 1.59,
+        "zt": 85,
+        "zb_rate": 18,
+        "prem_avg": 2.72,
         "damian": 9
       },
       "nextDay": {
-        "date": "2026-10-21",
-        "sent": 54,
-        "state6": "微冷",
-        "max_lbc": 4,
-        "prem_avg": 2.8,
-        "sentDelta": 9.0
+        "date": "2026-11-12",
+        "sent": 22,
+        "state6": "冰点",
+        "max_lbc": 5,
+        "prem_avg": -1.15,
+        "sentDelta": -47.0
       },
-      "ladder": [
-        "吉大正元(4板/软件开发)",
-        "东安动力(3板/汽车零部)",
-        "大业股份(3板/通用设备)",
-        "慕思股份(2板/家居用品)",
-        "福莱新材(2板/塑料)"
-      ],
-      "themes": [
-        "消费电子",
-        "通用设备",
-        "半导体"
-      ]
+      "ladder": [],
+      "themes": []
     },
     {
-      "date": "2026-12-17",
-      "similarity": 0.887,
+      "date": "2026-09-18",
+      "similarity": 0.88,
       "env": {
-        "sent": 47,
-        "state6": "微冷",
-        "temp": 62,
+        "sent": 66,
+        "state6": "微热",
+        "temp": 89,
         "max_lbc": 4,
-        "zt": 48,
-        "zb_rate": 36,
-        "prem_avg": 1.7,
+        "zt": 78,
+        "zb_rate": 24,
+        "prem_avg": 1.97,
         "damian": 3
       },
       "nextDay": {
-        "date": "2026-12-18",
-        "sent": 44,
-        "state6": "微冷",
-        "max_lbc": 3,
-        "prem_avg": 1.9,
-        "sentDelta": -3.0
-      },
-      "ladder": [
-        "首开股份(4板/房地产开)",
-        "电科芯片(3板/半导体)",
-        "汇源通信(2板/通信设备)",
-        "千里科技(2板/乘用车)"
-      ],
-      "themes": [
-        "通信设备",
-        "汽车零部",
-        "电机Ⅱ"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "similarity": 0.884,
-      "env": {
-        "sent": 48,
-        "state6": "微冷",
-        "temp": 34,
-        "max_lbc": 4,
-        "zt": 51,
-        "zb_rate": 31,
-        "prem_avg": 1.3,
-        "damian": 11
-      },
-      "nextDay": {
-        "date": "2026-12-08",
-        "sent": 75,
+        "date": "2026-09-21",
+        "sent": 80,
         "state6": "过热",
-        "max_lbc": 4,
-        "prem_avg": 3.3,
-        "sentDelta": 27.0
+        "max_lbc": 5,
+        "prem_avg": 2.12,
+        "sentDelta": 14.0
       },
       "ladder": [
-        "华映科技(4板/光学光电)",
-        "格尔软件(4板/软件开发)",
-        "神州信息(3板/IT服务Ⅱ)",
-        "博菲电气(3板/塑料)",
-        "华立股份(2板/装修建材)",
-        "四通股份(2板/家居用品)"
+        "华瓷股份(4板/家居用品)",
+        "锡华科技(4板/风电设备)",
+        "内蒙新华(3板/出版)",
+        "世联行(3板/房地产服)",
+        "经纬股份(2板/工程咨询)",
+        "华软科技(2板/化学制品)"
       ],
       "themes": [
-        "计算机设",
-        "装修建材",
-        "医疗服务"
+        "半导体",
+        "房地产开",
+        "光学光电"
       ]
     },
     {
-      "date": "2026-10-13",
-      "similarity": 0.871,
+      "date": "2026-11-26",
+      "similarity": 0.875,
       "env": {
-        "sent": 45,
-        "state6": "微冷",
-        "temp": 64,
-        "max_lbc": 3,
-        "zt": 67,
-        "zb_rate": 22,
-        "prem_avg": 0.88,
-        "damian": 10
-      },
-      "nextDay": {
-        "date": "2026-10-14",
-        "sent": 17,
-        "state6": "冰点",
-        "max_lbc": 4,
-        "prem_avg": -0.36,
-        "sentDelta": -28.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-10-26",
-      "similarity": 0.864,
-      "env": {
-        "sent": 54,
-        "state6": "微冷",
-        "temp": 46,
-        "max_lbc": 4,
-        "zt": 55,
-        "zb_rate": 29,
-        "prem_avg": 2.36,
-        "damian": 10
-      },
-      "nextDay": {
-        "date": "2026-10-27",
-        "sent": 32,
-        "state6": "过冷",
+        "sent": 65,
+        "state6": "微热",
+        "temp": 75,
         "max_lbc": 5,
-        "prem_avg": 0.55,
-        "sentDelta": -22.0
-      },
-      "ladder": [],
-      "themes": []
-    },
-    {
-      "date": "2026-11-18",
-      "similarity": 0.851,
-      "env": {
-        "sent": 42,
-        "state6": "微冷",
-        "temp": 64,
-        "max_lbc": 4,
-        "zt": 41,
-        "zb_rate": 37,
-        "prem_avg": 1.46,
-        "damian": 11
+        "zt": 65,
+        "zb_rate": 31,
+        "prem_avg": 2.32,
+        "damian": null
       },
       "nextDay": {
-        "date": "2026-11-19",
-        "sent": 18,
-        "state6": "冰点",
-        "max_lbc": 3,
-        "prem_avg": -0.15,
-        "sentDelta": -24.0
+        "date": "2026-11-27",
+        "sent": 95,
+        "state6": "沸点",
+        "max_lbc": 6,
+        "prem_avg": 6.55,
+        "sentDelta": 30.0
       },
       "ladder": [
-        "华东重机(4板/工程机械)",
-        "盛剑科技(2板/环保设备)",
-        "全筑股份(2板/装修装饰)",
-        "武汉凡谷(1板/通信设备)",
-        "北纬科技(1板/通信服务)"
+        "克来机电(5板/汽车零部)",
+        "杭州解百(4板/一般零售)",
+        "利君股份(3板/航空装备)",
+        "天圣制药(3板/化学制药)"
       ],
       "themes": [
-        "元件",
-        "IT服务Ⅱ",
+        "软件开发",
+        "农产品加",
         "计算机设"
       ]
     },
     {
-      "date": "2026-12-15",
-      "similarity": 0.848,
+      "date": "2026-09-29",
+      "similarity": 0.869,
       "env": {
-        "sent": 36,
+        "sent": 70,
+        "state6": "过热",
+        "temp": 70,
+        "max_lbc": 6,
+        "zt": 57,
+        "zb_rate": 12,
+        "prem_avg": 2.31,
+        "damian": null
+      },
+      "nextDay": {
+        "date": "2026-09-30",
+        "sent": 70,
+        "state6": "过热",
+        "max_lbc": 7,
+        "prem_avg": 2.87,
+        "sentDelta": 0.0
+      },
+      "ladder": [
+        "新华传媒(6板/出版)",
+        "雪龙集团(4板/汽车零部)",
+        "襄阳轴承(3板/汽车零部)"
+      ],
+      "themes": [
+        "电池",
+        "计算机设",
+        "房地产开"
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "similarity": 0.855,
+      "env": {
+        "sent": 69,
+        "state6": "微热",
+        "temp": 77,
+        "max_lbc": 4,
+        "zt": 84,
+        "zb_rate": 36,
+        "prem_avg": 4.43,
+        "damian": 5
+      },
+      "nextDay": {
+        "date": "2026-11-06",
+        "sent": 37,
         "state6": "过冷",
-        "temp": 51,
-        "max_lbc": 3,
-        "zt": 40,
-        "zb_rate": 41,
-        "prem_avg": 1.74,
+        "max_lbc": 5,
+        "prem_avg": -0.04,
+        "sentDelta": -32.0
+      },
+      "ladder": [
+        "闽发铝业(4板/工业金属)",
+        "浙文影业(4板/纺织制造)",
+        "永臻股份(3板/光伏设备)",
+        "鲁阳节能(3板/装修建材)",
+        "深中华A(2板/饰品)",
+        "金 螳 螂(2板/装修装饰)"
+      ],
+      "themes": [
+        "通用设备",
+        "广告营销",
+        "光伏设备"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "similarity": 0.845,
+      "env": {
+        "sent": 65,
+        "state6": "微热",
+        "temp": 87,
+        "max_lbc": 4,
+        "zt": 86,
+        "zb_rate": 26,
+        "prem_avg": 1.28,
         "damian": 0
       },
       "nextDay": {
-        "date": "2026-12-16",
-        "sent": 26,
-        "state6": "过冷",
-        "max_lbc": 2,
-        "prem_avg": 0.48,
-        "sentDelta": -10.0
+        "date": "2026-12-22",
+        "sent": 20,
+        "state6": "冰点",
+        "max_lbc": 4,
+        "prem_avg": -0.36,
+        "sentDelta": -45.0
       },
       "ladder": [
-        "大连热电(3板/电力)",
-        "大连热电(3板/电力)",
-        "利仁科技(2板/小家电)",
-        "首开股份(2板/房地产开)",
-        "南宁百货(1板/一般零售)",
-        "电科芯片(1板/半导体)"
+        "国光电器(4板/消费电子)",
+        "粤宏远Ａ(3板/房地产开)",
+        "海能达(3板/通信设备)",
+        "凯撒旅业(2板/旅游及景)",
+        "峨眉山Ａ(2板/旅游及景)"
       ],
       "themes": [
-        "汽车零部",
-        "专用设备",
-        "电机Ⅱ"
+        "IT服务Ⅱ",
+        "计算机设",
+        "医疗器械"
       ]
+    },
+    {
+      "date": "2026-08-17",
+      "similarity": 0.84,
+      "env": {
+        "sent": 76,
+        "state6": "过热",
+        "temp": 87,
+        "max_lbc": 4,
+        "zt": 106,
+        "zb_rate": 18,
+        "prem_avg": 3.05,
+        "damian": 2
+      },
+      "nextDay": {
+        "date": "2026-08-18",
+        "sent": 42,
+        "state6": "微冷",
+        "max_lbc": 4,
+        "prem_avg": 0.94,
+        "sentDelta": -34.0
+      },
+      "ladder": [],
+      "themes": []
+    },
+    {
+      "date": "2026-09-30",
+      "similarity": 0.834,
+      "env": {
+        "sent": 70,
+        "state6": "过热",
+        "temp": 57,
+        "max_lbc": 7,
+        "zt": 52,
+        "zb_rate": 19,
+        "prem_avg": 2.87,
+        "damian": 3
+      },
+      "nextDay": {
+        "date": "2026-10-08",
+        "sent": 35,
+        "state6": "过冷",
+        "max_lbc": 8,
+        "prem_avg": -0.52,
+        "sentDelta": -35.0
+      },
+      "ladder": [],
+      "themes": []
     }
   ]
 }
