@@ -6793,7 +6793,7 @@
   {
     "id": "2026-12-29-deepseek-chat-1798561016",
     "predictDate": "2026-12-29",
-    "targetDate": "",
+    "targetDate": "2026-12-30",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-29T16:16:56Z",
@@ -6886,6 +6886,152 @@
       "state6": "微热",
       "max_lbc": 4,
       "prem_avg": 2.67
+    },
+    "actual": {
+      "date": "2026-12-30",
+      "sent": 25,
+      "state6": "过冷",
+      "max_lbc": 3,
+      "prem_avg": -1.02,
+      "zt": 41,
+      "zb_rate": 31,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": false,
+      "heightHit": true,
+      "ztHit": true,
+      "zbRateHit": false,
+      "premiumHit": false,
+      "stanceHit": true,
+      "scored": 7,
+      "hits": 3,
+      "accuracy": 0.43,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "miss",
+        "stance": "hit",
+        "height": "hit",
+        "zt": "hit",
+        "zbRate": "miss",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 1,
+      "coreScored": 3,
+      "coreAccuracy": 0.33,
+      "brierState6": 0.645,
+      "logLoss": 1.3093,
+      "missReasons": [
+        "数据口径",
+        "外部冲击",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-30T15:51:04Z"
+  },
+  {
+    "id": "2026-12-30-deepseek-chat-1798645870",
+    "predictDate": "2026-12-30",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-30T15:51:10Z",
+    "prediction": {
+      "stance": "低吸区",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "上行",
+      "crossValidation": "偏多",
+      "state6Next": "过冷",
+      "state6Probs": {
+        "冰点": 0.05,
+        "过冷": 0.35,
+        "微冷": 0.35,
+        "微热": 0.15,
+        "过热": 0.07,
+        "沸点": 0.03
+      },
+      "sentimentRange": [
+        30,
+        42
+      ],
+      "heightRange": [
+        3,
+        4
+      ],
+      "ztRange": [
+        35,
+        55
+      ],
+      "zbRateRange": [
+        25,
+        35
+      ],
+      "bigFaceRange": [
+        8,
+        22
+      ],
+      "streakRange": [
+        null,
+        null
+      ],
+      "redRatioRange": [
+        null,
+        null
+      ],
+      "premiumSign": "负",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "天地源(3板/房地产开)",
+        "金融街(2板/房地产开)",
+        "中新赛克(2板/计算机设)",
+        "吉大正元(2板/软件开发)",
+        "时代万恒(1板/电池)"
+      ],
+      "focusThemes": [
+        "软件开发",
+        "电池",
+        "小金属"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥30",
+        "次日炸板率≤30%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价转正",
+        "最高板升至4板以上",
+        "大面数回落至10以下"
+      ],
+      "middleBand": "<30失效不参与／30~35模糊仅1成试仓等确认项／≥35且炸板率≤30为必要触发区／35~42正常低吸区／>42不追",
+      "invalidConditions": [
+        "情绪分跌破25",
+        "炸板率>35%",
+        "昨涨停溢价<-1.5%",
+        "最高板降至2板"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "外部冲击",
+      "dataBasis": "收盘实盘",
+      "riskNote": "状态转移先验弱于基准且近8次核心维仅命中4/8，过冷修复可能一日游，冲高不接力即减仓。"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是：情绪分 25（过冷）与资金温度 51 明显背离——温度未随情绪同步走低，但最高板仅 3、涨停 41 家、炸板率 31%（高）、昨涨停溢价 -1.02%（弱负）、大面 22，赚钱效应与接力意愿同时偏弱，属“过冷但未冰点”的弱修复前夜，而非可追高的位置。依据：冰点/过冷区历史 42 次、次日情绪上行占比 86%（95%CI 72~93%），平均性价比 0.747，是统计上性价比较高的低吸区；而溢价转正（38%）、情绪跳升（28%）两类节点次日胜率偏低，今日不属于这两类。相似日 8 个有效匹配中 7 个次日情绪上行（+4~+20），仅 12-15 一例下行（-6），方向偏多但幅度分散。故主结果：次日情绪分区间 30~42，方向上行，置信度：中（0.55）。六态仅作辅助：state6Next=过冷，概率分布见 JSON。数据质量：zbRate=ok、bigFace=ok、redRatio=missing（未提供全市场红盘率，仅影响 redRatioRange 取值，对情绪区间置信度扣减有限）。基准对照：区间宽度 12 对应历史命中基准约 40%，本次置信度 0.55 略高于基准，但受近 8 次核心维命中 4/8 的校准拖累，不宜上调。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏多（过冷区次日上行 86%）｜相似日＝偏多（7/8 上行）｜状态转移＝中性偏空（过冷→过冷 29%、微冷 26%，Top1 命中仅 26%，弱于基准）⇒ 综合：偏多（状态转移源偏弱，置信度已压一档）。相似日梯队显示，过冷修复日的高度多由 3~4 板承接（09-10 桂林旅游 4 板、10-19 吉大正元 3 板、12-16 首开股份 3 板），2 板卡位与首板换手充分者次日溢价更稳。今日梯队仅天地源 3 板、金融街/中新赛克 2 板，高度偏低，重点观察 2 板卡位与首板换手结构。重点关注名单（仅观察对象）：天地源(3板/房地产开)、金融街(2板/房地产开)、中新赛克(2板/计算机设)、吉大正元(2板/软件开发)、时代万恒(1板/电池)。题材聚焦软件开发、电池、小金属。\n\n**3) 入场条件与失效条件**\n\nentryNecessary（须全部满足）：①次日情绪分 ≥30；②次日炸板率 ≤30%。entryConfirm：昨涨停溢价转正、最高板升至 4 板以上、大面数回落至 10 以下。middleBand：<30 失效（不参与）／30~35 模糊（仅 1 成试仓，等确认项）／≥35 且炸板率 ≤30 为必要触发区；35~42 为正常低吸区，42 以上不追。失效条件：情绪分跌破 25、炸板率 >35%、溢价继续显著负（<-1.5%）、最高板降至 2 板。\n\n**4) 风险与仓位**\n\n样本局限：相似日有效匹配 8 个（≥3），台账已复核 50 条（≥30），溢价数据可得，不触发“观望”硬约束；但状态转移先验弱于基准，且近 8 次核心维仅命中 4/8，区间估计可靠性有限。回避情形：早盘冲高但炸板率不降、2 板以上无接力。仓位建议：1 成试仓，确认项出现后再考虑加至 3 成，不做 5 成以上。失准归因（上一次 12-29→12-30 预测追高区、实际过冷）：外部冲击＋状态定义。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-30",
+      "sent": 25,
+      "state6": "过冷",
+      "max_lbc": 3,
+      "prem_avg": -1.02
     },
     "actual": null,
     "score": null,
