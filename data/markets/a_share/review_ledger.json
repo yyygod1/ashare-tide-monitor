@@ -6938,7 +6938,7 @@
   {
     "id": "2026-12-30-deepseek-chat-1798645870",
     "predictDate": "2026-12-30",
-    "targetDate": "",
+    "targetDate": "2026-12-31",
     "providerLabel": "服务端自动(deepseek-chat)",
     "model": "deepseek-chat",
     "createdAt": "2026-12-30T15:51:10Z",
@@ -7032,6 +7032,151 @@
       "state6": "过冷",
       "max_lbc": 3,
       "prem_avg": -1.02
+    },
+    "actual": {
+      "date": "2026-12-31",
+      "sent": 62,
+      "state6": "微热",
+      "max_lbc": 3,
+      "prem_avg": 1.95,
+      "zt": 77,
+      "zb_rate": 19,
+      "zt_lianban": null,
+      "bigFace": null,
+      "marketRedRatio": null
+    },
+    "score": {
+      "sentHit": false,
+      "state6Hit": false,
+      "heightHit": true,
+      "ztHit": false,
+      "zbRateHit": false,
+      "premiumHit": false,
+      "stanceHit": true,
+      "scored": 7,
+      "hits": 2,
+      "accuracy": 0.29,
+      "dimStatus": {
+        "sent": "miss",
+        "premium": "miss",
+        "stance": "hit",
+        "height": "hit",
+        "zt": "miss",
+        "zbRate": "miss",
+        "streak": "no_actual",
+        "bigFace": "no_actual",
+        "redRatio": "pending_actual",
+        "state6": "miss"
+      },
+      "coreHits": 1,
+      "coreScored": 3,
+      "coreAccuracy": 0.33,
+      "brierState6": 0.9758,
+      "logLoss": 1.8971,
+      "missReasons": [
+        "数据口径",
+        "状态定义"
+      ]
+    },
+    "reviewedAt": "2026-12-31T16:03:00Z"
+  },
+  {
+    "id": "2026-12-31-deepseek-chat-1798732984",
+    "predictDate": "2026-12-31",
+    "targetDate": "",
+    "providerLabel": "服务端自动(deepseek-chat)",
+    "model": "deepseek-chat",
+    "createdAt": "2026-12-31T16:03:04Z",
+    "prediction": {
+      "stance": "中性",
+      "confidence": "中",
+      "confidenceScore": 0.55,
+      "sentimentDirection": "震荡",
+      "crossValidation": "分歧",
+      "state6Next": "微冷",
+      "state6Probs": {
+        "冰点": 0.19,
+        "过冷": 0.29,
+        "微冷": 0.14,
+        "微热": 0.0,
+        "过热": 0.24,
+        "沸点": 0.14
+      },
+      "sentimentRange": [
+        45,
+        57
+      ],
+      "heightRange": [
+        3,
+        4
+      ],
+      "ztRange": [
+        55,
+        80
+      ],
+      "zbRateRange": [
+        15,
+        25
+      ],
+      "bigFaceRange": [
+        5,
+        15
+      ],
+      "streakRange": [
+        null,
+        null
+      ],
+      "redRatioRange": [
+        null,
+        null
+      ],
+      "premiumSign": "正",
+      "positionAdvice": "1成试仓",
+      "ladderFocus": "2板卡位",
+      "watchlist": [
+        "吉大正元(3板/软件开发)",
+        "中新赛克(3板/计算机设)",
+        "电科数字(2板/IT服务Ⅱ)",
+        "中铝国际(2板/专业工程)",
+        "京北方(1板/软件开发)",
+        "海量数据(1板/软件开发)"
+      ],
+      "focusThemes": [
+        "软件开发",
+        "IT服务Ⅱ",
+        "工业金属"
+      ],
+      "entryNecessary": [
+        "次日情绪分≥50",
+        "次日炸板率≤25%"
+      ],
+      "entryConfirm": [
+        "昨涨停溢价维持>1.5%",
+        "最高板升至4板"
+      ],
+      "middleBand": "<40失效；40~50模糊只观察不出手；≥50且炸板率≤25%触发必要",
+      "invalidConditions": [
+        "情绪分<40",
+        "炸板率>30%",
+        "最高板回落至2板",
+        "昨涨停溢价转负"
+      ],
+      "dataQuality": {
+        "zbRate": "ok",
+        "redRatio": "missing",
+        "bigFace": "ok"
+      },
+      "missAttribution": "状态定义",
+      "dataBasis": "收盘实盘",
+      "riskNote": "资金温度93而高度仅3，热钱多接力弱，高标断板风险大，redRatio缺失使判断置信度受限"
+    },
+    "predictionText": "**1) 当前位置判断**\n\n核心矛盾是资金温度 93 已到高位，但最高板只有 3、涨停 77 家，说明资金很热而高度没有打开，属于“热钱多、接力弱”的结构，不是典型低吸区，也不是可以放心追高的加速区。今日命中 veto 过冷（T2），同时被标为“溢价转正/情绪跳升”，性价比 0.0；统计上“溢价转正”次日情绪上行仅 42%（95%CI 25~61%），“情绪跳升”仅 31%（20~45%），两者都偏空，只有“冰点/过冷区”86%（73~93%）才偏多，而今日不属于该节点。因此更接近**中性偏谨慎的追高回避区**，不宜按低吸处理。次日情绪分区间 45~57，方向震荡，置信度：中（0.55）。六态辅助标签取“微冷”。数据质量：zbRate、bigFace 为 ok，redRatio 为 missing，缺失项使置信度下调一档。基准对照：区间宽度 12 对应历史命中基准约 40%，本次置信度 0.55 仅略高于基准，优势有限。\n\n**2) 明日关注方向**\n\n交叉验证：节点统计＝偏空（溢价转正 42%、情绪跳升 31%）、相似日＝分歧（8 个近邻中 4 次次日大跌至冰点/过冷，3 次上行至过热/沸点）、状态转移＝偏空（微热→过冷 29%、冰点 19%，微热 0%）⇒ 综合：分歧，置信度压一档。相似日梯队显示，大跌样本（12-21、11-11、12-24）多为 4 板以上高标断板；上行样本（09-18、12-10、11-26）则靠 3~4 板梯队延续。明日重点观察 **2 板卡位**与**首板换手充分**结构，3 板以上接力需等高度确认。重点关注名单（仅观察）：吉大正元(3板/软件开发)、中新赛克(3板/计算机设)、电科数字(2板/IT服务Ⅱ)、中铝国际(2板/专业工程)、京北方(1板/软件开发)、海量数据(1板/软件开发)。\n\n**3) 入场条件与失效条件**\n\n必要条件：①次日情绪分 ≥50；②次日炸板率 ≤25%。确认项：昨涨停溢价维持 >1.5%、最高板升至 4 板。中间档：<40 失效；40~50 模糊，只观察不出手；≥50 且炸板率达标才触发。失效条件：情绪分 <40、炸板率 >30%、最高板回落至 2 板、溢价转负。\n\n**4) 风险与仓位**\n\n样本局限：台账已复核 51 次（≥30）、相似日有效匹配 8 个（≥3），但 redRatio 缺失、六态先验 walk-forward 成绩（Top1 23%）弱于基准，状态标签不可过度依赖。需回避高标断板与炸板率抬升情形。仓位建议：**1成试仓**，不满足必要条件则观望。上次预测（12-30→12-31 低吸区）实际情绪分 62、溢价 1.95%，失准归因：状态定义。\n\n以上为数据整理，不构成投资建议。",
+    "baseEnv": {
+      "date": "2026-12-31",
+      "sent": 62,
+      "state6": "微热",
+      "max_lbc": 3,
+      "prem_avg": 1.95
     },
     "actual": null,
     "score": null,
