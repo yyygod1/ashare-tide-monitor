@@ -1,19 +1,19 @@
 {
-  "computedAt": "2026-12-31T16:03:00Z",
+  "computedAt": "2027-01-01T16:26:58Z",
   "baseDate": "2026-12-31",
-  "threshold": 0.74,
+  "threshold": 0.742,
   "similarityMode": "relative",
-  "candidateCount": 116,
+  "candidateCount": 115,
   "effectiveMatches": 8,
   "fallback": null,
   "matches": [
     {
       "date": "2026-09-18",
-      "similarity": 0.912,
+      "similarity": 0.909,
       "env": {
         "sent": 65,
         "state6": "微热",
-        "temp": 89,
+        "temp": 88,
         "max_lbc": 4,
         "zt": 78,
         "zb_rate": 24,
@@ -72,8 +72,8 @@
       ],
       "themes": [
         "IT服务Ⅱ",
-        "计算机设",
-        "医疗器械"
+        "医疗器械",
+        "生物制品"
       ]
     },
     {
